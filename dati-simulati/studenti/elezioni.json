@@ -22,8 +22,26 @@
         "seggi": null
       }
     ],
+    "eletti_ufficiali": [
+      {
+        "nome": "FRACCHIA Tobia",
+        "lista": "NEXT UniUd",
+        "preferenze": 732
+      },
+      {
+        "nome": "BARBARIOL Martina",
+        "lista": "NEXT UniUd",
+        "preferenze": 586
+      },
+      {
+        "nome": "MIELE Daniel",
+        "lista": "UDU Udine - Unione degli Universitari",
+        "preferenze": 291
+      }
+    ],
     "fonte": "https://www.uniud.it/it/ateneo-uniud/elezioni-uniud/uniud-elezioni-studentesche/documenti-elezioni-studentesche-2025/risultati-elezioni.pdf",
-    "note": "votanti = schede scrutinate; seggi da ricavare"
+    "fonte_eletti": "https://www.uniud.it/it/ateneo-uniud/elezioni-uniud/uniud-elezioni-studentesche/documenti-elezioni-studentesche-2025/proclamazione_firmata.pdf",
+    "note": "votanti = schede scrutinate; seggi da ricavare con l'art. 34 del regolamento elettorale"
   },
   {
     "anno": 2025,
@@ -43,7 +61,60 @@
         "seggi": null
       }
     ],
+    "eletti_ufficiali": [
+      {
+        "nome": "CANDUSSIO Lorenzo",
+        "lista": "NEXT UniUd",
+        "preferenze": 430
+      },
+      {
+        "nome": "CHIARUTTINI Elena",
+        "lista": "UDU Udine - Unione degli Universitari",
+        "preferenze": 329
+      }
+    ],
     "fonte": "https://www.uniud.it/it/ateneo-uniud/elezioni-uniud/uniud-elezioni-studentesche/documenti-elezioni-studentesche-2025/risultati-elezioni.pdf",
-    "note": "votanti = schede scrutinate; seggi da ricavare"
+    "fonte_eletti": "https://www.uniud.it/it/ateneo-uniud/elezioni-uniud/uniud-elezioni-studentesche/documenti-elezioni-studentesche-2025/proclamazione_firmata.pdf",
+    "note": "votanti = schede scrutinate; seggi da ricavare con l'art. 34 del regolamento elettorale"
+  },
+  {
+    "anno": 2025,
+    "organo_id": "ardis",
+    "organo": "Comitato degli studenti ARDiS",
+    "aventi_diritto": null,
+    "votanti": 2696,
+    "schede_bianche": 83,
+    "liste": [
+      {
+        "nome": "NEXT UniUd",
+        "voti": 1562,
+        "seggi": null
+      },
+      {
+        "nome": "UDU Udine - Unione degli Universitari",
+        "voti": 1051,
+        "seggi": null
+      }
+    ],
+    "eletti_ufficiali": [
+      {
+        "nome": "FIORAVANTI Mattia",
+        "lista": "NEXT UniUd",
+        "preferenze": 344
+      },
+      {
+        "nome": "BEVILACQUA Emma",
+        "lista": "NEXT UniUd",
+        "preferenze": 343
+      },
+      {
+        "nome": "MARANGONI Giacomo",
+        "lista": "UDU Udine - Unione degli Universitari",
+        "preferenze": 371
+      }
+    ],
+    "fonte": "https://www.uniud.it/it/ateneo-uniud/elezioni-uniud/uniud-elezioni-studentesche/documenti-elezioni-studentesche-2025/risultati-elezioni.pdf",
+    "fonte_eletti": "https://www.uniud.it/it/ateneo-uniud/elezioni-uniud/uniud-elezioni-studentesche/documenti-elezioni-studentesche-2025/proclamazione_firmata.pdf",
+    "note": "aventi diritto non verificati per ARDiS; seggi da ricavare"
   }
 ]

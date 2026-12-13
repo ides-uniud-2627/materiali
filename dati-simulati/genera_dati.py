@@ -431,18 +431,39 @@ def studenti(rnd, out):
     # Dati veri: elezioni studentesche Uniud 2025, PDF dei risultati dell'ateneo.
     fonte = ("https://www.uniud.it/it/ateneo-uniud/elezioni-uniud/uniud-elezioni-studentesche/"
              "documenti-elezioni-studentesche-2025/risultati-elezioni.pdf")
+    proclamazione = ("https://www.uniud.it/it/ateneo-uniud/elezioni-uniud/uniud-elezioni-studentesche/"
+                     "documenti-elezioni-studentesche-2025/proclamazione_firmata.pdf")
     elezioni = [
         {"anno": 2025, "organo_id": "org-sa", "aventi_diritto": 14534, "votanti": 2742,
          "schede_bianche": 61,
          "liste": [{"nome": "NEXT UniUd", "voti": 1548, "seggi": None},
                    {"nome": "UDU Udine - Unione degli Universitari", "voti": 1007, "seggi": None},
                    {"nome": "EnoUniUD", "voti": 126, "seggi": None}],
-         "fonte": fonte, "note": "votanti = schede scrutinate; seggi da ricavare"},
+         "eletti_ufficiali": [{"nome": "FRACCHIA Tobia", "lista": "NEXT UniUd", "preferenze": 732},
+                              {"nome": "BARBARIOL Martina", "lista": "NEXT UniUd", "preferenze": 586},
+                              {"nome": "MIELE Daniel", "lista": "UDU Udine - Unione degli Universitari",
+                               "preferenze": 291}],
+         "fonte": fonte, "fonte_eletti": proclamazione,
+         "note": "votanti = schede scrutinate; seggi da ricavare con l'art. 34 del regolamento elettorale"},
         {"anno": 2025, "organo_id": "org-cda", "aventi_diritto": 14534, "votanti": 2690,
          "schede_bianche": 82,
          "liste": [{"nome": "NEXT UniUd", "voti": 1596, "seggi": None},
                    {"nome": "UDU Udine - Unione degli Universitari", "voti": 1012, "seggi": None}],
-         "fonte": fonte, "note": "votanti = schede scrutinate; seggi da ricavare"},
+         "eletti_ufficiali": [{"nome": "CANDUSSIO Lorenzo", "lista": "NEXT UniUd", "preferenze": 430},
+                              {"nome": "CHIARUTTINI Elena", "lista": "UDU Udine - Unione degli Universitari",
+                               "preferenze": 329}],
+         "fonte": fonte, "fonte_eletti": proclamazione,
+         "note": "votanti = schede scrutinate; seggi da ricavare con l'art. 34 del regolamento elettorale"},
+        {"anno": 2025, "organo_id": "ardis", "organo": "Comitato degli studenti ARDiS",
+         "aventi_diritto": None, "votanti": 2696, "schede_bianche": 83,
+         "liste": [{"nome": "NEXT UniUd", "voti": 1562, "seggi": None},
+                   {"nome": "UDU Udine - Unione degli Universitari", "voti": 1051, "seggi": None}],
+         "eletti_ufficiali": [{"nome": "FIORAVANTI Mattia", "lista": "NEXT UniUd", "preferenze": 344},
+                              {"nome": "BEVILACQUA Emma", "lista": "NEXT UniUd", "preferenze": 343},
+                              {"nome": "MARANGONI Giacomo", "lista": "UDU Udine - Unione degli Universitari",
+                               "preferenze": 371}],
+         "fonte": fonte, "fonte_eletti": proclamazione,
+         "note": "aventi diritto non verificati per ARDiS; seggi da ricavare"},
     ]
 
     d = out / "studenti"
