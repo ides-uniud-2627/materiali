@@ -397,6 +397,37 @@ def studenti(rnd, out):
          "documento": "simulato", "pagina": None},
     ]
 
+    # Segnalazioni degli studenti di un corso (modulo 3), tutte simulate.
+    categorie = {
+        "aule": ["Aula troppo piccola per il numero di iscritti", "Prese elettriche insufficienti in aula",
+                 "Riscaldamento non funzionante in laboratorio"],
+        "orari": ["Due insegnamenti obbligatori sovrapposti", "Lezioni fino alle 19 il venerdi'",
+                  "Appelli troppo vicini nella sessione estiva"],
+        "carico": ["Progetto finale troppo lungo rispetto ai crediti",
+                   "Troppi esercizi settimanali obbligatori"],
+        "materiale": ["Slide pubblicate dopo la lezione", "Registrazioni delle lezioni mancanti",
+                      "Esercizi senza soluzioni"],
+    }
+    segnalazioni = []
+    for k in range(60):
+        cat = rnd.choice(list(categorie))
+        aperta = date(2026, 3, 1) + timedelta(days=rnd.randint(0, 200))
+        sostegni = int(rnd.paretovariate(1.3) * 3)
+        stato = rnd.choices(["aperta", "portata in consiglio", "risolta", "respinta"],
+                            weights=[35, 20, 30, 15])[0]
+        s = {"id": f"seg-{k+1:03d}", "corso_id": "cds-informatica-l", "categoria": cat,
+             "testo": rnd.choice(categorie[cat]), "aperta_il": aperta.isoformat(),
+             "sostegni": sostegni, "stato": stato, "portata_in_consiglio_il": None,
+             "chiusa_il": None, "risposta": None}
+        if stato != "aperta":
+            s["portata_in_consiglio_il"] = (aperta + timedelta(days=rnd.randint(7, 60))).isoformat()
+        if stato in ("risolta", "respinta"):
+            s["chiusa_il"] = (date.fromisoformat(s["portata_in_consiglio_il"])
+                              + timedelta(days=rnd.randint(0, 90))).isoformat()
+            s["risposta"] = ("Il consiglio di corso ha deciso un intervento" if stato == "risolta"
+                             else "Respinta: motivazione da scrivere a cura del consiglio di corso")
+        segnalazioni.append(s)
+
     # Dati veri: elezioni studentesche Uniud 2025, PDF dei risultati dell'ateneo.
     fonte = ("https://www.uniud.it/it/ateneo-uniud/elezioni-uniud/uniud-elezioni-studentesche/"
              "documenti-elezioni-studentesche-2025/risultati-elezioni.pdf")
@@ -418,7 +449,8 @@ def studenti(rnd, out):
     for nome, dati in [("organi.json", organi), ("rappresentanti.json", rappresentanti),
                        ("sedute.json", sedute), ("punti.json", punti), ("posizioni.json", posizioni),
                        ("consultazioni.json", consultazioni), ("questionari.json", questionari),
-                       ("azioni.json", azioni), ("elezioni.json", elezioni)]:
+                       ("azioni.json", azioni), ("segnalazioni.json", segnalazioni),
+                       ("elezioni.json", elezioni)]:
         scrivi(d, nome, dati)
     ritardo = sum(1 for s in sedute
                   if (date.fromisoformat(s["data"]) - date.fromisoformat(s["documenti_inviati_il"])).days

@@ -18,7 +18,7 @@ Questo repository raccoglie quello che serve per i progetti d'esame. I progetti 
 I file seguono il formato descritto nella sezione «Formato comune dei dati» del catalogo.
 
 - `dati-simulati/civic-points/`: comune, cittadini, organizzatori, attività, presenze, registro dei punti, regole, votazione.
-- `dati-simulati/studenti/`: organi, rappresentanti, sedute, punti all'ordine del giorno, posizioni, consultazioni, questionari, azioni, elezioni.
+- `dati-simulati/studenti/`: organi, rappresentanti, sedute, punti all'ordine del giorno, posizioni, consultazioni, questionari, azioni, segnalazioni (modulo 3), elezioni.
 
 Tutti i dati sono simulati, tranne `studenti/elezioni.json`, che riporta i risultati veri delle elezioni studentesche Uniud 2025 (Senato accademico e Consiglio di amministrazione), con la fonte indicata nel file.
 
