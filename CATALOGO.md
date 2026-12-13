@@ -15,7 +15,7 @@ Ogni progetto deve rispettare quattro condizioni.
 
 **Cosa si consegna, per tutti i progetti**
 
-- Una webapp che gira online, con il codice in un repository pubblico su GitHub e un README che spiega come installare ed eseguire lo strumento.
+- Una webapp che gira online, con il codice nel proprio repository dell'organizzazione GitHub del corso, [ides-uniud-2627](https://github.com/ides-uniud-2627), creato dal modello [progetto-modello](https://github.com/ides-uniud-2627/progetto-modello), e un README che spiega come installare ed eseguire lo strumento.
 - Licenza del codice e indicazione della licenza dei dati usati.
 - I dati, oppure gli script che li scaricano, con una copia locale di ciò che è stato scaricato.
 - Una relazione breve: cosa fa lo strumento, risultati, esito della verifica a mano, risposta argomentata alla domanda giuridica, limiti.
