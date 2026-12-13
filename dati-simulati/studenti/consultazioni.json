@@ -1,0 +1,434 @@
+[
+  {
+    "id": "con-001",
+    "punto_id": "pun-0012",
+    "aperta_il": "2026-01-03",
+    "chiusa_il": "2026-01-06",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Offerta formativa 2026/2027: attivazione dei corsi?",
+    "risultati": {
+      "favorevole": 31,
+      "contrario": 3,
+      "astensione": 3
+    }
+  },
+  {
+    "id": "con-002",
+    "punto_id": "pun-0013",
+    "aperta_il": "2026-01-03",
+    "chiusa_il": "2026-01-06",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Regolamento delle aule studio?",
+    "risultati": {
+      "favorevole": 53,
+      "contrario": 230,
+      "astensione": 8
+    }
+  },
+  {
+    "id": "con-003",
+    "punto_id": "pun-0017",
+    "aperta_il": "2026-01-02",
+    "chiusa_il": "2026-01-06",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Regolamento delle aule studio?",
+    "risultati": {
+      "favorevole": 76,
+      "contrario": 43,
+      "astensione": 108
+    }
+  },
+  {
+    "id": "con-004",
+    "punto_id": "pun-0032",
+    "aperta_il": "2026-06-12",
+    "chiusa_il": "2026-06-16",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Tasse e contributi studenteschi?",
+    "risultati": {
+      "favorevole": 1,
+      "contrario": 5,
+      "astensione": 11
+    }
+  },
+  {
+    "id": "con-005",
+    "punto_id": "pun-0036",
+    "aperta_il": "2026-06-11",
+    "chiusa_il": "2026-06-16",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Regolamento delle aule studio?",
+    "risultati": {
+      "favorevole": 124,
+      "contrario": 48,
+      "astensione": 12
+    }
+  },
+  {
+    "id": "con-006",
+    "punto_id": "pun-0042",
+    "aperta_il": "2026-07-02",
+    "chiusa_il": "2026-07-05",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Tasse e contributi studenteschi?",
+    "risultati": {
+      "favorevole": 125,
+      "contrario": 1,
+      "astensione": 2
+    }
+  },
+  {
+    "id": "con-007",
+    "punto_id": "pun-0051",
+    "aperta_il": "2026-09-29",
+    "chiusa_il": "2026-10-01",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Tasse e contributi studenteschi?",
+    "risultati": {
+      "favorevole": 90,
+      "contrario": 18,
+      "astensione": 94
+    }
+  },
+  {
+    "id": "con-008",
+    "punto_id": "pun-0057",
+    "aperta_il": "2026-09-29",
+    "chiusa_il": "2026-10-01",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Servizi agli studenti con disabilita'?",
+    "risultati": {
+      "favorevole": 20,
+      "contrario": 28,
+      "astensione": 1
+    }
+  },
+  {
+    "id": "con-009",
+    "punto_id": "pun-0059",
+    "aperta_il": "2026-09-30",
+    "chiusa_il": "2026-10-01",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Servizi agli studenti con disabilita'?",
+    "risultati": {
+      "favorevole": 149,
+      "contrario": 18,
+      "astensione": 4
+    }
+  },
+  {
+    "id": "con-010",
+    "punto_id": "pun-0077",
+    "aperta_il": "2026-11-02",
+    "chiusa_il": "2026-11-05",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Borse di collaborazione part-time?",
+    "risultati": {
+      "favorevole": 67,
+      "contrario": 115,
+      "astensione": 27
+    }
+  },
+  {
+    "id": "con-011",
+    "punto_id": "pun-0083",
+    "aperta_il": "2026-12-29",
+    "chiusa_il": "2027-01-03",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Programmazione degli accessi?",
+    "risultati": {
+      "favorevole": 31,
+      "contrario": 6,
+      "astensione": 3
+    }
+  },
+  {
+    "id": "con-012",
+    "punto_id": "pun-0090",
+    "aperta_il": "2027-01-02",
+    "chiusa_il": "2027-01-03",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Servizi agli studenti con disabilita'?",
+    "risultati": {
+      "favorevole": 72,
+      "contrario": 35,
+      "astensione": 165
+    }
+  },
+  {
+    "id": "con-013",
+    "punto_id": "pun-0103",
+    "aperta_il": "2027-03-18",
+    "chiusa_il": "2027-03-23",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Modifica del regolamento didattico?",
+    "risultati": {
+      "favorevole": 9,
+      "contrario": 2,
+      "astensione": 10
+    }
+  },
+  {
+    "id": "con-014",
+    "punto_id": "pun-0117",
+    "aperta_il": "2027-04-24",
+    "chiusa_il": "2027-04-26",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Servizi agli studenti con disabilita'?",
+    "risultati": {
+      "favorevole": 26,
+      "contrario": 122,
+      "astensione": 4
+    }
+  },
+  {
+    "id": "con-015",
+    "punto_id": "pun-0122",
+    "aperta_il": "2027-06-15",
+    "chiusa_il": "2027-06-16",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Offerta formativa 2027/2028: attivazione dei corsi?",
+    "risultati": {
+      "favorevole": 20,
+      "contrario": 0,
+      "astensione": 1
+    }
+  },
+  {
+    "id": "con-016",
+    "punto_id": "pun-0126",
+    "aperta_il": "2027-06-14",
+    "chiusa_il": "2027-06-16",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Modifica del regolamento didattico?",
+    "risultati": {
+      "favorevole": 40,
+      "contrario": 72,
+      "astensione": 5
+    }
+  },
+  {
+    "id": "con-017",
+    "punto_id": "pun-0163",
+    "aperta_il": "2025-12-06",
+    "chiusa_il": "2025-12-10",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Programmazione degli accessi?",
+    "risultati": {
+      "favorevole": 16,
+      "contrario": 32,
+      "astensione": 26
+    }
+  },
+  {
+    "id": "con-018",
+    "punto_id": "pun-0173",
+    "aperta_il": "2026-01-31",
+    "chiusa_il": "2026-02-02",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Servizi agli studenti con disabilita'?",
+    "risultati": {
+      "favorevole": 86,
+      "contrario": 78,
+      "astensione": 5
+    }
+  },
+  {
+    "id": "con-019",
+    "punto_id": "pun-0180",
+    "aperta_il": "2026-02-06",
+    "chiusa_il": "2026-02-10",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Calendario delle lezioni e degli esami?",
+    "risultati": {
+      "favorevole": 34,
+      "contrario": 70,
+      "astensione": 139
+    }
+  },
+  {
+    "id": "con-020",
+    "punto_id": "pun-0186",
+    "aperta_il": "2026-02-05",
+    "chiusa_il": "2026-02-10",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Tasse e contributi studenteschi?",
+    "risultati": {
+      "favorevole": 35,
+      "contrario": 33,
+      "astensione": 93
+    }
+  },
+  {
+    "id": "con-021",
+    "punto_id": "pun-0189",
+    "aperta_il": "2026-02-05",
+    "chiusa_il": "2026-02-10",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Regolamento delle aule studio?",
+    "risultati": {
+      "favorevole": 41,
+      "contrario": 14,
+      "astensione": 95
+    }
+  },
+  {
+    "id": "con-022",
+    "punto_id": "pun-0205",
+    "aperta_il": "2026-03-17",
+    "chiusa_il": "2026-03-18",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Servizi agli studenti con disabilita'?",
+    "risultati": {
+      "favorevole": 226,
+      "contrario": 52,
+      "astensione": 12
+    }
+  },
+  {
+    "id": "con-023",
+    "punto_id": "pun-0240",
+    "aperta_il": "2026-08-06",
+    "chiusa_il": "2026-08-09",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Tasse e contributi studenteschi?",
+    "risultati": {
+      "favorevole": 47,
+      "contrario": 2,
+      "astensione": 214
+    }
+  },
+  {
+    "id": "con-024",
+    "punto_id": "pun-0250",
+    "aperta_il": "2027-01-29",
+    "chiusa_il": "2027-02-02",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Servizi agli studenti con disabilita'?",
+    "risultati": {
+      "favorevole": 23,
+      "contrario": 38,
+      "astensione": 105
+    }
+  },
+  {
+    "id": "con-025",
+    "punto_id": "pun-0256",
+    "aperta_il": "2027-02-05",
+    "chiusa_il": "2027-02-07",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Regolamento delle aule studio?",
+    "risultati": {
+      "favorevole": 38,
+      "contrario": 75,
+      "astensione": 100
+    }
+  },
+  {
+    "id": "con-026",
+    "punto_id": "pun-0260",
+    "aperta_il": "2027-02-05",
+    "chiusa_il": "2027-02-07",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Servizi agli studenti con disabilita'?",
+    "risultati": {
+      "favorevole": 82,
+      "contrario": 115,
+      "astensione": 77
+    }
+  },
+  {
+    "id": "con-027",
+    "punto_id": "pun-0277",
+    "aperta_il": "2027-03-15",
+    "chiusa_il": "2027-03-16",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Calendario delle lezioni e degli esami?",
+    "risultati": {
+      "favorevole": 68,
+      "contrario": 46,
+      "astensione": 8
+    }
+  },
+  {
+    "id": "con-028",
+    "punto_id": "pun-0278",
+    "aperta_il": "2027-03-15",
+    "chiusa_il": "2027-03-16",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Servizi agli studenti con disabilita'?",
+    "risultati": {
+      "favorevole": 16,
+      "contrario": 29,
+      "astensione": 46
+    }
+  },
+  {
+    "id": "con-029",
+    "punto_id": "pun-0321",
+    "aperta_il": "2026-07-17",
+    "chiusa_il": "2026-07-21",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Calendario delle lezioni e degli esami?",
+    "risultati": {
+      "favorevole": 32,
+      "contrario": 7,
+      "astensione": 38
+    }
+  },
+  {
+    "id": "con-030",
+    "punto_id": "pun-0345",
+    "aperta_il": "2026-10-15",
+    "chiusa_il": "2026-10-19",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Programmazione degli accessi?",
+    "risultati": {
+      "favorevole": 120,
+      "contrario": 3,
+      "astensione": 3
+    }
+  },
+  {
+    "id": "con-031",
+    "punto_id": "pun-0352",
+    "aperta_il": "2026-12-02",
+    "chiusa_il": "2026-12-07",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Modifica del regolamento didattico?",
+    "risultati": {
+      "favorevole": 38,
+      "contrario": 9,
+      "astensione": 13
+    }
+  },
+  {
+    "id": "con-032",
+    "punto_id": "pun-0357",
+    "aperta_il": "2027-02-13",
+    "chiusa_il": "2027-02-14",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Programmazione degli accessi?",
+    "risultati": {
+      "favorevole": 115,
+      "contrario": 118,
+      "astensione": 3
+    }
+  },
+  {
+    "id": "con-033",
+    "punto_id": "pun-0358",
+    "aperta_il": "2027-02-10",
+    "chiusa_il": "2027-02-14",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Servizi agli studenti con disabilita'?",
+    "risultati": {
+      "favorevole": 86,
+      "contrario": 70,
+      "astensione": 33
+    }
+  },
+  {
+    "id": "con-034",
+    "punto_id": "pun-0376",
+    "aperta_il": "2027-02-18",
+    "chiusa_il": "2027-02-21",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Programmazione degli accessi?",
+    "risultati": {
+      "favorevole": 117,
+      "contrario": 70,
+      "astensione": 3
+    }
+  },
+  {
+    "id": "con-035",
+    "punto_id": "pun-0396",
+    "aperta_il": "2027-05-05",
+    "chiusa_il": "2027-05-06",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Modifica del regolamento didattico?",
+    "risultati": {
+      "favorevole": 113,
+      "contrario": 79,
+      "astensione": 92
+    }
+  },
+  {
+    "id": "con-036",
+    "punto_id": "pun-0402",
+    "aperta_il": "2027-05-01",
+    "chiusa_il": "2027-05-06",
+    "domanda": "Come dovrebbero votare i rappresentanti su: Offerta formativa 2027/2028: attivazione dei corsi?",
+    "risultati": {
+      "favorevole": 145,
+      "contrario": 59,
+      "astensione": 95
+    }
+  }
+]

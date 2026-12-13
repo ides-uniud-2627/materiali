@@ -1,0 +1,5602 @@
+[
+  {
+    "id": "cit-0001",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-09-13"
+  },
+  {
+    "id": "cit-0002",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-09"
+  },
+  {
+    "id": "cit-0003",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-24"
+  },
+  {
+    "id": "cit-0004",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-17"
+  },
+  {
+    "id": "cit-0005",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-12-17"
+  },
+  {
+    "id": "cit-0006",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-14"
+  },
+  {
+    "id": "cit-0007",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-15"
+  },
+  {
+    "id": "cit-0008",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-29"
+  },
+  {
+    "id": "cit-0009",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-30"
+  },
+  {
+    "id": "cit-0010",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-23"
+  },
+  {
+    "id": "cit-0011",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-23"
+  },
+  {
+    "id": "cit-0012",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-05"
+  },
+  {
+    "id": "cit-0013",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-15"
+  },
+  {
+    "id": "cit-0014",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-25"
+  },
+  {
+    "id": "cit-0015",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-24"
+  },
+  {
+    "id": "cit-0016",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-26"
+  },
+  {
+    "id": "cit-0017",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-17"
+  },
+  {
+    "id": "cit-0018",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-19"
+  },
+  {
+    "id": "cit-0019",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-23"
+  },
+  {
+    "id": "cit-0020",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-30"
+  },
+  {
+    "id": "cit-0021",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-07"
+  },
+  {
+    "id": "cit-0022",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-26"
+  },
+  {
+    "id": "cit-0023",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-08"
+  },
+  {
+    "id": "cit-0024",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-04"
+  },
+  {
+    "id": "cit-0025",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-01"
+  },
+  {
+    "id": "cit-0026",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-13"
+  },
+  {
+    "id": "cit-0027",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-13"
+  },
+  {
+    "id": "cit-0028",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-30"
+  },
+  {
+    "id": "cit-0029",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-30"
+  },
+  {
+    "id": "cit-0030",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-07"
+  },
+  {
+    "id": "cit-0031",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-26"
+  },
+  {
+    "id": "cit-0032",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-11"
+  },
+  {
+    "id": "cit-0033",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-10"
+  },
+  {
+    "id": "cit-0034",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-12-14"
+  },
+  {
+    "id": "cit-0035",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-07"
+  },
+  {
+    "id": "cit-0036",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-05"
+  },
+  {
+    "id": "cit-0037",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-20"
+  },
+  {
+    "id": "cit-0038",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-10"
+  },
+  {
+    "id": "cit-0039",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-28"
+  },
+  {
+    "id": "cit-0040",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-20"
+  },
+  {
+    "id": "cit-0041",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-20"
+  },
+  {
+    "id": "cit-0042",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-09"
+  },
+  {
+    "id": "cit-0043",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-17"
+  },
+  {
+    "id": "cit-0044",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-09-03"
+  },
+  {
+    "id": "cit-0045",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-10"
+  },
+  {
+    "id": "cit-0046",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-12"
+  },
+  {
+    "id": "cit-0047",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-09"
+  },
+  {
+    "id": "cit-0048",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-03"
+  },
+  {
+    "id": "cit-0049",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-01"
+  },
+  {
+    "id": "cit-0050",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-29"
+  },
+  {
+    "id": "cit-0051",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": false,
+    "iscritto_il": "2026-12-27"
+  },
+  {
+    "id": "cit-0052",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-27"
+  },
+  {
+    "id": "cit-0053",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-03"
+  },
+  {
+    "id": "cit-0054",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-14"
+  },
+  {
+    "id": "cit-0055",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-05"
+  },
+  {
+    "id": "cit-0056",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-13"
+  },
+  {
+    "id": "cit-0057",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-13"
+  },
+  {
+    "id": "cit-0058",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-12"
+  },
+  {
+    "id": "cit-0059",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-02"
+  },
+  {
+    "id": "cit-0060",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-30"
+  },
+  {
+    "id": "cit-0061",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-13"
+  },
+  {
+    "id": "cit-0062",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-07"
+  },
+  {
+    "id": "cit-0063",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-01"
+  },
+  {
+    "id": "cit-0064",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-21"
+  },
+  {
+    "id": "cit-0065",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-08"
+  },
+  {
+    "id": "cit-0066",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-27"
+  },
+  {
+    "id": "cit-0067",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-23"
+  },
+  {
+    "id": "cit-0068",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-14"
+  },
+  {
+    "id": "cit-0069",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-15"
+  },
+  {
+    "id": "cit-0070",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-10"
+  },
+  {
+    "id": "cit-0071",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-10"
+  },
+  {
+    "id": "cit-0072",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-19"
+  },
+  {
+    "id": "cit-0073",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-03"
+  },
+  {
+    "id": "cit-0074",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-01"
+  },
+  {
+    "id": "cit-0075",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-22"
+  },
+  {
+    "id": "cit-0076",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-09-29"
+  },
+  {
+    "id": "cit-0077",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-25"
+  },
+  {
+    "id": "cit-0078",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-04"
+  },
+  {
+    "id": "cit-0079",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-21"
+  },
+  {
+    "id": "cit-0080",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-09"
+  },
+  {
+    "id": "cit-0081",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-31"
+  },
+  {
+    "id": "cit-0082",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-29"
+  },
+  {
+    "id": "cit-0083",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-19"
+  },
+  {
+    "id": "cit-0084",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-31"
+  },
+  {
+    "id": "cit-0085",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-21"
+  },
+  {
+    "id": "cit-0086",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-18"
+  },
+  {
+    "id": "cit-0087",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-09-11"
+  },
+  {
+    "id": "cit-0088",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-08"
+  },
+  {
+    "id": "cit-0089",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-11"
+  },
+  {
+    "id": "cit-0090",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-25"
+  },
+  {
+    "id": "cit-0091",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": false,
+    "iscritto_il": "2026-12-22"
+  },
+  {
+    "id": "cit-0092",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-29"
+  },
+  {
+    "id": "cit-0093",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-13"
+  },
+  {
+    "id": "cit-0094",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-06"
+  },
+  {
+    "id": "cit-0095",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-10"
+  },
+  {
+    "id": "cit-0096",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "18-24",
+    "residente": false,
+    "iscritto_il": "2026-10-22"
+  },
+  {
+    "id": "cit-0097",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-15"
+  },
+  {
+    "id": "cit-0098",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-09-21"
+  },
+  {
+    "id": "cit-0099",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-14"
+  },
+  {
+    "id": "cit-0100",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-27"
+  },
+  {
+    "id": "cit-0101",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-09"
+  },
+  {
+    "id": "cit-0102",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-13"
+  },
+  {
+    "id": "cit-0103",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-28"
+  },
+  {
+    "id": "cit-0104",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-06"
+  },
+  {
+    "id": "cit-0105",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-09-22"
+  },
+  {
+    "id": "cit-0106",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-27"
+  },
+  {
+    "id": "cit-0107",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-09-26"
+  },
+  {
+    "id": "cit-0108",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-05"
+  },
+  {
+    "id": "cit-0109",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-23"
+  },
+  {
+    "id": "cit-0110",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-01"
+  },
+  {
+    "id": "cit-0111",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-07"
+  },
+  {
+    "id": "cit-0112",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-27"
+  },
+  {
+    "id": "cit-0113",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-31"
+  },
+  {
+    "id": "cit-0114",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-17"
+  },
+  {
+    "id": "cit-0115",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-04"
+  },
+  {
+    "id": "cit-0116",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-14"
+  },
+  {
+    "id": "cit-0117",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-17"
+  },
+  {
+    "id": "cit-0118",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-12-02"
+  },
+  {
+    "id": "cit-0119",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-26"
+  },
+  {
+    "id": "cit-0120",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-11"
+  },
+  {
+    "id": "cit-0121",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-25"
+  },
+  {
+    "id": "cit-0122",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-11-14"
+  },
+  {
+    "id": "cit-0123",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-25"
+  },
+  {
+    "id": "cit-0124",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-10"
+  },
+  {
+    "id": "cit-0125",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-06"
+  },
+  {
+    "id": "cit-0126",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-13"
+  },
+  {
+    "id": "cit-0127",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-07"
+  },
+  {
+    "id": "cit-0128",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": false,
+    "iscritto_il": "2026-12-11"
+  },
+  {
+    "id": "cit-0129",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": false,
+    "iscritto_il": "2026-12-16"
+  },
+  {
+    "id": "cit-0130",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-26"
+  },
+  {
+    "id": "cit-0131",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-29"
+  },
+  {
+    "id": "cit-0132",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-24"
+  },
+  {
+    "id": "cit-0133",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-06"
+  },
+  {
+    "id": "cit-0134",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-01"
+  },
+  {
+    "id": "cit-0135",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-04"
+  },
+  {
+    "id": "cit-0136",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-28"
+  },
+  {
+    "id": "cit-0137",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-16"
+  },
+  {
+    "id": "cit-0138",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-19"
+  },
+  {
+    "id": "cit-0139",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-12"
+  },
+  {
+    "id": "cit-0140",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-09"
+  },
+  {
+    "id": "cit-0141",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-10"
+  },
+  {
+    "id": "cit-0142",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-06"
+  },
+  {
+    "id": "cit-0143",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-10"
+  },
+  {
+    "id": "cit-0144",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-27"
+  },
+  {
+    "id": "cit-0145",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-02"
+  },
+  {
+    "id": "cit-0146",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-10"
+  },
+  {
+    "id": "cit-0147",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-09"
+  },
+  {
+    "id": "cit-0148",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-24"
+  },
+  {
+    "id": "cit-0149",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-20"
+  },
+  {
+    "id": "cit-0150",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-15"
+  },
+  {
+    "id": "cit-0151",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": false,
+    "iscritto_il": "2026-11-19"
+  },
+  {
+    "id": "cit-0152",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-26"
+  },
+  {
+    "id": "cit-0153",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-10"
+  },
+  {
+    "id": "cit-0154",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-08"
+  },
+  {
+    "id": "cit-0155",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-29"
+  },
+  {
+    "id": "cit-0156",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-08"
+  },
+  {
+    "id": "cit-0157",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-14"
+  },
+  {
+    "id": "cit-0158",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-27"
+  },
+  {
+    "id": "cit-0159",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-05"
+  },
+  {
+    "id": "cit-0160",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-12"
+  },
+  {
+    "id": "cit-0161",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-02"
+  },
+  {
+    "id": "cit-0162",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-16"
+  },
+  {
+    "id": "cit-0163",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-28"
+  },
+  {
+    "id": "cit-0164",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-23"
+  },
+  {
+    "id": "cit-0165",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-25"
+  },
+  {
+    "id": "cit-0166",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-25"
+  },
+  {
+    "id": "cit-0167",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-09"
+  },
+  {
+    "id": "cit-0168",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-11-03"
+  },
+  {
+    "id": "cit-0169",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-27"
+  },
+  {
+    "id": "cit-0170",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-12"
+  },
+  {
+    "id": "cit-0171",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-26"
+  },
+  {
+    "id": "cit-0172",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2027-01-05"
+  },
+  {
+    "id": "cit-0173",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-06"
+  },
+  {
+    "id": "cit-0174",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-15"
+  },
+  {
+    "id": "cit-0175",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-11"
+  },
+  {
+    "id": "cit-0176",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-13"
+  },
+  {
+    "id": "cit-0177",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-25"
+  },
+  {
+    "id": "cit-0178",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-10"
+  },
+  {
+    "id": "cit-0179",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-10"
+  },
+  {
+    "id": "cit-0180",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2027-01-18"
+  },
+  {
+    "id": "cit-0181",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-01"
+  },
+  {
+    "id": "cit-0182",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-02"
+  },
+  {
+    "id": "cit-0183",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-20"
+  },
+  {
+    "id": "cit-0184",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-20"
+  },
+  {
+    "id": "cit-0185",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-18"
+  },
+  {
+    "id": "cit-0186",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-28"
+  },
+  {
+    "id": "cit-0187",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-23"
+  },
+  {
+    "id": "cit-0188",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-01"
+  },
+  {
+    "id": "cit-0189",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "14-17",
+    "residente": false,
+    "iscritto_il": "2026-10-05"
+  },
+  {
+    "id": "cit-0190",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-04"
+  },
+  {
+    "id": "cit-0191",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-17"
+  },
+  {
+    "id": "cit-0192",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-27"
+  },
+  {
+    "id": "cit-0193",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-18"
+  },
+  {
+    "id": "cit-0194",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-18"
+  },
+  {
+    "id": "cit-0195",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-26"
+  },
+  {
+    "id": "cit-0196",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-28"
+  },
+  {
+    "id": "cit-0197",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-26"
+  },
+  {
+    "id": "cit-0198",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-17"
+  },
+  {
+    "id": "cit-0199",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-13"
+  },
+  {
+    "id": "cit-0200",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-17"
+  },
+  {
+    "id": "cit-0201",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-11"
+  },
+  {
+    "id": "cit-0202",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-15"
+  },
+  {
+    "id": "cit-0203",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-04"
+  },
+  {
+    "id": "cit-0204",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-26"
+  },
+  {
+    "id": "cit-0205",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-03"
+  },
+  {
+    "id": "cit-0206",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-09"
+  },
+  {
+    "id": "cit-0207",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-06"
+  },
+  {
+    "id": "cit-0208",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-22"
+  },
+  {
+    "id": "cit-0209",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-12"
+  },
+  {
+    "id": "cit-0210",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-04"
+  },
+  {
+    "id": "cit-0211",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-24"
+  },
+  {
+    "id": "cit-0212",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-25"
+  },
+  {
+    "id": "cit-0213",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-20"
+  },
+  {
+    "id": "cit-0214",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-04"
+  },
+  {
+    "id": "cit-0215",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-13"
+  },
+  {
+    "id": "cit-0216",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-09-06"
+  },
+  {
+    "id": "cit-0217",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-24"
+  },
+  {
+    "id": "cit-0218",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-08"
+  },
+  {
+    "id": "cit-0219",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-12-08"
+  },
+  {
+    "id": "cit-0220",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-30"
+  },
+  {
+    "id": "cit-0221",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-31"
+  },
+  {
+    "id": "cit-0222",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-07"
+  },
+  {
+    "id": "cit-0223",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-11"
+  },
+  {
+    "id": "cit-0224",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-20"
+  },
+  {
+    "id": "cit-0225",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-18"
+  },
+  {
+    "id": "cit-0226",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-25"
+  },
+  {
+    "id": "cit-0227",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-16"
+  },
+  {
+    "id": "cit-0228",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-02"
+  },
+  {
+    "id": "cit-0229",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-04"
+  },
+  {
+    "id": "cit-0230",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-30"
+  },
+  {
+    "id": "cit-0231",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-27"
+  },
+  {
+    "id": "cit-0232",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-01"
+  },
+  {
+    "id": "cit-0233",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-11"
+  },
+  {
+    "id": "cit-0234",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-18"
+  },
+  {
+    "id": "cit-0235",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-07"
+  },
+  {
+    "id": "cit-0236",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-16"
+  },
+  {
+    "id": "cit-0237",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-24"
+  },
+  {
+    "id": "cit-0238",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-31"
+  },
+  {
+    "id": "cit-0239",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-30"
+  },
+  {
+    "id": "cit-0240",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-03"
+  },
+  {
+    "id": "cit-0241",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-08"
+  },
+  {
+    "id": "cit-0242",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-11"
+  },
+  {
+    "id": "cit-0243",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-01"
+  },
+  {
+    "id": "cit-0244",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-28"
+  },
+  {
+    "id": "cit-0245",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-01"
+  },
+  {
+    "id": "cit-0246",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-25"
+  },
+  {
+    "id": "cit-0247",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-22"
+  },
+  {
+    "id": "cit-0248",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-09"
+  },
+  {
+    "id": "cit-0249",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-07"
+  },
+  {
+    "id": "cit-0250",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-10-30"
+  },
+  {
+    "id": "cit-0251",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-24"
+  },
+  {
+    "id": "cit-0252",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-13"
+  },
+  {
+    "id": "cit-0253",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-26"
+  },
+  {
+    "id": "cit-0254",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-01"
+  },
+  {
+    "id": "cit-0255",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-24"
+  },
+  {
+    "id": "cit-0256",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-18"
+  },
+  {
+    "id": "cit-0257",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-19"
+  },
+  {
+    "id": "cit-0258",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-03"
+  },
+  {
+    "id": "cit-0259",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-14"
+  },
+  {
+    "id": "cit-0260",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-21"
+  },
+  {
+    "id": "cit-0261",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-10"
+  },
+  {
+    "id": "cit-0262",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-21"
+  },
+  {
+    "id": "cit-0263",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-22"
+  },
+  {
+    "id": "cit-0264",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-07"
+  },
+  {
+    "id": "cit-0265",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-05"
+  },
+  {
+    "id": "cit-0266",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-26"
+  },
+  {
+    "id": "cit-0267",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-19"
+  },
+  {
+    "id": "cit-0268",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-04"
+  },
+  {
+    "id": "cit-0269",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-10"
+  },
+  {
+    "id": "cit-0270",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-17"
+  },
+  {
+    "id": "cit-0271",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-20"
+  },
+  {
+    "id": "cit-0272",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-20"
+  },
+  {
+    "id": "cit-0273",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-19"
+  },
+  {
+    "id": "cit-0274",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-23"
+  },
+  {
+    "id": "cit-0275",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "25-34",
+    "residente": false,
+    "iscritto_il": "2026-10-20"
+  },
+  {
+    "id": "cit-0276",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-18"
+  },
+  {
+    "id": "cit-0277",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-14"
+  },
+  {
+    "id": "cit-0278",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-20"
+  },
+  {
+    "id": "cit-0279",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-25"
+  },
+  {
+    "id": "cit-0280",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-30"
+  },
+  {
+    "id": "cit-0281",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-04"
+  },
+  {
+    "id": "cit-0282",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-10"
+  },
+  {
+    "id": "cit-0283",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-14"
+  },
+  {
+    "id": "cit-0284",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-06"
+  },
+  {
+    "id": "cit-0285",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-20"
+  },
+  {
+    "id": "cit-0286",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-11"
+  },
+  {
+    "id": "cit-0287",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-17"
+  },
+  {
+    "id": "cit-0288",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-21"
+  },
+  {
+    "id": "cit-0289",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-04"
+  },
+  {
+    "id": "cit-0290",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-07"
+  },
+  {
+    "id": "cit-0291",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-08"
+  },
+  {
+    "id": "cit-0292",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-13"
+  },
+  {
+    "id": "cit-0293",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-05"
+  },
+  {
+    "id": "cit-0294",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-29"
+  },
+  {
+    "id": "cit-0295",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "14-17",
+    "residente": false,
+    "iscritto_il": "2026-09-07"
+  },
+  {
+    "id": "cit-0296",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-20"
+  },
+  {
+    "id": "cit-0297",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-19"
+  },
+  {
+    "id": "cit-0298",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-24"
+  },
+  {
+    "id": "cit-0299",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-05"
+  },
+  {
+    "id": "cit-0300",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-26"
+  },
+  {
+    "id": "cit-0301",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-07"
+  },
+  {
+    "id": "cit-0302",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-22"
+  },
+  {
+    "id": "cit-0303",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-29"
+  },
+  {
+    "id": "cit-0304",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-23"
+  },
+  {
+    "id": "cit-0305",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-28"
+  },
+  {
+    "id": "cit-0306",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-25"
+  },
+  {
+    "id": "cit-0307",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-29"
+  },
+  {
+    "id": "cit-0308",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-20"
+  },
+  {
+    "id": "cit-0309",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-16"
+  },
+  {
+    "id": "cit-0310",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-15"
+  },
+  {
+    "id": "cit-0311",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-31"
+  },
+  {
+    "id": "cit-0312",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-10-23"
+  },
+  {
+    "id": "cit-0313",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-28"
+  },
+  {
+    "id": "cit-0314",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-10-01"
+  },
+  {
+    "id": "cit-0315",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-18"
+  },
+  {
+    "id": "cit-0316",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-01"
+  },
+  {
+    "id": "cit-0317",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-11"
+  },
+  {
+    "id": "cit-0318",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": false,
+    "iscritto_il": "2026-09-13"
+  },
+  {
+    "id": "cit-0319",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-13"
+  },
+  {
+    "id": "cit-0320",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-16"
+  },
+  {
+    "id": "cit-0321",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-16"
+  },
+  {
+    "id": "cit-0322",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-27"
+  },
+  {
+    "id": "cit-0323",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-12"
+  },
+  {
+    "id": "cit-0324",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-15"
+  },
+  {
+    "id": "cit-0325",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-13"
+  },
+  {
+    "id": "cit-0326",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-25"
+  },
+  {
+    "id": "cit-0327",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-26"
+  },
+  {
+    "id": "cit-0328",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": false,
+    "iscritto_il": "2026-12-18"
+  },
+  {
+    "id": "cit-0329",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-08"
+  },
+  {
+    "id": "cit-0330",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-28"
+  },
+  {
+    "id": "cit-0331",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-02"
+  },
+  {
+    "id": "cit-0332",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-08"
+  },
+  {
+    "id": "cit-0333",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-07"
+  },
+  {
+    "id": "cit-0334",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-10"
+  },
+  {
+    "id": "cit-0335",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-20"
+  },
+  {
+    "id": "cit-0336",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-12"
+  },
+  {
+    "id": "cit-0337",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-10-14"
+  },
+  {
+    "id": "cit-0338",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-18"
+  },
+  {
+    "id": "cit-0339",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-16"
+  },
+  {
+    "id": "cit-0340",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-29"
+  },
+  {
+    "id": "cit-0341",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": false,
+    "iscritto_il": "2026-11-19"
+  },
+  {
+    "id": "cit-0342",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-20"
+  },
+  {
+    "id": "cit-0343",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-07"
+  },
+  {
+    "id": "cit-0344",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-06"
+  },
+  {
+    "id": "cit-0345",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-24"
+  },
+  {
+    "id": "cit-0346",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-15"
+  },
+  {
+    "id": "cit-0347",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": false,
+    "iscritto_il": "2026-10-23"
+  },
+  {
+    "id": "cit-0348",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-18"
+  },
+  {
+    "id": "cit-0349",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-06"
+  },
+  {
+    "id": "cit-0350",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-08"
+  },
+  {
+    "id": "cit-0351",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": false,
+    "iscritto_il": "2027-01-05"
+  },
+  {
+    "id": "cit-0352",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-21"
+  },
+  {
+    "id": "cit-0353",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-15"
+  },
+  {
+    "id": "cit-0354",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-02"
+  },
+  {
+    "id": "cit-0355",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-08"
+  },
+  {
+    "id": "cit-0356",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2027-01-14"
+  },
+  {
+    "id": "cit-0357",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-09-26"
+  },
+  {
+    "id": "cit-0358",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-27"
+  },
+  {
+    "id": "cit-0359",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-27"
+  },
+  {
+    "id": "cit-0360",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-28"
+  },
+  {
+    "id": "cit-0361",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-07"
+  },
+  {
+    "id": "cit-0362",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-05"
+  },
+  {
+    "id": "cit-0363",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "18-24",
+    "residente": false,
+    "iscritto_il": "2027-01-08"
+  },
+  {
+    "id": "cit-0364",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-30"
+  },
+  {
+    "id": "cit-0365",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-12"
+  },
+  {
+    "id": "cit-0366",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": false,
+    "iscritto_il": "2027-01-16"
+  },
+  {
+    "id": "cit-0367",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-25"
+  },
+  {
+    "id": "cit-0368",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-23"
+  },
+  {
+    "id": "cit-0369",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-14"
+  },
+  {
+    "id": "cit-0370",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "14-17",
+    "residente": false,
+    "iscritto_il": "2026-11-26"
+  },
+  {
+    "id": "cit-0371",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2027-01-05"
+  },
+  {
+    "id": "cit-0372",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-05"
+  },
+  {
+    "id": "cit-0373",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-04"
+  },
+  {
+    "id": "cit-0374",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-12"
+  },
+  {
+    "id": "cit-0375",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-13"
+  },
+  {
+    "id": "cit-0376",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-09-08"
+  },
+  {
+    "id": "cit-0377",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-27"
+  },
+  {
+    "id": "cit-0378",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-25"
+  },
+  {
+    "id": "cit-0379",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-07"
+  },
+  {
+    "id": "cit-0380",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-09-23"
+  },
+  {
+    "id": "cit-0381",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-12-15"
+  },
+  {
+    "id": "cit-0382",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-24"
+  },
+  {
+    "id": "cit-0383",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-06"
+  },
+  {
+    "id": "cit-0384",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-12"
+  },
+  {
+    "id": "cit-0385",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": false,
+    "iscritto_il": "2026-09-27"
+  },
+  {
+    "id": "cit-0386",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-26"
+  },
+  {
+    "id": "cit-0387",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-26"
+  },
+  {
+    "id": "cit-0388",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-05"
+  },
+  {
+    "id": "cit-0389",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-10-12"
+  },
+  {
+    "id": "cit-0390",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-07"
+  },
+  {
+    "id": "cit-0391",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-12"
+  },
+  {
+    "id": "cit-0392",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-21"
+  },
+  {
+    "id": "cit-0393",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-06"
+  },
+  {
+    "id": "cit-0394",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-31"
+  },
+  {
+    "id": "cit-0395",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-28"
+  },
+  {
+    "id": "cit-0396",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-07"
+  },
+  {
+    "id": "cit-0397",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-11"
+  },
+  {
+    "id": "cit-0398",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-09"
+  },
+  {
+    "id": "cit-0399",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-02"
+  },
+  {
+    "id": "cit-0400",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-01"
+  },
+  {
+    "id": "cit-0401",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-27"
+  },
+  {
+    "id": "cit-0402",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-06"
+  },
+  {
+    "id": "cit-0403",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": false,
+    "iscritto_il": "2027-01-17"
+  },
+  {
+    "id": "cit-0404",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-11"
+  },
+  {
+    "id": "cit-0405",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-27"
+  },
+  {
+    "id": "cit-0406",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-12"
+  },
+  {
+    "id": "cit-0407",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-24"
+  },
+  {
+    "id": "cit-0408",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-29"
+  },
+  {
+    "id": "cit-0409",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-18"
+  },
+  {
+    "id": "cit-0410",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-06"
+  },
+  {
+    "id": "cit-0411",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-13"
+  },
+  {
+    "id": "cit-0412",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-24"
+  },
+  {
+    "id": "cit-0413",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-29"
+  },
+  {
+    "id": "cit-0414",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-01"
+  },
+  {
+    "id": "cit-0415",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-14"
+  },
+  {
+    "id": "cit-0416",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-20"
+  },
+  {
+    "id": "cit-0417",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-17"
+  },
+  {
+    "id": "cit-0418",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-22"
+  },
+  {
+    "id": "cit-0419",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-22"
+  },
+  {
+    "id": "cit-0420",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-05"
+  },
+  {
+    "id": "cit-0421",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-16"
+  },
+  {
+    "id": "cit-0422",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-06"
+  },
+  {
+    "id": "cit-0423",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-03"
+  },
+  {
+    "id": "cit-0424",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-28"
+  },
+  {
+    "id": "cit-0425",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-03"
+  },
+  {
+    "id": "cit-0426",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-05"
+  },
+  {
+    "id": "cit-0427",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-27"
+  },
+  {
+    "id": "cit-0428",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-12-25"
+  },
+  {
+    "id": "cit-0429",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-18"
+  },
+  {
+    "id": "cit-0430",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-16"
+  },
+  {
+    "id": "cit-0431",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": false,
+    "iscritto_il": "2026-11-19"
+  },
+  {
+    "id": "cit-0432",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-12"
+  },
+  {
+    "id": "cit-0433",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-29"
+  },
+  {
+    "id": "cit-0434",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2027-01-17"
+  },
+  {
+    "id": "cit-0435",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-21"
+  },
+  {
+    "id": "cit-0436",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-17"
+  },
+  {
+    "id": "cit-0437",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-17"
+  },
+  {
+    "id": "cit-0438",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-29"
+  },
+  {
+    "id": "cit-0439",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-27"
+  },
+  {
+    "id": "cit-0440",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-12-20"
+  },
+  {
+    "id": "cit-0441",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-01"
+  },
+  {
+    "id": "cit-0442",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-09"
+  },
+  {
+    "id": "cit-0443",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-30"
+  },
+  {
+    "id": "cit-0444",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-14"
+  },
+  {
+    "id": "cit-0445",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-10"
+  },
+  {
+    "id": "cit-0446",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-16"
+  },
+  {
+    "id": "cit-0447",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-23"
+  },
+  {
+    "id": "cit-0448",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-18"
+  },
+  {
+    "id": "cit-0449",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-08"
+  },
+  {
+    "id": "cit-0450",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-09-10"
+  },
+  {
+    "id": "cit-0451",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-11"
+  },
+  {
+    "id": "cit-0452",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-25"
+  },
+  {
+    "id": "cit-0453",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-01"
+  },
+  {
+    "id": "cit-0454",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-08"
+  },
+  {
+    "id": "cit-0455",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-08"
+  },
+  {
+    "id": "cit-0456",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-02"
+  },
+  {
+    "id": "cit-0457",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-24"
+  },
+  {
+    "id": "cit-0458",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-06"
+  },
+  {
+    "id": "cit-0459",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-12-04"
+  },
+  {
+    "id": "cit-0460",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-08"
+  },
+  {
+    "id": "cit-0461",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-12"
+  },
+  {
+    "id": "cit-0462",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-19"
+  },
+  {
+    "id": "cit-0463",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-16"
+  },
+  {
+    "id": "cit-0464",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-18"
+  },
+  {
+    "id": "cit-0465",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-21"
+  },
+  {
+    "id": "cit-0466",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-06"
+  },
+  {
+    "id": "cit-0467",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-10"
+  },
+  {
+    "id": "cit-0468",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-01"
+  },
+  {
+    "id": "cit-0469",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-06"
+  },
+  {
+    "id": "cit-0470",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-20"
+  },
+  {
+    "id": "cit-0471",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-10"
+  },
+  {
+    "id": "cit-0472",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": false,
+    "iscritto_il": "2026-09-08"
+  },
+  {
+    "id": "cit-0473",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-09"
+  },
+  {
+    "id": "cit-0474",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-26"
+  },
+  {
+    "id": "cit-0475",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-02"
+  },
+  {
+    "id": "cit-0476",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-09-13"
+  },
+  {
+    "id": "cit-0477",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-31"
+  },
+  {
+    "id": "cit-0478",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-10"
+  },
+  {
+    "id": "cit-0479",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-13"
+  },
+  {
+    "id": "cit-0480",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-01"
+  },
+  {
+    "id": "cit-0481",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-21"
+  },
+  {
+    "id": "cit-0482",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-09"
+  },
+  {
+    "id": "cit-0483",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-17"
+  },
+  {
+    "id": "cit-0484",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-28"
+  },
+  {
+    "id": "cit-0485",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-08"
+  },
+  {
+    "id": "cit-0486",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-17"
+  },
+  {
+    "id": "cit-0487",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-16"
+  },
+  {
+    "id": "cit-0488",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-12-31"
+  },
+  {
+    "id": "cit-0489",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-08"
+  },
+  {
+    "id": "cit-0490",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-05"
+  },
+  {
+    "id": "cit-0491",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-04"
+  },
+  {
+    "id": "cit-0492",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-26"
+  },
+  {
+    "id": "cit-0493",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-27"
+  },
+  {
+    "id": "cit-0494",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-27"
+  },
+  {
+    "id": "cit-0495",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-30"
+  },
+  {
+    "id": "cit-0496",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-13"
+  },
+  {
+    "id": "cit-0497",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-04"
+  },
+  {
+    "id": "cit-0498",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-22"
+  },
+  {
+    "id": "cit-0499",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-09-04"
+  },
+  {
+    "id": "cit-0500",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-17"
+  },
+  {
+    "id": "cit-0501",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-08"
+  },
+  {
+    "id": "cit-0502",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": false,
+    "iscritto_il": "2026-09-05"
+  },
+  {
+    "id": "cit-0503",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-09-23"
+  },
+  {
+    "id": "cit-0504",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-11"
+  },
+  {
+    "id": "cit-0505",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-15"
+  },
+  {
+    "id": "cit-0506",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-20"
+  },
+  {
+    "id": "cit-0507",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-12"
+  },
+  {
+    "id": "cit-0508",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-10-22"
+  },
+  {
+    "id": "cit-0509",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-16"
+  },
+  {
+    "id": "cit-0510",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-16"
+  },
+  {
+    "id": "cit-0511",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-02"
+  },
+  {
+    "id": "cit-0512",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-05"
+  },
+  {
+    "id": "cit-0513",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-22"
+  },
+  {
+    "id": "cit-0514",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-28"
+  },
+  {
+    "id": "cit-0515",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-18"
+  },
+  {
+    "id": "cit-0516",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-20"
+  },
+  {
+    "id": "cit-0517",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-18"
+  },
+  {
+    "id": "cit-0518",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-14"
+  },
+  {
+    "id": "cit-0519",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-20"
+  },
+  {
+    "id": "cit-0520",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-11"
+  },
+  {
+    "id": "cit-0521",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-19"
+  },
+  {
+    "id": "cit-0522",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-11"
+  },
+  {
+    "id": "cit-0523",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-15"
+  },
+  {
+    "id": "cit-0524",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-20"
+  },
+  {
+    "id": "cit-0525",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-14"
+  },
+  {
+    "id": "cit-0526",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-31"
+  },
+  {
+    "id": "cit-0527",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-28"
+  },
+  {
+    "id": "cit-0528",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-14"
+  },
+  {
+    "id": "cit-0529",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-09-15"
+  },
+  {
+    "id": "cit-0530",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-10"
+  },
+  {
+    "id": "cit-0531",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-05"
+  },
+  {
+    "id": "cit-0532",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-18"
+  },
+  {
+    "id": "cit-0533",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-16"
+  },
+  {
+    "id": "cit-0534",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-10"
+  },
+  {
+    "id": "cit-0535",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-16"
+  },
+  {
+    "id": "cit-0536",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-20"
+  },
+  {
+    "id": "cit-0537",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-15"
+  },
+  {
+    "id": "cit-0538",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-13"
+  },
+  {
+    "id": "cit-0539",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-06"
+  },
+  {
+    "id": "cit-0540",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-14"
+  },
+  {
+    "id": "cit-0541",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-07"
+  },
+  {
+    "id": "cit-0542",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-01"
+  },
+  {
+    "id": "cit-0543",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-13"
+  },
+  {
+    "id": "cit-0544",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-02"
+  },
+  {
+    "id": "cit-0545",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-15"
+  },
+  {
+    "id": "cit-0546",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-29"
+  },
+  {
+    "id": "cit-0547",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-12"
+  },
+  {
+    "id": "cit-0548",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-28"
+  },
+  {
+    "id": "cit-0549",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-03"
+  },
+  {
+    "id": "cit-0550",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-09"
+  },
+  {
+    "id": "cit-0551",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": false,
+    "iscritto_il": "2026-12-12"
+  },
+  {
+    "id": "cit-0552",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-19"
+  },
+  {
+    "id": "cit-0553",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-19"
+  },
+  {
+    "id": "cit-0554",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-05"
+  },
+  {
+    "id": "cit-0555",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-01"
+  },
+  {
+    "id": "cit-0556",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-27"
+  },
+  {
+    "id": "cit-0557",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-21"
+  },
+  {
+    "id": "cit-0558",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-23"
+  },
+  {
+    "id": "cit-0559",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-23"
+  },
+  {
+    "id": "cit-0560",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-26"
+  },
+  {
+    "id": "cit-0561",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-09"
+  },
+  {
+    "id": "cit-0562",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-25"
+  },
+  {
+    "id": "cit-0563",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-24"
+  },
+  {
+    "id": "cit-0564",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-25"
+  },
+  {
+    "id": "cit-0565",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-21"
+  },
+  {
+    "id": "cit-0566",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-16"
+  },
+  {
+    "id": "cit-0567",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "14-17",
+    "residente": false,
+    "iscritto_il": "2026-10-20"
+  },
+  {
+    "id": "cit-0568",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-26"
+  },
+  {
+    "id": "cit-0569",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-23"
+  },
+  {
+    "id": "cit-0570",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-21"
+  },
+  {
+    "id": "cit-0571",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-25"
+  },
+  {
+    "id": "cit-0572",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-23"
+  },
+  {
+    "id": "cit-0573",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-09-13"
+  },
+  {
+    "id": "cit-0574",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-09"
+  },
+  {
+    "id": "cit-0575",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-07"
+  },
+  {
+    "id": "cit-0576",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-06"
+  },
+  {
+    "id": "cit-0577",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-17"
+  },
+  {
+    "id": "cit-0578",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-13"
+  },
+  {
+    "id": "cit-0579",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-30"
+  },
+  {
+    "id": "cit-0580",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-19"
+  },
+  {
+    "id": "cit-0581",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-06"
+  },
+  {
+    "id": "cit-0582",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-28"
+  },
+  {
+    "id": "cit-0583",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-19"
+  },
+  {
+    "id": "cit-0584",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-05"
+  },
+  {
+    "id": "cit-0585",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-15"
+  },
+  {
+    "id": "cit-0586",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-03"
+  },
+  {
+    "id": "cit-0587",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-29"
+  },
+  {
+    "id": "cit-0588",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-09-26"
+  },
+  {
+    "id": "cit-0589",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-13"
+  },
+  {
+    "id": "cit-0590",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": false,
+    "iscritto_il": "2026-12-31"
+  },
+  {
+    "id": "cit-0591",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-12"
+  },
+  {
+    "id": "cit-0592",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "18-24",
+    "residente": false,
+    "iscritto_il": "2027-01-23"
+  },
+  {
+    "id": "cit-0593",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-08"
+  },
+  {
+    "id": "cit-0594",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-08"
+  },
+  {
+    "id": "cit-0595",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-28"
+  },
+  {
+    "id": "cit-0596",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-11"
+  },
+  {
+    "id": "cit-0597",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-12"
+  },
+  {
+    "id": "cit-0598",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-13"
+  },
+  {
+    "id": "cit-0599",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-11"
+  },
+  {
+    "id": "cit-0600",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-14"
+  },
+  {
+    "id": "cit-0601",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-11"
+  },
+  {
+    "id": "cit-0602",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-30"
+  },
+  {
+    "id": "cit-0603",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-26"
+  },
+  {
+    "id": "cit-0604",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-31"
+  },
+  {
+    "id": "cit-0605",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-15"
+  },
+  {
+    "id": "cit-0606",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-10"
+  },
+  {
+    "id": "cit-0607",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-09"
+  },
+  {
+    "id": "cit-0608",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-11"
+  },
+  {
+    "id": "cit-0609",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-19"
+  },
+  {
+    "id": "cit-0610",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-11"
+  },
+  {
+    "id": "cit-0611",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-30"
+  },
+  {
+    "id": "cit-0612",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-24"
+  },
+  {
+    "id": "cit-0613",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-25"
+  },
+  {
+    "id": "cit-0614",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-01"
+  },
+  {
+    "id": "cit-0615",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-19"
+  },
+  {
+    "id": "cit-0616",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-23"
+  },
+  {
+    "id": "cit-0617",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-09"
+  },
+  {
+    "id": "cit-0618",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2027-01-22"
+  },
+  {
+    "id": "cit-0619",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-31"
+  },
+  {
+    "id": "cit-0620",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-21"
+  },
+  {
+    "id": "cit-0621",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-01"
+  },
+  {
+    "id": "cit-0622",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-31"
+  },
+  {
+    "id": "cit-0623",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-14"
+  },
+  {
+    "id": "cit-0624",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-20"
+  },
+  {
+    "id": "cit-0625",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-18"
+  },
+  {
+    "id": "cit-0626",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-03"
+  },
+  {
+    "id": "cit-0627",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-22"
+  },
+  {
+    "id": "cit-0628",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-24"
+  },
+  {
+    "id": "cit-0629",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-06"
+  },
+  {
+    "id": "cit-0630",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-06"
+  },
+  {
+    "id": "cit-0631",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-10"
+  },
+  {
+    "id": "cit-0632",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-10-11"
+  },
+  {
+    "id": "cit-0633",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-09-01"
+  },
+  {
+    "id": "cit-0634",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-09"
+  },
+  {
+    "id": "cit-0635",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-28"
+  },
+  {
+    "id": "cit-0636",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-09-05"
+  },
+  {
+    "id": "cit-0637",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-11-07"
+  },
+  {
+    "id": "cit-0638",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-31"
+  },
+  {
+    "id": "cit-0639",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-27"
+  },
+  {
+    "id": "cit-0640",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-31"
+  },
+  {
+    "id": "cit-0641",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": false,
+    "iscritto_il": "2026-09-24"
+  },
+  {
+    "id": "cit-0642",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-18"
+  },
+  {
+    "id": "cit-0643",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-17"
+  },
+  {
+    "id": "cit-0644",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-03"
+  },
+  {
+    "id": "cit-0645",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-30"
+  },
+  {
+    "id": "cit-0646",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-31"
+  },
+  {
+    "id": "cit-0647",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-03"
+  },
+  {
+    "id": "cit-0648",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-08"
+  },
+  {
+    "id": "cit-0649",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-22"
+  },
+  {
+    "id": "cit-0650",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-09"
+  },
+  {
+    "id": "cit-0651",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-26"
+  },
+  {
+    "id": "cit-0652",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-22"
+  },
+  {
+    "id": "cit-0653",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-24"
+  },
+  {
+    "id": "cit-0654",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-26"
+  },
+  {
+    "id": "cit-0655",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-02"
+  },
+  {
+    "id": "cit-0656",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-30"
+  },
+  {
+    "id": "cit-0657",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-25"
+  },
+  {
+    "id": "cit-0658",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-12"
+  },
+  {
+    "id": "cit-0659",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-08"
+  },
+  {
+    "id": "cit-0660",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-25"
+  },
+  {
+    "id": "cit-0661",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-30"
+  },
+  {
+    "id": "cit-0662",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-24"
+  },
+  {
+    "id": "cit-0663",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-18"
+  },
+  {
+    "id": "cit-0664",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-12"
+  },
+  {
+    "id": "cit-0665",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-20"
+  },
+  {
+    "id": "cit-0666",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-24"
+  },
+  {
+    "id": "cit-0667",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-09-17"
+  },
+  {
+    "id": "cit-0668",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-21"
+  },
+  {
+    "id": "cit-0669",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-20"
+  },
+  {
+    "id": "cit-0670",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-28"
+  },
+  {
+    "id": "cit-0671",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-19"
+  },
+  {
+    "id": "cit-0672",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-05"
+  },
+  {
+    "id": "cit-0673",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-14"
+  },
+  {
+    "id": "cit-0674",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-23"
+  },
+  {
+    "id": "cit-0675",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-07"
+  },
+  {
+    "id": "cit-0676",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-15"
+  },
+  {
+    "id": "cit-0677",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-22"
+  },
+  {
+    "id": "cit-0678",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-12"
+  },
+  {
+    "id": "cit-0679",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-13"
+  },
+  {
+    "id": "cit-0680",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-28"
+  },
+  {
+    "id": "cit-0681",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-02"
+  },
+  {
+    "id": "cit-0682",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-25"
+  },
+  {
+    "id": "cit-0683",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-10"
+  },
+  {
+    "id": "cit-0684",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-16"
+  },
+  {
+    "id": "cit-0685",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-22"
+  },
+  {
+    "id": "cit-0686",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-24"
+  },
+  {
+    "id": "cit-0687",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-13"
+  },
+  {
+    "id": "cit-0688",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-22"
+  },
+  {
+    "id": "cit-0689",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-18"
+  },
+  {
+    "id": "cit-0690",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-01"
+  },
+  {
+    "id": "cit-0691",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-02"
+  },
+  {
+    "id": "cit-0692",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-04"
+  },
+  {
+    "id": "cit-0693",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-27"
+  },
+  {
+    "id": "cit-0694",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-09-19"
+  },
+  {
+    "id": "cit-0695",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-10"
+  },
+  {
+    "id": "cit-0696",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-22"
+  },
+  {
+    "id": "cit-0697",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-26"
+  },
+  {
+    "id": "cit-0698",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-04"
+  },
+  {
+    "id": "cit-0699",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-02"
+  },
+  {
+    "id": "cit-0700",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-04"
+  },
+  {
+    "id": "cit-0701",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-15"
+  },
+  {
+    "id": "cit-0702",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-16"
+  },
+  {
+    "id": "cit-0703",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-02"
+  },
+  {
+    "id": "cit-0704",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-25"
+  },
+  {
+    "id": "cit-0705",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-29"
+  },
+  {
+    "id": "cit-0706",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-18"
+  },
+  {
+    "id": "cit-0707",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-07"
+  },
+  {
+    "id": "cit-0708",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2027-01-19"
+  },
+  {
+    "id": "cit-0709",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-29"
+  },
+  {
+    "id": "cit-0710",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-22"
+  },
+  {
+    "id": "cit-0711",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-20"
+  },
+  {
+    "id": "cit-0712",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-17"
+  },
+  {
+    "id": "cit-0713",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-01"
+  },
+  {
+    "id": "cit-0714",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-13"
+  },
+  {
+    "id": "cit-0715",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-08"
+  },
+  {
+    "id": "cit-0716",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-04"
+  },
+  {
+    "id": "cit-0717",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-11"
+  },
+  {
+    "id": "cit-0718",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-04"
+  },
+  {
+    "id": "cit-0719",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-17"
+  },
+  {
+    "id": "cit-0720",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-19"
+  },
+  {
+    "id": "cit-0721",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-26"
+  },
+  {
+    "id": "cit-0722",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-10"
+  },
+  {
+    "id": "cit-0723",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-17"
+  },
+  {
+    "id": "cit-0724",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-02"
+  },
+  {
+    "id": "cit-0725",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-09-22"
+  },
+  {
+    "id": "cit-0726",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-09-30"
+  },
+  {
+    "id": "cit-0727",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-16"
+  },
+  {
+    "id": "cit-0728",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-22"
+  },
+  {
+    "id": "cit-0729",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-13"
+  },
+  {
+    "id": "cit-0730",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-16"
+  },
+  {
+    "id": "cit-0731",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-07"
+  },
+  {
+    "id": "cit-0732",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-17"
+  },
+  {
+    "id": "cit-0733",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": false,
+    "iscritto_il": "2026-12-06"
+  },
+  {
+    "id": "cit-0734",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-25"
+  },
+  {
+    "id": "cit-0735",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-23"
+  },
+  {
+    "id": "cit-0736",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-06"
+  },
+  {
+    "id": "cit-0737",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-08"
+  },
+  {
+    "id": "cit-0738",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-13"
+  },
+  {
+    "id": "cit-0739",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-24"
+  },
+  {
+    "id": "cit-0740",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-24"
+  },
+  {
+    "id": "cit-0741",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-13"
+  },
+  {
+    "id": "cit-0742",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2027-01-18"
+  },
+  {
+    "id": "cit-0743",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-09-18"
+  },
+  {
+    "id": "cit-0744",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-09-07"
+  },
+  {
+    "id": "cit-0745",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-20"
+  },
+  {
+    "id": "cit-0746",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-24"
+  },
+  {
+    "id": "cit-0747",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-12-27"
+  },
+  {
+    "id": "cit-0748",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-08"
+  },
+  {
+    "id": "cit-0749",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-24"
+  },
+  {
+    "id": "cit-0750",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-08"
+  },
+  {
+    "id": "cit-0751",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-23"
+  },
+  {
+    "id": "cit-0752",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-13"
+  },
+  {
+    "id": "cit-0753",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-05"
+  },
+  {
+    "id": "cit-0754",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-23"
+  },
+  {
+    "id": "cit-0755",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-10-04"
+  },
+  {
+    "id": "cit-0756",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-12-05"
+  },
+  {
+    "id": "cit-0757",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-25"
+  },
+  {
+    "id": "cit-0758",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-12"
+  },
+  {
+    "id": "cit-0759",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-11-14"
+  },
+  {
+    "id": "cit-0760",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-15"
+  },
+  {
+    "id": "cit-0761",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-09-04"
+  },
+  {
+    "id": "cit-0762",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-28"
+  },
+  {
+    "id": "cit-0763",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": false,
+    "iscritto_il": "2026-12-29"
+  },
+  {
+    "id": "cit-0764",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": false,
+    "iscritto_il": "2027-01-19"
+  },
+  {
+    "id": "cit-0765",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-30"
+  },
+  {
+    "id": "cit-0766",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-17"
+  },
+  {
+    "id": "cit-0767",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-23"
+  },
+  {
+    "id": "cit-0768",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-20"
+  },
+  {
+    "id": "cit-0769",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-28"
+  },
+  {
+    "id": "cit-0770",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-10-07"
+  },
+  {
+    "id": "cit-0771",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-07"
+  },
+  {
+    "id": "cit-0772",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-20"
+  },
+  {
+    "id": "cit-0773",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2027-01-10"
+  },
+  {
+    "id": "cit-0774",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-04"
+  },
+  {
+    "id": "cit-0775",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-12"
+  },
+  {
+    "id": "cit-0776",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-10-19"
+  },
+  {
+    "id": "cit-0777",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2027-01-06"
+  },
+  {
+    "id": "cit-0778",
+    "quartiere_id": "qua-2",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-13"
+  },
+  {
+    "id": "cit-0779",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-09-16"
+  },
+  {
+    "id": "cit-0780",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-12-04"
+  },
+  {
+    "id": "cit-0781",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-29"
+  },
+  {
+    "id": "cit-0782",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2027-01-04"
+  },
+  {
+    "id": "cit-0783",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-13"
+  },
+  {
+    "id": "cit-0784",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-30"
+  },
+  {
+    "id": "cit-0785",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "14-17",
+    "residente": true,
+    "iscritto_il": "2026-10-19"
+  },
+  {
+    "id": "cit-0786",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-12"
+  },
+  {
+    "id": "cit-0787",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-29"
+  },
+  {
+    "id": "cit-0788",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-09-28"
+  },
+  {
+    "id": "cit-0789",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-12-02"
+  },
+  {
+    "id": "cit-0790",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-11-18"
+  },
+  {
+    "id": "cit-0791",
+    "quartiere_id": "qua-6",
+    "fascia_eta": "35-49",
+    "residente": true,
+    "iscritto_il": "2026-11-05"
+  },
+  {
+    "id": "cit-0792",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "18-24",
+    "residente": true,
+    "iscritto_il": "2026-09-23"
+  },
+  {
+    "id": "cit-0793",
+    "quartiere_id": "qua-3",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-06"
+  },
+  {
+    "id": "cit-0794",
+    "quartiere_id": "qua-4",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2026-10-01"
+  },
+  {
+    "id": "cit-0795",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-11-05"
+  },
+  {
+    "id": "cit-0796",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-12-27"
+  },
+  {
+    "id": "cit-0797",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-11-29"
+  },
+  {
+    "id": "cit-0798",
+    "quartiere_id": "qua-1",
+    "fascia_eta": "25-34",
+    "residente": true,
+    "iscritto_il": "2026-10-08"
+  },
+  {
+    "id": "cit-0799",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "50-64",
+    "residente": true,
+    "iscritto_il": "2027-01-19"
+  },
+  {
+    "id": "cit-0800",
+    "quartiere_id": "qua-5",
+    "fascia_eta": "65+",
+    "residente": true,
+    "iscritto_il": "2026-09-28"
+  }
+]

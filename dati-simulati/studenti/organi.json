@@ -1,0 +1,32 @@
+[
+  {
+    "id": "org-sa",
+    "nome": "Senato accademico",
+    "livello": "ateneo",
+    "posti_studenti": 3,
+    "mandato_anni": 2,
+    "giorni_convocazione": 7,
+    "giorni_invio_documenti": 5,
+    "fonti": "valori simulati: il modulo 1 li ricava da Statuto e regolamenti"
+  },
+  {
+    "id": "org-cda",
+    "nome": "Consiglio di amministrazione",
+    "livello": "ateneo",
+    "posti_studenti": 2,
+    "mandato_anni": 2,
+    "giorni_convocazione": 7,
+    "giorni_invio_documenti": 5,
+    "fonti": "valori simulati: il modulo 1 li ricava da Statuto e regolamenti"
+  },
+  {
+    "id": "org-dip",
+    "nome": "Consiglio di dipartimento (simulato)",
+    "livello": "dipartimento",
+    "posti_studenti": 4,
+    "mandato_anni": 2,
+    "giorni_convocazione": 5,
+    "giorni_invio_documenti": 3,
+    "fonti": "valori simulati: il modulo 1 li ricava da Statuto e regolamenti"
+  }
+]

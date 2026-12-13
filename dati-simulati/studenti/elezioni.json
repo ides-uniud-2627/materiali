@@ -1,0 +1,49 @@
+[
+  {
+    "anno": 2025,
+    "organo_id": "org-sa",
+    "aventi_diritto": 14534,
+    "votanti": 2742,
+    "schede_bianche": 61,
+    "liste": [
+      {
+        "nome": "NEXT UniUd",
+        "voti": 1548,
+        "seggi": null
+      },
+      {
+        "nome": "UDU Udine - Unione degli Universitari",
+        "voti": 1007,
+        "seggi": null
+      },
+      {
+        "nome": "EnoUniUD",
+        "voti": 126,
+        "seggi": null
+      }
+    ],
+    "fonte": "https://www.uniud.it/it/ateneo-uniud/elezioni-uniud/uniud-elezioni-studentesche/documenti-elezioni-studentesche-2025/risultati-elezioni.pdf",
+    "note": "votanti = schede scrutinate; seggi da ricavare"
+  },
+  {
+    "anno": 2025,
+    "organo_id": "org-cda",
+    "aventi_diritto": 14534,
+    "votanti": 2690,
+    "schede_bianche": 82,
+    "liste": [
+      {
+        "nome": "NEXT UniUd",
+        "voti": 1596,
+        "seggi": null
+      },
+      {
+        "nome": "UDU Udine - Unione degli Universitari",
+        "voti": 1012,
+        "seggi": null
+      }
+    ],
+    "fonte": "https://www.uniud.it/it/ateneo-uniud/elezioni-uniud/uniud-elezioni-studentesche/documenti-elezioni-studentesche-2025/risultati-elezioni.pdf",
+    "note": "votanti = schede scrutinate; seggi da ricavare"
+  }
+]

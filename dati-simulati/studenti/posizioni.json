@@ -1,0 +1,6398 @@
+[
+  {
+    "punto_id": "pun-0001",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0001",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0001",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0002",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0002",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0002",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0003",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0003",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0003",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0004",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0004",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0004",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0005",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0005",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0005",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0006",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0006",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0006",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0007",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0007",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0007",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0008",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0008",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0008",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0010",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0010",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0010",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0012",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0012",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0012",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0013",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0013",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0013",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0014",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0014",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0014",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0015",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0015",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0015",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0016",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0016",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0016",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0017",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0017",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0017",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0018",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0018",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0018",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0019",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0019",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0019",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0020",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0020",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0020",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0021",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0021",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0021",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0022",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0022",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0022",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0023",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0023",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0023",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0024",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0024",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0024",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0025",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0025",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0025",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0026",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0026",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0026",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0027",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0027",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0027",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0028",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0028",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0028",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0029",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0029",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0029",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0030",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0030",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0030",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0031",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0031",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0031",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0032",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0032",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0032",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0033",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0033",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0033",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0034",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0034",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0034",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0035",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0035",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0035",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0037",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0037",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0037",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0038",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0038",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0038",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0039",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0039",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0039",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0040",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0040",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0040",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0041",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0041",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0041",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0042",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0042",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0042",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0043",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0043",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0043",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0044",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0044",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0044",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0045",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0045",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0045",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0046",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0046",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0046",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0047",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0047",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0047",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0048",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0048",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0048",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0049",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0049",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0049",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0050",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0050",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0050",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0051",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0051",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0051",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0052",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0052",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0052",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0053",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0053",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0053",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0054",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0054",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0054",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0055",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0055",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0055",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0056",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0056",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0056",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0057",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0057",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0057",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0058",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0058",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0058",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0059",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0059",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0059",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0060",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0060",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0060",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0061",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0061",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0061",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0062",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0062",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0062",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0063",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0063",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0063",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0064",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0064",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0064",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0065",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0065",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0065",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0066",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0066",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0066",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0067",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0067",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0067",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0068",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0068",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0068",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0069",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0069",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0069",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0070",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0070",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0070",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0071",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0071",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0071",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0072",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0072",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0072",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0073",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0073",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0073",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0074",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0074",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0074",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0075",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0075",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0075",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0076",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0076",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0076",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0077",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0077",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0077",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0078",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0078",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0078",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0079",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0079",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0079",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0080",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0080",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0080",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0081",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0081",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0081",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0082",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0082",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0082",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0083",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0083",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0083",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0084",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0084",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0084",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0085",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0085",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0085",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0086",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0086",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0086",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0087",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0087",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0087",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0089",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0089",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0089",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0090",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0090",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0090",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0091",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0091",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0091",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0092",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0092",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0092",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0093",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0093",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0093",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0094",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0094",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0094",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0095",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0095",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0095",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0096",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0096",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0096",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0098",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0098",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0098",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0099",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0099",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0099",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0100",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0100",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0100",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0101",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0101",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0101",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0102",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0102",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0102",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0103",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0103",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0103",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0104",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0104",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0104",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0106",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0106",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0106",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0107",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0107",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0107",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0108",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0108",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0108",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0109",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0109",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0109",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0110",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0110",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0110",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0111",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0111",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0111",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0112",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0112",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0112",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0113",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0113",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0113",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0114",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0114",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0114",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0115",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0115",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0115",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0116",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0116",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0116",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0117",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0117",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0117",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0118",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0118",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0118",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0120",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0120",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0120",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0121",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0121",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0121",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0122",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0122",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0122",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0123",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0123",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0123",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0124",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0124",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0124",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0125",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0125",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0125",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0126",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0126",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0126",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0127",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0127",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0127",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0128",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0128",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0128",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0129",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0129",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0129",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0130",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0130",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0130",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0131",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0131",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0131",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0132",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0132",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0132",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0133",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0133",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0133",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0134",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0134",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0134",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0136",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0136",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0136",
+    "rappresentante_id": "rap-03",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0137",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0137",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0137",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0138",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0138",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0138",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0140",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0140",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0140",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0141",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0141",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0141",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0142",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0142",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0142",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0143",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0143",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0143",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0144",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0144",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0144",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0145",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0145",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0145",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0146",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0146",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0146",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0147",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0147",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0147",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0148",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0148",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0148",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0149",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0149",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0149",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0151",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0151",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0151",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0152",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0152",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0152",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0153",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0153",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0153",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0154",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0154",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0154",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0156",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0156",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0156",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0157",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0157",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0157",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0158",
+    "rappresentante_id": "rap-01",
+    "intervento": true,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0158",
+    "rappresentante_id": "rap-02",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0158",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0159",
+    "rappresentante_id": "rap-01",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0159",
+    "rappresentante_id": "rap-02",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0159",
+    "rappresentante_id": "rap-03",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0160",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0160",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0161",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0161",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0162",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0162",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0163",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0163",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0164",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0164",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0165",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0165",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0166",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0166",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0167",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0167",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0168",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0168",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0169",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0169",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0171",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0171",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0172",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0172",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0173",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0173",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0174",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0174",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0175",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0175",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0176",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0176",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0177",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0177",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0178",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0178",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0179",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0179",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0180",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0180",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0181",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0181",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0182",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0182",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0183",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0183",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0184",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0184",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0185",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0185",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0186",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0186",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0187",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0187",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0188",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0188",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0189",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0189",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0190",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0190",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0191",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0191",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0192",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0192",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0193",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0193",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0194",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0194",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0195",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0195",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0196",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0196",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0197",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0197",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0198",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0198",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0200",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0200",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0202",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0202",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0203",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0203",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0204",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0204",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0205",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0205",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0206",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0206",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0207",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0207",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0208",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0208",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0209",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0209",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0210",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0210",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0211",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0211",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0212",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0212",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0213",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0213",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0214",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0214",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0215",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0215",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0216",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0216",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0217",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0217",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0218",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0218",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0219",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0219",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0220",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0220",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0221",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0221",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0223",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0223",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0224",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0224",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0225",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0225",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0226",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0226",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0227",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0227",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0228",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0228",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0230",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0230",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0231",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0231",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0233",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0233",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0235",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0235",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0236",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0236",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0237",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0237",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0238",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0238",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0239",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0239",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0240",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0240",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0241",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0241",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0242",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0242",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0243",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0243",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0244",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0244",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0245",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0245",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0246",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0246",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0247",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0247",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0248",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0248",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0249",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0249",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0250",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0250",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0251",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0251",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0252",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0252",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0253",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0253",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0254",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0254",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0255",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0255",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0256",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0256",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0258",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0258",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0259",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0259",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0260",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0260",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0262",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0262",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0263",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0263",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0264",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0264",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0265",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0265",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0266",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0266",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0267",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0267",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0268",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0268",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0269",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0269",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0270",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0270",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0271",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0271",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0272",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0272",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0273",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0273",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0274",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0274",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0275",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0275",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0276",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0276",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0277",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0277",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0278",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0278",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0279",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0279",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0280",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0280",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0281",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0281",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0282",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0282",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0283",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0283",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0284",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0284",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0285",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0285",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0286",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0286",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0287",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0287",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0288",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0288",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0289",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0289",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0290",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0290",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0291",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0291",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0292",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0292",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0293",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0293",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0294",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0294",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0295",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0295",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0296",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0296",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0297",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0297",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0298",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0298",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0299",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0299",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0300",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0300",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0301",
+    "rappresentante_id": "rap-04",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0301",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0302",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0302",
+    "rappresentante_id": "rap-05",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0303",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0303",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0304",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0304",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0305",
+    "rappresentante_id": "rap-04",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0305",
+    "rappresentante_id": "rap-05",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0306",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0306",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0306",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0306",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0307",
+    "rappresentante_id": "rap-06",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0307",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0307",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0307",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0308",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0308",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0308",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0308",
+    "rappresentante_id": "rap-09",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0309",
+    "rappresentante_id": "rap-06",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0309",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0309",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0309",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0310",
+    "rappresentante_id": "rap-06",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0310",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0310",
+    "rappresentante_id": "rap-08",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0310",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0311",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0311",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0311",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0311",
+    "rappresentante_id": "rap-09",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0314",
+    "rappresentante_id": "rap-06",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0314",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0314",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0314",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0315",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0315",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0315",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0315",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0316",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0316",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0316",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0316",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0317",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0317",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0317",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0317",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0318",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0318",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0318",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0318",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0319",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0319",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0319",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0319",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0320",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0320",
+    "rappresentante_id": "rap-07",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0320",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0320",
+    "rappresentante_id": "rap-09",
+    "intervento": true,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0321",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0321",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0321",
+    "rappresentante_id": "rap-08",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0321",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0324",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0324",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0324",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0324",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0325",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0325",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0325",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0325",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0326",
+    "rappresentante_id": "rap-06",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0326",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0326",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0326",
+    "rappresentante_id": "rap-09",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0328",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0328",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0328",
+    "rappresentante_id": "rap-08",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0328",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0329",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0329",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0329",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0329",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0330",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0330",
+    "rappresentante_id": "rap-07",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0330",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0330",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0331",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0331",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0331",
+    "rappresentante_id": "rap-08",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0331",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0332",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0332",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0332",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0332",
+    "rappresentante_id": "rap-09",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0333",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0333",
+    "rappresentante_id": "rap-07",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0333",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0333",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0334",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0334",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0334",
+    "rappresentante_id": "rap-08",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0334",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0335",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0335",
+    "rappresentante_id": "rap-07",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0335",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0335",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0336",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0336",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0336",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0336",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0337",
+    "rappresentante_id": "rap-06",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0337",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0337",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0337",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0338",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0338",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0338",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0338",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0340",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0340",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0340",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0340",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0341",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0341",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0341",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0341",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0342",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0342",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0342",
+    "rappresentante_id": "rap-08",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0342",
+    "rappresentante_id": "rap-09",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0343",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0343",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0343",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0343",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0344",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0344",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0344",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0344",
+    "rappresentante_id": "rap-09",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0345",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0345",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0345",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0345",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0347",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0347",
+    "rappresentante_id": "rap-07",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0347",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0347",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0348",
+    "rappresentante_id": "rap-06",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0348",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0348",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0348",
+    "rappresentante_id": "rap-09",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0349",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0349",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0349",
+    "rappresentante_id": "rap-08",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0349",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0350",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0350",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0350",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0350",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0351",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0351",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0351",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0351",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0352",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0352",
+    "rappresentante_id": "rap-07",
+    "intervento": true,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0352",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0352",
+    "rappresentante_id": "rap-09",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0353",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0353",
+    "rappresentante_id": "rap-07",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0353",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0353",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0354",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0354",
+    "rappresentante_id": "rap-07",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0354",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0354",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0355",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0355",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0355",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0355",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0356",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0356",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0356",
+    "rappresentante_id": "rap-08",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0356",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0357",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0357",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0357",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0357",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0359",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0359",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0359",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0359",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0361",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0361",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0361",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0361",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0362",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0362",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0362",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0362",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0363",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0363",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0363",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0363",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0364",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0364",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0364",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0364",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0365",
+    "rappresentante_id": "rap-06",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0365",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0365",
+    "rappresentante_id": "rap-08",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0365",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0366",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0366",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0366",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0366",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0367",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0367",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0367",
+    "rappresentante_id": "rap-08",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0367",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0368",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0368",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0368",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0368",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0369",
+    "rappresentante_id": "rap-06",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0369",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0369",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0369",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0370",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0370",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0370",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0370",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0371",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0371",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0371",
+    "rappresentante_id": "rap-08",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0371",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0372",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0372",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0372",
+    "rappresentante_id": "rap-08",
+    "intervento": true,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0372",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0373",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0373",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0373",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0373",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0374",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0374",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0374",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0374",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0375",
+    "rappresentante_id": "rap-06",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0375",
+    "rappresentante_id": "rap-07",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0375",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0375",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0376",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0376",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0376",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0376",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0377",
+    "rappresentante_id": "rap-06",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0377",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0377",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0377",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0378",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0378",
+    "rappresentante_id": "rap-07",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0378",
+    "rappresentante_id": "rap-08",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0378",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0379",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0379",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0379",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0379",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0380",
+    "rappresentante_id": "rap-06",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0380",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0380",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0380",
+    "rappresentante_id": "rap-09",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0381",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0381",
+    "rappresentante_id": "rap-07",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0381",
+    "rappresentante_id": "rap-08",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0381",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0382",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0382",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0382",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0382",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0383",
+    "rappresentante_id": "rap-06",
+    "intervento": true,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0383",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0383",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0383",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0384",
+    "rappresentante_id": "rap-06",
+    "intervento": true,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0384",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0384",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0384",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0385",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0385",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0385",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0385",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0388",
+    "rappresentante_id": "rap-06",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0388",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "contrario"
+  },
+  {
+    "punto_id": "pun-0388",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0388",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0389",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0389",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0389",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0389",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0390",
+    "rappresentante_id": "rap-06",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0390",
+    "rappresentante_id": "rap-07",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0390",
+    "rappresentante_id": "rap-08",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0390",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0393",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0393",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0393",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0393",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0394",
+    "rappresentante_id": "rap-06",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0394",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0394",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0394",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0395",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0395",
+    "rappresentante_id": "rap-07",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0395",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0395",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0396",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0396",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0396",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0396",
+    "rappresentante_id": "rap-09",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0397",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0397",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0397",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0397",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0398",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0398",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0398",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0398",
+    "rappresentante_id": "rap-09",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0399",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0399",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0399",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0399",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0400",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0400",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0400",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0400",
+    "rappresentante_id": "rap-09",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0401",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0401",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0401",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0401",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0402",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "assente"
+  },
+  {
+    "punto_id": "pun-0402",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0402",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0402",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0403",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0403",
+    "rappresentante_id": "rap-07",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0403",
+    "rappresentante_id": "rap-08",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0403",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0404",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0404",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0404",
+    "rappresentante_id": "rap-08",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0404",
+    "rappresentante_id": "rap-09",
+    "intervento": true,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0405",
+    "rappresentante_id": "rap-06",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0405",
+    "rappresentante_id": "rap-07",
+    "intervento": false,
+    "voto": "favorevole"
+  },
+  {
+    "punto_id": "pun-0405",
+    "rappresentante_id": "rap-08",
+    "intervento": true,
+    "voto": "astenuto"
+  },
+  {
+    "punto_id": "pun-0405",
+    "rappresentante_id": "rap-09",
+    "intervento": false,
+    "voto": "favorevole"
+  }
+]

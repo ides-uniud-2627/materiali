@@ -1,0 +1,20 @@
+[
+  {
+    "id": "azi-001",
+    "corso_id": "cds-informatica-l",
+    "anno": 2024,
+    "problema": "Carico di studio percepito come eccessivo al primo anno",
+    "azione": "Revisione della distribuzione dei crediti tra primo e secondo semestre",
+    "documento": "simulato",
+    "pagina": null
+  },
+  {
+    "id": "azi-002",
+    "corso_id": "cds-informatica-lm",
+    "anno": 2024,
+    "problema": "Modalita' d'esame poco chiare in alcuni insegnamenti",
+    "azione": "Pubblicazione delle modalita' d'esame nel syllabus prima dell'inizio delle lezioni",
+    "documento": "simulato",
+    "pagina": null
+  }
+]

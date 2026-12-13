@@ -1,0 +1,16 @@
+{
+  "versione": "0.1-docente",
+  "valide_dal": "2027-01-01",
+  "tetto_punti_annui": 500,
+  "punti_max_attivita": 20,
+  "somma_bilancio_euro": 150000,
+  "eta_minima_voto": 16,
+  "regola_conteggio": "quote_uguali",
+  "fonti": {
+    "tetto_punti_annui": "da definire nel regolamento (modulo 5)",
+    "punti_max_attivita": "da definire nel regolamento (modulo 5)",
+    "somma_bilancio_euro": "da definire nel regolamento (modulo 5)",
+    "eta_minima_voto": "da definire nel regolamento (modulo 5)",
+    "regola_conteggio": "da definire nel regolamento (modulo 5)"
+  }
+}

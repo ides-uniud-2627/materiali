@@ -1,0 +1,65 @@
+[
+  {
+    "id": "rap-01",
+    "organo_id": "org-sa",
+    "lista": "NEXT UniUd",
+    "dal": "2025-10-01",
+    "al": "2027-09-30"
+  },
+  {
+    "id": "rap-02",
+    "organo_id": "org-sa",
+    "lista": "NEXT UniUd",
+    "dal": "2025-10-01",
+    "al": "2027-09-30"
+  },
+  {
+    "id": "rap-03",
+    "organo_id": "org-sa",
+    "lista": "UDU Udine - Unione degli Universitari",
+    "dal": "2025-10-01",
+    "al": "2027-09-30"
+  },
+  {
+    "id": "rap-04",
+    "organo_id": "org-cda",
+    "lista": "NEXT UniUd",
+    "dal": "2025-10-01",
+    "al": "2027-09-30"
+  },
+  {
+    "id": "rap-05",
+    "organo_id": "org-cda",
+    "lista": "UDU Udine - Unione degli Universitari",
+    "dal": "2025-10-01",
+    "al": "2027-09-30"
+  },
+  {
+    "id": "rap-06",
+    "organo_id": "org-dip",
+    "lista": "NEXT UniUd",
+    "dal": "2025-10-01",
+    "al": "2027-09-30"
+  },
+  {
+    "id": "rap-07",
+    "organo_id": "org-dip",
+    "lista": "NEXT UniUd",
+    "dal": "2025-10-01",
+    "al": "2027-09-30"
+  },
+  {
+    "id": "rap-08",
+    "organo_id": "org-dip",
+    "lista": "UDU Udine - Unione degli Universitari",
+    "dal": "2025-10-01",
+    "al": "2027-09-30"
+  },
+  {
+    "id": "rap-09",
+    "organo_id": "org-dip",
+    "lista": "UDU Udine - Unione degli Universitari",
+    "dal": "2025-10-01",
+    "al": "2027-09-30"
+  }
+]

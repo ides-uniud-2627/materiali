@@ -1,0 +1,231 @@
+[
+  {
+    "id": "org-01",
+    "tipo": "ente",
+    "nome": "Ufficio cultura",
+    "atto": null,
+    "pacchetto_punti": 40000
+  },
+  {
+    "id": "org-02",
+    "tipo": "ente",
+    "nome": "Ufficio ambiente",
+    "atto": null,
+    "pacchetto_punti": 40000
+  },
+  {
+    "id": "org-03",
+    "tipo": "ente",
+    "nome": "Ufficio partecipazione",
+    "atto": null,
+    "pacchetto_punti": 40000
+  },
+  {
+    "id": "org-04",
+    "tipo": "associazione",
+    "nome": "Associazione 1 (simulata)",
+    "atto": {
+      "numero": "11/2027",
+      "data": "2027-01-02"
+    },
+    "pacchetto_punti": 2000
+  },
+  {
+    "id": "org-05",
+    "tipo": "associazione",
+    "nome": "Associazione 2 (simulata)",
+    "atto": {
+      "numero": "12/2027",
+      "data": "2027-01-02"
+    },
+    "pacchetto_punti": 3800
+  },
+  {
+    "id": "org-06",
+    "tipo": "associazione",
+    "nome": "Associazione 3 (simulata)",
+    "atto": {
+      "numero": "13/2027",
+      "data": "2027-01-02"
+    },
+    "pacchetto_punti": 1500
+  },
+  {
+    "id": "org-07",
+    "tipo": "associazione",
+    "nome": "Associazione 4 (simulata)",
+    "atto": {
+      "numero": "14/2027",
+      "data": "2027-01-03"
+    },
+    "pacchetto_punti": 4000
+  },
+  {
+    "id": "org-08",
+    "tipo": "associazione",
+    "nome": "Associazione 5 (simulata)",
+    "atto": {
+      "numero": "15/2027",
+      "data": "2027-01-03"
+    },
+    "pacchetto_punti": 3000
+  },
+  {
+    "id": "org-09",
+    "tipo": "associazione",
+    "nome": "Associazione 6 (simulata)",
+    "atto": {
+      "numero": "16/2027",
+      "data": "2027-01-03"
+    },
+    "pacchetto_punti": 2000
+  },
+  {
+    "id": "org-10",
+    "tipo": "associazione",
+    "nome": "Associazione 7 (simulata)",
+    "atto": {
+      "numero": "17/2027",
+      "data": "2027-01-04"
+    },
+    "pacchetto_punti": 2000
+  },
+  {
+    "id": "org-11",
+    "tipo": "associazione",
+    "nome": "Associazione 8 (simulata)",
+    "atto": {
+      "numero": "18/2027",
+      "data": "2027-01-04"
+    },
+    "pacchetto_punti": 3000
+  },
+  {
+    "id": "org-12",
+    "tipo": "associazione",
+    "nome": "Associazione 9 (simulata)",
+    "atto": {
+      "numero": "19/2027",
+      "data": "2027-01-04"
+    },
+    "pacchetto_punti": 1500
+  },
+  {
+    "id": "org-13",
+    "tipo": "associazione",
+    "nome": "Associazione 10 (simulata)",
+    "atto": {
+      "numero": "20/2027",
+      "data": "2027-01-05"
+    },
+    "pacchetto_punti": 2000
+  },
+  {
+    "id": "org-14",
+    "tipo": "associazione",
+    "nome": "Associazione 11 (simulata)",
+    "atto": {
+      "numero": "21/2027",
+      "data": "2027-01-05"
+    },
+    "pacchetto_punti": 3000
+  },
+  {
+    "id": "org-15",
+    "tipo": "associazione",
+    "nome": "Associazione 12 (simulata)",
+    "atto": {
+      "numero": "22/2027",
+      "data": "2027-01-05"
+    },
+    "pacchetto_punti": 1500
+  },
+  {
+    "id": "org-16",
+    "tipo": "associazione",
+    "nome": "Associazione 13 (simulata)",
+    "atto": {
+      "numero": "23/2027",
+      "data": "2027-01-06"
+    },
+    "pacchetto_punti": 3000
+  },
+  {
+    "id": "org-17",
+    "tipo": "associazione",
+    "nome": "Associazione 14 (simulata)",
+    "atto": {
+      "numero": "24/2027",
+      "data": "2027-01-06"
+    },
+    "pacchetto_punti": 4000
+  },
+  {
+    "id": "org-18",
+    "tipo": "associazione",
+    "nome": "Associazione 15 (simulata)",
+    "atto": {
+      "numero": "25/2027",
+      "data": "2027-01-06"
+    },
+    "pacchetto_punti": 1500
+  },
+  {
+    "id": "org-19",
+    "tipo": "associazione",
+    "nome": "Associazione 16 (simulata)",
+    "atto": {
+      "numero": "26/2027",
+      "data": "2027-01-07"
+    },
+    "pacchetto_punti": 2000
+  },
+  {
+    "id": "org-20",
+    "tipo": "associazione",
+    "nome": "Associazione 17 (simulata)",
+    "atto": {
+      "numero": "27/2027",
+      "data": "2027-01-07"
+    },
+    "pacchetto_punti": 1500
+  },
+  {
+    "id": "org-21",
+    "tipo": "associazione",
+    "nome": "Associazione 18 (simulata)",
+    "atto": {
+      "numero": "28/2027",
+      "data": "2027-01-07"
+    },
+    "pacchetto_punti": 1500
+  },
+  {
+    "id": "org-22",
+    "tipo": "associazione",
+    "nome": "Associazione senza patrocinio 1 (simulata)",
+    "atto": null,
+    "pacchetto_punti": 0
+  },
+  {
+    "id": "org-23",
+    "tipo": "associazione",
+    "nome": "Associazione senza patrocinio 2 (simulata)",
+    "atto": null,
+    "pacchetto_punti": 0
+  },
+  {
+    "id": "org-24",
+    "tipo": "associazione",
+    "nome": "Associazione senza patrocinio 3 (simulata)",
+    "atto": null,
+    "pacchetto_punti": 0
+  },
+  {
+    "id": "org-25",
+    "tipo": "associazione",
+    "nome": "Associazione senza patrocinio 4 (simulata)",
+    "atto": null,
+    "pacchetto_punti": 0
+  }
+]

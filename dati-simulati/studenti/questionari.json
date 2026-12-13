@@ -1,0 +1,758 @@
+[
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2023,
+    "domanda": "D01 Conoscenze preliminari sufficienti",
+    "media": 2.96,
+    "risposte": 813
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2023,
+    "domanda": "D02 Carico di studio proporzionato",
+    "media": 2.82,
+    "risposte": 432
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2023,
+    "domanda": "D03 Materiale didattico adeguato",
+    "media": 2.97,
+    "risposte": 203
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2023,
+    "domanda": "D04 Modalita' d'esame chiare",
+    "media": 3.28,
+    "risposte": 343
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2023,
+    "domanda": "D05 Orari rispettati",
+    "media": 2.88,
+    "risposte": 199
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2023,
+    "domanda": "D06 Il docente stimola l'interesse",
+    "media": 3.39,
+    "risposte": 286
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2023,
+    "domanda": "D07 Il docente espone in modo chiaro",
+    "media": 3.13,
+    "risposte": 766
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2023,
+    "domanda": "D08 Attivita' integrative utili",
+    "media": 3.13,
+    "risposte": 748
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2023,
+    "domanda": "D09 Coerenza con il programma",
+    "media": 2.92,
+    "risposte": 128
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2023,
+    "domanda": "D10 Docente reperibile",
+    "media": 3.29,
+    "risposte": 590
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2023,
+    "domanda": "D11 Interesse per gli argomenti",
+    "media": 3.23,
+    "risposte": 197
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2023,
+    "domanda": "D12 Soddisfazione complessiva",
+    "media": 3.01,
+    "risposte": 783
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2024,
+    "domanda": "D01 Conoscenze preliminari sufficienti",
+    "media": 3.2,
+    "risposte": 739
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2024,
+    "domanda": "D02 Carico di studio proporzionato",
+    "media": 3.28,
+    "risposte": 135
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2024,
+    "domanda": "D03 Materiale didattico adeguato",
+    "media": 2.72,
+    "risposte": 635
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2024,
+    "domanda": "D04 Modalita' d'esame chiare",
+    "media": 3.21,
+    "risposte": 436
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2024,
+    "domanda": "D05 Orari rispettati",
+    "media": 3.37,
+    "risposte": 436
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2024,
+    "domanda": "D06 Il docente stimola l'interesse",
+    "media": 2.81,
+    "risposte": 301
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2024,
+    "domanda": "D07 Il docente espone in modo chiaro",
+    "media": 2.87,
+    "risposte": 572
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2024,
+    "domanda": "D08 Attivita' integrative utili",
+    "media": 2.85,
+    "risposte": 710
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2024,
+    "domanda": "D09 Coerenza con il programma",
+    "media": 2.78,
+    "risposte": 742
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2024,
+    "domanda": "D10 Docente reperibile",
+    "media": 2.74,
+    "risposte": 555
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2024,
+    "domanda": "D11 Interesse per gli argomenti",
+    "media": 2.7,
+    "risposte": 311
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2024,
+    "domanda": "D12 Soddisfazione complessiva",
+    "media": 3.13,
+    "risposte": 570
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2025,
+    "domanda": "D01 Conoscenze preliminari sufficienti",
+    "media": 3.16,
+    "risposte": 455
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2025,
+    "domanda": "D02 Carico di studio proporzionato",
+    "media": 3.29,
+    "risposte": 180
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2025,
+    "domanda": "D03 Materiale didattico adeguato",
+    "media": 2.93,
+    "risposte": 458
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2025,
+    "domanda": "D04 Modalita' d'esame chiare",
+    "media": 2.79,
+    "risposte": 172
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2025,
+    "domanda": "D05 Orari rispettati",
+    "media": 3.29,
+    "risposte": 819
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2025,
+    "domanda": "D06 Il docente stimola l'interesse",
+    "media": 3.23,
+    "risposte": 750
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2025,
+    "domanda": "D07 Il docente espone in modo chiaro",
+    "media": 2.7,
+    "risposte": 541
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2025,
+    "domanda": "D08 Attivita' integrative utili",
+    "media": 3.2,
+    "risposte": 812
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2025,
+    "domanda": "D09 Coerenza con il programma",
+    "media": 3.23,
+    "risposte": 864
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2025,
+    "domanda": "D10 Docente reperibile",
+    "media": 2.93,
+    "risposte": 559
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2025,
+    "domanda": "D11 Interesse per gli argomenti",
+    "media": 2.88,
+    "risposte": 399
+  },
+  {
+    "corso_id": "cds-informatica-l",
+    "anno": 2025,
+    "domanda": "D12 Soddisfazione complessiva",
+    "media": 2.62,
+    "risposte": 563
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2023,
+    "domanda": "D01 Conoscenze preliminari sufficienti",
+    "media": 3.33,
+    "risposte": 470
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2023,
+    "domanda": "D02 Carico di studio proporzionato",
+    "media": 2.87,
+    "risposte": 404
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2023,
+    "domanda": "D03 Materiale didattico adeguato",
+    "media": 3.29,
+    "risposte": 687
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2023,
+    "domanda": "D04 Modalita' d'esame chiare",
+    "media": 3.31,
+    "risposte": 711
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2023,
+    "domanda": "D05 Orari rispettati",
+    "media": 3.31,
+    "risposte": 234
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2023,
+    "domanda": "D06 Il docente stimola l'interesse",
+    "media": 3.43,
+    "risposte": 850
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2023,
+    "domanda": "D07 Il docente espone in modo chiaro",
+    "media": 2.82,
+    "risposte": 821
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2023,
+    "domanda": "D08 Attivita' integrative utili",
+    "media": 2.69,
+    "risposte": 357
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2023,
+    "domanda": "D09 Coerenza con il programma",
+    "media": 2.91,
+    "risposte": 397
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2023,
+    "domanda": "D10 Docente reperibile",
+    "media": 3.17,
+    "risposte": 723
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2023,
+    "domanda": "D11 Interesse per gli argomenti",
+    "media": 2.82,
+    "risposte": 324
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2023,
+    "domanda": "D12 Soddisfazione complessiva",
+    "media": 3.32,
+    "risposte": 151
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2024,
+    "domanda": "D01 Conoscenze preliminari sufficienti",
+    "media": 3.14,
+    "risposte": 686
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2024,
+    "domanda": "D02 Carico di studio proporzionato",
+    "media": 3.32,
+    "risposte": 835
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2024,
+    "domanda": "D03 Materiale didattico adeguato",
+    "media": 2.76,
+    "risposte": 146
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2024,
+    "domanda": "D04 Modalita' d'esame chiare",
+    "media": 2.72,
+    "risposte": 896
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2024,
+    "domanda": "D05 Orari rispettati",
+    "media": 3.14,
+    "risposte": 802
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2024,
+    "domanda": "D06 Il docente stimola l'interesse",
+    "media": 3.09,
+    "risposte": 540
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2024,
+    "domanda": "D07 Il docente espone in modo chiaro",
+    "media": 3.15,
+    "risposte": 368
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2024,
+    "domanda": "D08 Attivita' integrative utili",
+    "media": 3.41,
+    "risposte": 835
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2024,
+    "domanda": "D09 Coerenza con il programma",
+    "media": 3.03,
+    "risposte": 200
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2024,
+    "domanda": "D10 Docente reperibile",
+    "media": 2.9,
+    "risposte": 437
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2024,
+    "domanda": "D11 Interesse per gli argomenti",
+    "media": 2.77,
+    "risposte": 790
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2024,
+    "domanda": "D12 Soddisfazione complessiva",
+    "media": 3.43,
+    "risposte": 890
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2025,
+    "domanda": "D01 Conoscenze preliminari sufficienti",
+    "media": 3.02,
+    "risposte": 717
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2025,
+    "domanda": "D02 Carico di studio proporzionato",
+    "media": 3.3,
+    "risposte": 127
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2025,
+    "domanda": "D03 Materiale didattico adeguato",
+    "media": 3.34,
+    "risposte": 362
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2025,
+    "domanda": "D04 Modalita' d'esame chiare",
+    "media": 3.1,
+    "risposte": 665
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2025,
+    "domanda": "D05 Orari rispettati",
+    "media": 3.4,
+    "risposte": 265
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2025,
+    "domanda": "D06 Il docente stimola l'interesse",
+    "media": 2.75,
+    "risposte": 733
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2025,
+    "domanda": "D07 Il docente espone in modo chiaro",
+    "media": 3.02,
+    "risposte": 858
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2025,
+    "domanda": "D08 Attivita' integrative utili",
+    "media": 2.66,
+    "risposte": 712
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2025,
+    "domanda": "D09 Coerenza con il programma",
+    "media": 3.02,
+    "risposte": 838
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2025,
+    "domanda": "D10 Docente reperibile",
+    "media": 2.7,
+    "risposte": 195
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2025,
+    "domanda": "D11 Interesse per gli argomenti",
+    "media": 2.94,
+    "risposte": 128
+  },
+  {
+    "corso_id": "cds-informatica-lm",
+    "anno": 2025,
+    "domanda": "D12 Soddisfazione complessiva",
+    "media": 3.21,
+    "risposte": 398
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2023,
+    "domanda": "D01 Conoscenze preliminari sufficienti",
+    "media": 2.6,
+    "risposte": 224
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2023,
+    "domanda": "D02 Carico di studio proporzionato",
+    "media": 3.18,
+    "risposte": 828
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2023,
+    "domanda": "D03 Materiale didattico adeguato",
+    "media": 2.61,
+    "risposte": 126
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2023,
+    "domanda": "D04 Modalita' d'esame chiare",
+    "media": 2.96,
+    "risposte": 172
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2023,
+    "domanda": "D05 Orari rispettati",
+    "media": 3.03,
+    "risposte": 703
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2023,
+    "domanda": "D06 Il docente stimola l'interesse",
+    "media": 2.96,
+    "risposte": 204
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2023,
+    "domanda": "D07 Il docente espone in modo chiaro",
+    "media": 3.11,
+    "risposte": 617
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2023,
+    "domanda": "D08 Attivita' integrative utili",
+    "media": 2.66,
+    "risposte": 217
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2023,
+    "domanda": "D09 Coerenza con il programma",
+    "media": 3.16,
+    "risposte": 682
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2023,
+    "domanda": "D10 Docente reperibile",
+    "media": 3.19,
+    "risposte": 711
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2023,
+    "domanda": "D11 Interesse per gli argomenti",
+    "media": 3.18,
+    "risposte": 378
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2023,
+    "domanda": "D12 Soddisfazione complessiva",
+    "media": 2.91,
+    "risposte": 402
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2024,
+    "domanda": "D01 Conoscenze preliminari sufficienti",
+    "media": 2.99,
+    "risposte": 522
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2024,
+    "domanda": "D02 Carico di studio proporzionato",
+    "media": 3.06,
+    "risposte": 132
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2024,
+    "domanda": "D03 Materiale didattico adeguato",
+    "media": 3.07,
+    "risposte": 680
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2024,
+    "domanda": "D04 Modalita' d'esame chiare",
+    "media": 2.98,
+    "risposte": 223
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2024,
+    "domanda": "D05 Orari rispettati",
+    "media": 2.69,
+    "risposte": 240
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2024,
+    "domanda": "D06 Il docente stimola l'interesse",
+    "media": 3.09,
+    "risposte": 291
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2024,
+    "domanda": "D07 Il docente espone in modo chiaro",
+    "media": 3.18,
+    "risposte": 503
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2024,
+    "domanda": "D08 Attivita' integrative utili",
+    "media": 2.87,
+    "risposte": 741
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2024,
+    "domanda": "D09 Coerenza con il programma",
+    "media": 3.34,
+    "risposte": 127
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2024,
+    "domanda": "D10 Docente reperibile",
+    "media": 3.22,
+    "risposte": 767
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2024,
+    "domanda": "D11 Interesse per gli argomenti",
+    "media": 3.11,
+    "risposte": 766
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2024,
+    "domanda": "D12 Soddisfazione complessiva",
+    "media": 2.85,
+    "risposte": 283
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2025,
+    "domanda": "D01 Conoscenze preliminari sufficienti",
+    "media": 2.6,
+    "risposte": 342
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2025,
+    "domanda": "D02 Carico di studio proporzionato",
+    "media": 3.33,
+    "risposte": 496
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2025,
+    "domanda": "D03 Materiale didattico adeguato",
+    "media": 2.96,
+    "risposte": 212
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2025,
+    "domanda": "D04 Modalita' d'esame chiare",
+    "media": 2.8,
+    "risposte": 511
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2025,
+    "domanda": "D05 Orari rispettati",
+    "media": 2.73,
+    "risposte": 400
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2025,
+    "domanda": "D06 Il docente stimola l'interesse",
+    "media": 2.91,
+    "risposte": 633
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2025,
+    "domanda": "D07 Il docente espone in modo chiaro",
+    "media": 2.69,
+    "risposte": 534
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2025,
+    "domanda": "D08 Attivita' integrative utili",
+    "media": 3.05,
+    "risposte": 569
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2025,
+    "domanda": "D09 Coerenza con il programma",
+    "media": 3.14,
+    "risposte": 630
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2025,
+    "domanda": "D10 Docente reperibile",
+    "media": 2.79,
+    "risposte": 850
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2025,
+    "domanda": "D11 Interesse per gli argomenti",
+    "media": 2.68,
+    "risposte": 347
+  },
+  {
+    "corso_id": "cds-iot-l",
+    "anno": 2025,
+    "domanda": "D12 Soddisfazione complessiva",
+    "media": 2.62,
+    "risposte": 838
+  }
+]

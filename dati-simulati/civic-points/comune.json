@@ -1,0 +1,32 @@
+{
+  "id": "com-001",
+  "nome": "Comune di Esempio (simulato)",
+  "codice_istat": "000000",
+  "popolazione": 10000,
+  "quartieri": [
+    {
+      "id": "qua-1",
+      "nome": "Centro"
+    },
+    {
+      "id": "qua-2",
+      "nome": "Borgo Nord"
+    },
+    {
+      "id": "qua-3",
+      "nome": "San Rocco"
+    },
+    {
+      "id": "qua-4",
+      "nome": "Villaggio"
+    },
+    {
+      "id": "qua-5",
+      "nome": "Stazione"
+    },
+    {
+      "id": "qua-6",
+      "nome": "Colline"
+    }
+  ]
+}

@@ -1,0 +1,3242 @@
+[
+  {
+    "id": "pun-0001",
+    "seduta_id": "sed-001",
+    "numero": 1,
+    "titolo": "Assegni di ricerca: ripartizione",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0002",
+    "seduta_id": "sed-001",
+    "numero": 2,
+    "titolo": "Calendario delle lezioni e degli esami",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0003",
+    "seduta_id": "sed-001",
+    "numero": 3,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0004",
+    "seduta_id": "sed-001",
+    "numero": 4,
+    "titolo": "Tasse e contributi studenteschi",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0005",
+    "seduta_id": "sed-001",
+    "numero": 5,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0006",
+    "seduta_id": "sed-001",
+    "numero": 6,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0007",
+    "seduta_id": "sed-001",
+    "numero": 7,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0008",
+    "seduta_id": "sed-001",
+    "numero": 8,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0009",
+    "seduta_id": "sed-001",
+    "numero": 9,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0010",
+    "seduta_id": "sed-001",
+    "numero": 10,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0011",
+    "seduta_id": "sed-002",
+    "numero": 1,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0012",
+    "seduta_id": "sed-002",
+    "numero": 2,
+    "titolo": "Offerta formativa 2026/2027: attivazione dei corsi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0013",
+    "seduta_id": "sed-002",
+    "numero": 3,
+    "titolo": "Regolamento delle aule studio",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0014",
+    "seduta_id": "sed-002",
+    "numero": 4,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0015",
+    "seduta_id": "sed-002",
+    "numero": 5,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0016",
+    "seduta_id": "sed-002",
+    "numero": 6,
+    "titolo": "Offerta formativa 2026/2027: attivazione dei corsi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0017",
+    "seduta_id": "sed-002",
+    "numero": 7,
+    "titolo": "Regolamento delle aule studio",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0018",
+    "seduta_id": "sed-002",
+    "numero": 8,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0019",
+    "seduta_id": "sed-003",
+    "numero": 1,
+    "titolo": "Borse di collaborazione part-time",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0020",
+    "seduta_id": "sed-003",
+    "numero": 2,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0021",
+    "seduta_id": "sed-003",
+    "numero": 3,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0022",
+    "seduta_id": "sed-003",
+    "numero": 4,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0023",
+    "seduta_id": "sed-003",
+    "numero": 5,
+    "titolo": "Borse di collaborazione part-time",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0024",
+    "seduta_id": "sed-003",
+    "numero": 6,
+    "titolo": "Modifica del regolamento didattico",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0025",
+    "seduta_id": "sed-003",
+    "numero": 7,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0026",
+    "seduta_id": "sed-003",
+    "numero": 8,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "rinviata"
+  },
+  {
+    "id": "pun-0027",
+    "seduta_id": "sed-003",
+    "numero": 9,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0028",
+    "seduta_id": "sed-004",
+    "numero": 1,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "rinviata"
+  },
+  {
+    "id": "pun-0029",
+    "seduta_id": "sed-004",
+    "numero": 2,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0030",
+    "seduta_id": "sed-004",
+    "numero": 3,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0031",
+    "seduta_id": "sed-004",
+    "numero": 4,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0032",
+    "seduta_id": "sed-004",
+    "numero": 5,
+    "titolo": "Tasse e contributi studenteschi",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0033",
+    "seduta_id": "sed-004",
+    "numero": 6,
+    "titolo": "Regolamento delle aule studio",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0034",
+    "seduta_id": "sed-004",
+    "numero": 7,
+    "titolo": "Assegni di ricerca: ripartizione",
+    "tema": "ricerca",
+    "esito": "rinviata"
+  },
+  {
+    "id": "pun-0035",
+    "seduta_id": "sed-004",
+    "numero": 8,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0036",
+    "seduta_id": "sed-004",
+    "numero": 9,
+    "titolo": "Regolamento delle aule studio",
+    "tema": "studenti",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0037",
+    "seduta_id": "sed-004",
+    "numero": 10,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0038",
+    "seduta_id": "sed-004",
+    "numero": 11,
+    "titolo": "Modifica del regolamento didattico",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0039",
+    "seduta_id": "sed-004",
+    "numero": 12,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0040",
+    "seduta_id": "sed-005",
+    "numero": 1,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "rinviata"
+  },
+  {
+    "id": "pun-0041",
+    "seduta_id": "sed-005",
+    "numero": 2,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0042",
+    "seduta_id": "sed-005",
+    "numero": 3,
+    "titolo": "Tasse e contributi studenteschi",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0043",
+    "seduta_id": "sed-005",
+    "numero": 4,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0044",
+    "seduta_id": "sed-005",
+    "numero": 5,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0045",
+    "seduta_id": "sed-005",
+    "numero": 6,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0046",
+    "seduta_id": "sed-005",
+    "numero": 7,
+    "titolo": "Calendario delle lezioni e degli esami",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0047",
+    "seduta_id": "sed-005",
+    "numero": 8,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0048",
+    "seduta_id": "sed-005",
+    "numero": 9,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0049",
+    "seduta_id": "sed-005",
+    "numero": 10,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0050",
+    "seduta_id": "sed-005",
+    "numero": 11,
+    "titolo": "Assegni di ricerca: ripartizione",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0051",
+    "seduta_id": "sed-006",
+    "numero": 1,
+    "titolo": "Tasse e contributi studenteschi",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0052",
+    "seduta_id": "sed-006",
+    "numero": 2,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0053",
+    "seduta_id": "sed-006",
+    "numero": 3,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0054",
+    "seduta_id": "sed-006",
+    "numero": 4,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0055",
+    "seduta_id": "sed-006",
+    "numero": 5,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0056",
+    "seduta_id": "sed-006",
+    "numero": 6,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0057",
+    "seduta_id": "sed-006",
+    "numero": 7,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0058",
+    "seduta_id": "sed-006",
+    "numero": 8,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0059",
+    "seduta_id": "sed-006",
+    "numero": 9,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "rinviata"
+  },
+  {
+    "id": "pun-0060",
+    "seduta_id": "sed-006",
+    "numero": 10,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0061",
+    "seduta_id": "sed-006",
+    "numero": 11,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0062",
+    "seduta_id": "sed-006",
+    "numero": 12,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0063",
+    "seduta_id": "sed-007",
+    "numero": 1,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0064",
+    "seduta_id": "sed-007",
+    "numero": 2,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0065",
+    "seduta_id": "sed-007",
+    "numero": 3,
+    "titolo": "Calendario delle lezioni e degli esami",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0066",
+    "seduta_id": "sed-007",
+    "numero": 4,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0067",
+    "seduta_id": "sed-007",
+    "numero": 5,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0068",
+    "seduta_id": "sed-007",
+    "numero": 6,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0069",
+    "seduta_id": "sed-007",
+    "numero": 7,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0070",
+    "seduta_id": "sed-007",
+    "numero": 8,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0071",
+    "seduta_id": "sed-008",
+    "numero": 1,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0072",
+    "seduta_id": "sed-008",
+    "numero": 2,
+    "titolo": "Assegni di ricerca: ripartizione",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0073",
+    "seduta_id": "sed-008",
+    "numero": 3,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0074",
+    "seduta_id": "sed-008",
+    "numero": 4,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0075",
+    "seduta_id": "sed-008",
+    "numero": 5,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0076",
+    "seduta_id": "sed-008",
+    "numero": 6,
+    "titolo": "Offerta formativa 2026/2027: attivazione dei corsi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0077",
+    "seduta_id": "sed-008",
+    "numero": 7,
+    "titolo": "Borse di collaborazione part-time",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0078",
+    "seduta_id": "sed-008",
+    "numero": 8,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0079",
+    "seduta_id": "sed-008",
+    "numero": 9,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0080",
+    "seduta_id": "sed-008",
+    "numero": 10,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0081",
+    "seduta_id": "sed-008",
+    "numero": 11,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0082",
+    "seduta_id": "sed-008",
+    "numero": 12,
+    "titolo": "Tasse e contributi studenteschi",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0083",
+    "seduta_id": "sed-009",
+    "numero": 1,
+    "titolo": "Programmazione degli accessi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0084",
+    "seduta_id": "sed-009",
+    "numero": 2,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0085",
+    "seduta_id": "sed-009",
+    "numero": 3,
+    "titolo": "Programmazione degli accessi",
+    "tema": "didattica",
+    "esito": "rinviata"
+  },
+  {
+    "id": "pun-0086",
+    "seduta_id": "sed-009",
+    "numero": 4,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0087",
+    "seduta_id": "sed-009",
+    "numero": 5,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0088",
+    "seduta_id": "sed-009",
+    "numero": 6,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0089",
+    "seduta_id": "sed-009",
+    "numero": 7,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0090",
+    "seduta_id": "sed-009",
+    "numero": 8,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0091",
+    "seduta_id": "sed-009",
+    "numero": 9,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0092",
+    "seduta_id": "sed-010",
+    "numero": 1,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0093",
+    "seduta_id": "sed-010",
+    "numero": 2,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0094",
+    "seduta_id": "sed-010",
+    "numero": 3,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0095",
+    "seduta_id": "sed-010",
+    "numero": 4,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0096",
+    "seduta_id": "sed-010",
+    "numero": 5,
+    "titolo": "Modifica del regolamento didattico",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0097",
+    "seduta_id": "sed-010",
+    "numero": 6,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0098",
+    "seduta_id": "sed-010",
+    "numero": 7,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0099",
+    "seduta_id": "sed-010",
+    "numero": 8,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0100",
+    "seduta_id": "sed-010",
+    "numero": 9,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "rinviata"
+  },
+  {
+    "id": "pun-0101",
+    "seduta_id": "sed-010",
+    "numero": 10,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "rinviata"
+  },
+  {
+    "id": "pun-0102",
+    "seduta_id": "sed-011",
+    "numero": 1,
+    "titolo": "Offerta formativa 2027/2028: attivazione dei corsi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0103",
+    "seduta_id": "sed-011",
+    "numero": 2,
+    "titolo": "Modifica del regolamento didattico",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0104",
+    "seduta_id": "sed-011",
+    "numero": 3,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0105",
+    "seduta_id": "sed-011",
+    "numero": 4,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0106",
+    "seduta_id": "sed-011",
+    "numero": 5,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0107",
+    "seduta_id": "sed-011",
+    "numero": 6,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0108",
+    "seduta_id": "sed-011",
+    "numero": 7,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0109",
+    "seduta_id": "sed-011",
+    "numero": 8,
+    "titolo": "Assegni di ricerca: ripartizione",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0110",
+    "seduta_id": "sed-011",
+    "numero": 9,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0111",
+    "seduta_id": "sed-011",
+    "numero": 10,
+    "titolo": "Borse di collaborazione part-time",
+    "tema": "studenti",
+    "esito": "non approvata"
+  },
+  {
+    "id": "pun-0112",
+    "seduta_id": "sed-011",
+    "numero": 11,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0113",
+    "seduta_id": "sed-011",
+    "numero": 12,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0114",
+    "seduta_id": "sed-012",
+    "numero": 1,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0115",
+    "seduta_id": "sed-012",
+    "numero": 2,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0116",
+    "seduta_id": "sed-012",
+    "numero": 3,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0117",
+    "seduta_id": "sed-012",
+    "numero": 4,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "non approvata"
+  },
+  {
+    "id": "pun-0118",
+    "seduta_id": "sed-012",
+    "numero": 5,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0119",
+    "seduta_id": "sed-012",
+    "numero": 6,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0120",
+    "seduta_id": "sed-012",
+    "numero": 7,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0121",
+    "seduta_id": "sed-012",
+    "numero": 8,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0122",
+    "seduta_id": "sed-013",
+    "numero": 1,
+    "titolo": "Offerta formativa 2027/2028: attivazione dei corsi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0123",
+    "seduta_id": "sed-013",
+    "numero": 2,
+    "titolo": "Modifica del regolamento didattico",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0124",
+    "seduta_id": "sed-013",
+    "numero": 3,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0125",
+    "seduta_id": "sed-013",
+    "numero": 4,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "rinviata"
+  },
+  {
+    "id": "pun-0126",
+    "seduta_id": "sed-013",
+    "numero": 5,
+    "titolo": "Modifica del regolamento didattico",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0127",
+    "seduta_id": "sed-013",
+    "numero": 6,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0128",
+    "seduta_id": "sed-013",
+    "numero": 7,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0129",
+    "seduta_id": "sed-013",
+    "numero": 8,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0130",
+    "seduta_id": "sed-013",
+    "numero": 9,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0131",
+    "seduta_id": "sed-014",
+    "numero": 1,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0132",
+    "seduta_id": "sed-014",
+    "numero": 2,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0133",
+    "seduta_id": "sed-014",
+    "numero": 3,
+    "titolo": "Programmazione degli accessi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0134",
+    "seduta_id": "sed-014",
+    "numero": 4,
+    "titolo": "Borse di collaborazione part-time",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0135",
+    "seduta_id": "sed-014",
+    "numero": 5,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0136",
+    "seduta_id": "sed-014",
+    "numero": 6,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0137",
+    "seduta_id": "sed-014",
+    "numero": 7,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0138",
+    "seduta_id": "sed-014",
+    "numero": 8,
+    "titolo": "Regolamento delle aule studio",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0139",
+    "seduta_id": "sed-014",
+    "numero": 9,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0140",
+    "seduta_id": "sed-015",
+    "numero": 1,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0141",
+    "seduta_id": "sed-015",
+    "numero": 2,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0142",
+    "seduta_id": "sed-015",
+    "numero": 3,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0143",
+    "seduta_id": "sed-015",
+    "numero": 4,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0144",
+    "seduta_id": "sed-015",
+    "numero": 5,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0145",
+    "seduta_id": "sed-015",
+    "numero": 6,
+    "titolo": "Regolamento delle aule studio",
+    "tema": "studenti",
+    "esito": "rinviata"
+  },
+  {
+    "id": "pun-0146",
+    "seduta_id": "sed-015",
+    "numero": 7,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0147",
+    "seduta_id": "sed-015",
+    "numero": 8,
+    "titolo": "Offerta formativa 2027/2028: attivazione dei corsi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0148",
+    "seduta_id": "sed-015",
+    "numero": 9,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0149",
+    "seduta_id": "sed-016",
+    "numero": 1,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0150",
+    "seduta_id": "sed-016",
+    "numero": 2,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0151",
+    "seduta_id": "sed-016",
+    "numero": 3,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0152",
+    "seduta_id": "sed-016",
+    "numero": 4,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0153",
+    "seduta_id": "sed-016",
+    "numero": 5,
+    "titolo": "Tasse e contributi studenteschi",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0154",
+    "seduta_id": "sed-016",
+    "numero": 6,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0155",
+    "seduta_id": "sed-016",
+    "numero": 7,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0156",
+    "seduta_id": "sed-016",
+    "numero": 8,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0157",
+    "seduta_id": "sed-016",
+    "numero": 9,
+    "titolo": "Tasse e contributi studenteschi",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0158",
+    "seduta_id": "sed-016",
+    "numero": 10,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0159",
+    "seduta_id": "sed-016",
+    "numero": 11,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0160",
+    "seduta_id": "sed-017",
+    "numero": 1,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0161",
+    "seduta_id": "sed-017",
+    "numero": 2,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0162",
+    "seduta_id": "sed-017",
+    "numero": 3,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0163",
+    "seduta_id": "sed-017",
+    "numero": 4,
+    "titolo": "Programmazione degli accessi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0164",
+    "seduta_id": "sed-017",
+    "numero": 5,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0165",
+    "seduta_id": "sed-017",
+    "numero": 6,
+    "titolo": "Assegni di ricerca: ripartizione",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0166",
+    "seduta_id": "sed-017",
+    "numero": 7,
+    "titolo": "Regolamento delle aule studio",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0167",
+    "seduta_id": "sed-017",
+    "numero": 8,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0168",
+    "seduta_id": "sed-017",
+    "numero": 9,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "non approvata"
+  },
+  {
+    "id": "pun-0169",
+    "seduta_id": "sed-017",
+    "numero": 10,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0170",
+    "seduta_id": "sed-018",
+    "numero": 1,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0171",
+    "seduta_id": "sed-018",
+    "numero": 2,
+    "titolo": "Offerta formativa 2026/2027: attivazione dei corsi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0172",
+    "seduta_id": "sed-018",
+    "numero": 3,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0173",
+    "seduta_id": "sed-018",
+    "numero": 4,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0174",
+    "seduta_id": "sed-018",
+    "numero": 5,
+    "titolo": "Regolamento delle aule studio",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0175",
+    "seduta_id": "sed-018",
+    "numero": 6,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "rinviata"
+  },
+  {
+    "id": "pun-0176",
+    "seduta_id": "sed-018",
+    "numero": 7,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0177",
+    "seduta_id": "sed-018",
+    "numero": 8,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0178",
+    "seduta_id": "sed-018",
+    "numero": 9,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0179",
+    "seduta_id": "sed-019",
+    "numero": 1,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0180",
+    "seduta_id": "sed-019",
+    "numero": 2,
+    "titolo": "Calendario delle lezioni e degli esami",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0181",
+    "seduta_id": "sed-019",
+    "numero": 3,
+    "titolo": "Modifica del regolamento didattico",
+    "tema": "didattica",
+    "esito": "rinviata"
+  },
+  {
+    "id": "pun-0182",
+    "seduta_id": "sed-019",
+    "numero": 4,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0183",
+    "seduta_id": "sed-019",
+    "numero": 5,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0184",
+    "seduta_id": "sed-019",
+    "numero": 6,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0185",
+    "seduta_id": "sed-019",
+    "numero": 7,
+    "titolo": "Tasse e contributi studenteschi",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0186",
+    "seduta_id": "sed-019",
+    "numero": 8,
+    "titolo": "Tasse e contributi studenteschi",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0187",
+    "seduta_id": "sed-019",
+    "numero": 9,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "non approvata"
+  },
+  {
+    "id": "pun-0188",
+    "seduta_id": "sed-019",
+    "numero": 10,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0189",
+    "seduta_id": "sed-019",
+    "numero": 11,
+    "titolo": "Regolamento delle aule studio",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0190",
+    "seduta_id": "sed-020",
+    "numero": 1,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0191",
+    "seduta_id": "sed-020",
+    "numero": 2,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0192",
+    "seduta_id": "sed-020",
+    "numero": 3,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0193",
+    "seduta_id": "sed-020",
+    "numero": 4,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0194",
+    "seduta_id": "sed-020",
+    "numero": 5,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "non approvata"
+  },
+  {
+    "id": "pun-0195",
+    "seduta_id": "sed-020",
+    "numero": 6,
+    "titolo": "Assegni di ricerca: ripartizione",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0196",
+    "seduta_id": "sed-020",
+    "numero": 7,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0197",
+    "seduta_id": "sed-020",
+    "numero": 8,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0198",
+    "seduta_id": "sed-020",
+    "numero": 9,
+    "titolo": "Programmazione degli accessi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0199",
+    "seduta_id": "sed-020",
+    "numero": 10,
+    "titolo": "Borse di collaborazione part-time",
+    "tema": "studenti",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0200",
+    "seduta_id": "sed-021",
+    "numero": 1,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0201",
+    "seduta_id": "sed-021",
+    "numero": 2,
+    "titolo": "Tasse e contributi studenteschi",
+    "tema": "studenti",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0202",
+    "seduta_id": "sed-021",
+    "numero": 3,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "non approvata"
+  },
+  {
+    "id": "pun-0203",
+    "seduta_id": "sed-021",
+    "numero": 4,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0204",
+    "seduta_id": "sed-021",
+    "numero": 5,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0205",
+    "seduta_id": "sed-021",
+    "numero": 6,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0206",
+    "seduta_id": "sed-021",
+    "numero": 7,
+    "titolo": "Borse di collaborazione part-time",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0207",
+    "seduta_id": "sed-021",
+    "numero": 8,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0208",
+    "seduta_id": "sed-021",
+    "numero": 9,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0209",
+    "seduta_id": "sed-021",
+    "numero": 10,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0210",
+    "seduta_id": "sed-021",
+    "numero": 11,
+    "titolo": "Assegni di ricerca: ripartizione",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0211",
+    "seduta_id": "sed-022",
+    "numero": 1,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0212",
+    "seduta_id": "sed-022",
+    "numero": 2,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0213",
+    "seduta_id": "sed-022",
+    "numero": 3,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0214",
+    "seduta_id": "sed-022",
+    "numero": 4,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0215",
+    "seduta_id": "sed-022",
+    "numero": 5,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0216",
+    "seduta_id": "sed-022",
+    "numero": 6,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0217",
+    "seduta_id": "sed-022",
+    "numero": 7,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "non approvata"
+  },
+  {
+    "id": "pun-0218",
+    "seduta_id": "sed-022",
+    "numero": 8,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0219",
+    "seduta_id": "sed-022",
+    "numero": 9,
+    "titolo": "Assegni di ricerca: ripartizione",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0220",
+    "seduta_id": "sed-022",
+    "numero": 10,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0221",
+    "seduta_id": "sed-023",
+    "numero": 1,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0222",
+    "seduta_id": "sed-023",
+    "numero": 2,
+    "titolo": "Borse di collaborazione part-time",
+    "tema": "studenti",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0223",
+    "seduta_id": "sed-023",
+    "numero": 3,
+    "titolo": "Regolamento delle aule studio",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0224",
+    "seduta_id": "sed-023",
+    "numero": 4,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0225",
+    "seduta_id": "sed-023",
+    "numero": 5,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0226",
+    "seduta_id": "sed-023",
+    "numero": 6,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0227",
+    "seduta_id": "sed-023",
+    "numero": 7,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0228",
+    "seduta_id": "sed-023",
+    "numero": 8,
+    "titolo": "Offerta formativa 2026/2027: attivazione dei corsi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0229",
+    "seduta_id": "sed-023",
+    "numero": 9,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0230",
+    "seduta_id": "sed-023",
+    "numero": 10,
+    "titolo": "Assegni di ricerca: ripartizione",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0231",
+    "seduta_id": "sed-023",
+    "numero": 11,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0232",
+    "seduta_id": "sed-023",
+    "numero": 12,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0233",
+    "seduta_id": "sed-024",
+    "numero": 1,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0234",
+    "seduta_id": "sed-024",
+    "numero": 2,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0235",
+    "seduta_id": "sed-024",
+    "numero": 3,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0236",
+    "seduta_id": "sed-024",
+    "numero": 4,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0237",
+    "seduta_id": "sed-024",
+    "numero": 5,
+    "titolo": "Calendario delle lezioni e degli esami",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0238",
+    "seduta_id": "sed-024",
+    "numero": 6,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "rinviata"
+  },
+  {
+    "id": "pun-0239",
+    "seduta_id": "sed-024",
+    "numero": 7,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0240",
+    "seduta_id": "sed-024",
+    "numero": 8,
+    "titolo": "Tasse e contributi studenteschi",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0241",
+    "seduta_id": "sed-024",
+    "numero": 9,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0242",
+    "seduta_id": "sed-024",
+    "numero": 10,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0243",
+    "seduta_id": "sed-024",
+    "numero": 11,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0244",
+    "seduta_id": "sed-025",
+    "numero": 1,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0245",
+    "seduta_id": "sed-025",
+    "numero": 2,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0246",
+    "seduta_id": "sed-025",
+    "numero": 3,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0247",
+    "seduta_id": "sed-025",
+    "numero": 4,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0248",
+    "seduta_id": "sed-025",
+    "numero": 5,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "non approvata"
+  },
+  {
+    "id": "pun-0249",
+    "seduta_id": "sed-025",
+    "numero": 6,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0250",
+    "seduta_id": "sed-025",
+    "numero": 7,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0251",
+    "seduta_id": "sed-025",
+    "numero": 8,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0252",
+    "seduta_id": "sed-025",
+    "numero": 9,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0253",
+    "seduta_id": "sed-025",
+    "numero": 10,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0254",
+    "seduta_id": "sed-025",
+    "numero": 11,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0255",
+    "seduta_id": "sed-025",
+    "numero": 12,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0256",
+    "seduta_id": "sed-026",
+    "numero": 1,
+    "titolo": "Regolamento delle aule studio",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0257",
+    "seduta_id": "sed-026",
+    "numero": 2,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0258",
+    "seduta_id": "sed-026",
+    "numero": 3,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0259",
+    "seduta_id": "sed-026",
+    "numero": 4,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0260",
+    "seduta_id": "sed-026",
+    "numero": 5,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0261",
+    "seduta_id": "sed-026",
+    "numero": 6,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0262",
+    "seduta_id": "sed-026",
+    "numero": 7,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0263",
+    "seduta_id": "sed-026",
+    "numero": 8,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0264",
+    "seduta_id": "sed-026",
+    "numero": 9,
+    "titolo": "Modifica del regolamento didattico",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0265",
+    "seduta_id": "sed-027",
+    "numero": 1,
+    "titolo": "Assegni di ricerca: ripartizione",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0266",
+    "seduta_id": "sed-027",
+    "numero": 2,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0267",
+    "seduta_id": "sed-027",
+    "numero": 3,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0268",
+    "seduta_id": "sed-027",
+    "numero": 4,
+    "titolo": "Borse di collaborazione part-time",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0269",
+    "seduta_id": "sed-027",
+    "numero": 5,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0270",
+    "seduta_id": "sed-027",
+    "numero": 6,
+    "titolo": "Offerta formativa 2027/2028: attivazione dei corsi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0271",
+    "seduta_id": "sed-027",
+    "numero": 7,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0272",
+    "seduta_id": "sed-027",
+    "numero": 8,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0273",
+    "seduta_id": "sed-027",
+    "numero": 9,
+    "titolo": "Assegni di ricerca: ripartizione",
+    "tema": "ricerca",
+    "esito": "rinviata"
+  },
+  {
+    "id": "pun-0274",
+    "seduta_id": "sed-027",
+    "numero": 10,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "rinviata"
+  },
+  {
+    "id": "pun-0275",
+    "seduta_id": "sed-027",
+    "numero": 11,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0276",
+    "seduta_id": "sed-028",
+    "numero": 1,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0277",
+    "seduta_id": "sed-028",
+    "numero": 2,
+    "titolo": "Calendario delle lezioni e degli esami",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0278",
+    "seduta_id": "sed-028",
+    "numero": 3,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0279",
+    "seduta_id": "sed-028",
+    "numero": 4,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "rinviata"
+  },
+  {
+    "id": "pun-0280",
+    "seduta_id": "sed-028",
+    "numero": 5,
+    "titolo": "Programmazione degli accessi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0281",
+    "seduta_id": "sed-028",
+    "numero": 6,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0282",
+    "seduta_id": "sed-028",
+    "numero": 7,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0283",
+    "seduta_id": "sed-028",
+    "numero": 8,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0284",
+    "seduta_id": "sed-028",
+    "numero": 9,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0285",
+    "seduta_id": "sed-028",
+    "numero": 10,
+    "titolo": "Programmazione degli accessi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0286",
+    "seduta_id": "sed-028",
+    "numero": 11,
+    "titolo": "Assegni di ricerca: ripartizione",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0287",
+    "seduta_id": "sed-029",
+    "numero": 1,
+    "titolo": "Tasse e contributi studenteschi",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0288",
+    "seduta_id": "sed-029",
+    "numero": 2,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0289",
+    "seduta_id": "sed-029",
+    "numero": 3,
+    "titolo": "Assegni di ricerca: ripartizione",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0290",
+    "seduta_id": "sed-029",
+    "numero": 4,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0291",
+    "seduta_id": "sed-029",
+    "numero": 5,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0292",
+    "seduta_id": "sed-029",
+    "numero": 6,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0293",
+    "seduta_id": "sed-029",
+    "numero": 7,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0294",
+    "seduta_id": "sed-029",
+    "numero": 8,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0295",
+    "seduta_id": "sed-029",
+    "numero": 9,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0296",
+    "seduta_id": "sed-029",
+    "numero": 10,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0297",
+    "seduta_id": "sed-030",
+    "numero": 1,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "non approvata"
+  },
+  {
+    "id": "pun-0298",
+    "seduta_id": "sed-030",
+    "numero": 2,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "non approvata"
+  },
+  {
+    "id": "pun-0299",
+    "seduta_id": "sed-030",
+    "numero": 3,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0300",
+    "seduta_id": "sed-030",
+    "numero": 4,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0301",
+    "seduta_id": "sed-030",
+    "numero": 5,
+    "titolo": "Calendario delle lezioni e degli esami",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0302",
+    "seduta_id": "sed-030",
+    "numero": 6,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0303",
+    "seduta_id": "sed-030",
+    "numero": 7,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0304",
+    "seduta_id": "sed-030",
+    "numero": 8,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0305",
+    "seduta_id": "sed-030",
+    "numero": 9,
+    "titolo": "Modifica del regolamento didattico",
+    "tema": "didattica",
+    "esito": "non approvata"
+  },
+  {
+    "id": "pun-0306",
+    "seduta_id": "sed-031",
+    "numero": 1,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0307",
+    "seduta_id": "sed-031",
+    "numero": 2,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0308",
+    "seduta_id": "sed-031",
+    "numero": 3,
+    "titolo": "Tasse e contributi studenteschi",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0309",
+    "seduta_id": "sed-031",
+    "numero": 4,
+    "titolo": "Regolamento delle aule studio",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0310",
+    "seduta_id": "sed-031",
+    "numero": 5,
+    "titolo": "Borse di collaborazione part-time",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0311",
+    "seduta_id": "sed-031",
+    "numero": 6,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0312",
+    "seduta_id": "sed-031",
+    "numero": 7,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0313",
+    "seduta_id": "sed-031",
+    "numero": 8,
+    "titolo": "Assegni di ricerca: ripartizione",
+    "tema": "ricerca",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0314",
+    "seduta_id": "sed-031",
+    "numero": 9,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0315",
+    "seduta_id": "sed-031",
+    "numero": 10,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0316",
+    "seduta_id": "sed-032",
+    "numero": 1,
+    "titolo": "Offerta formativa 2026/2027: attivazione dei corsi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0317",
+    "seduta_id": "sed-032",
+    "numero": 2,
+    "titolo": "Tasse e contributi studenteschi",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0318",
+    "seduta_id": "sed-032",
+    "numero": 3,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0319",
+    "seduta_id": "sed-032",
+    "numero": 4,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0320",
+    "seduta_id": "sed-032",
+    "numero": 5,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0321",
+    "seduta_id": "sed-032",
+    "numero": 6,
+    "titolo": "Calendario delle lezioni e degli esami",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0322",
+    "seduta_id": "sed-032",
+    "numero": 7,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0323",
+    "seduta_id": "sed-032",
+    "numero": 8,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0324",
+    "seduta_id": "sed-032",
+    "numero": 9,
+    "titolo": "Afferenze ai dipartimenti",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0325",
+    "seduta_id": "sed-032",
+    "numero": 10,
+    "titolo": "Tasse e contributi studenteschi",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0326",
+    "seduta_id": "sed-033",
+    "numero": 1,
+    "titolo": "Regolamento delle aule studio",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0327",
+    "seduta_id": "sed-033",
+    "numero": 2,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0328",
+    "seduta_id": "sed-033",
+    "numero": 3,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0329",
+    "seduta_id": "sed-033",
+    "numero": 4,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0330",
+    "seduta_id": "sed-033",
+    "numero": 5,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0331",
+    "seduta_id": "sed-033",
+    "numero": 6,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0332",
+    "seduta_id": "sed-033",
+    "numero": 7,
+    "titolo": "Regolamento delle aule studio",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0333",
+    "seduta_id": "sed-033",
+    "numero": 8,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0334",
+    "seduta_id": "sed-033",
+    "numero": 9,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0335",
+    "seduta_id": "sed-033",
+    "numero": 10,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0336",
+    "seduta_id": "sed-034",
+    "numero": 1,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0337",
+    "seduta_id": "sed-034",
+    "numero": 2,
+    "titolo": "Assegni di ricerca: ripartizione",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0338",
+    "seduta_id": "sed-034",
+    "numero": 3,
+    "titolo": "Assegni di ricerca: ripartizione",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0339",
+    "seduta_id": "sed-034",
+    "numero": 4,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0340",
+    "seduta_id": "sed-034",
+    "numero": 5,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0341",
+    "seduta_id": "sed-034",
+    "numero": 6,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0342",
+    "seduta_id": "sed-034",
+    "numero": 7,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0343",
+    "seduta_id": "sed-034",
+    "numero": 8,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0344",
+    "seduta_id": "sed-034",
+    "numero": 9,
+    "titolo": "Regolamento delle aule studio",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0345",
+    "seduta_id": "sed-034",
+    "numero": 10,
+    "titolo": "Programmazione degli accessi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0346",
+    "seduta_id": "sed-034",
+    "numero": 11,
+    "titolo": "Programmazione degli accessi",
+    "tema": "didattica",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0347",
+    "seduta_id": "sed-034",
+    "numero": 12,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0348",
+    "seduta_id": "sed-035",
+    "numero": 1,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0349",
+    "seduta_id": "sed-035",
+    "numero": 2,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0350",
+    "seduta_id": "sed-035",
+    "numero": 3,
+    "titolo": "Protocollo d'intesa con la Regione",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0351",
+    "seduta_id": "sed-035",
+    "numero": 4,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0352",
+    "seduta_id": "sed-035",
+    "numero": 5,
+    "titolo": "Modifica del regolamento didattico",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0353",
+    "seduta_id": "sed-035",
+    "numero": 6,
+    "titolo": "Borse di collaborazione part-time",
+    "tema": "studenti",
+    "esito": "non approvata"
+  },
+  {
+    "id": "pun-0354",
+    "seduta_id": "sed-035",
+    "numero": 7,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0355",
+    "seduta_id": "sed-035",
+    "numero": 8,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0356",
+    "seduta_id": "sed-036",
+    "numero": 1,
+    "titolo": "Tasse e contributi studenteschi",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0357",
+    "seduta_id": "sed-036",
+    "numero": 2,
+    "titolo": "Programmazione degli accessi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0358",
+    "seduta_id": "sed-036",
+    "numero": 3,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0359",
+    "seduta_id": "sed-036",
+    "numero": 4,
+    "titolo": "Regolamento delle aule studio",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0360",
+    "seduta_id": "sed-036",
+    "numero": 5,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0361",
+    "seduta_id": "sed-036",
+    "numero": 6,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "non approvata"
+  },
+  {
+    "id": "pun-0362",
+    "seduta_id": "sed-036",
+    "numero": 7,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0363",
+    "seduta_id": "sed-036",
+    "numero": 8,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0364",
+    "seduta_id": "sed-037",
+    "numero": 1,
+    "titolo": "Programmazione degli accessi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0365",
+    "seduta_id": "sed-037",
+    "numero": 2,
+    "titolo": "Calendario delle lezioni e degli esami",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0366",
+    "seduta_id": "sed-037",
+    "numero": 3,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0367",
+    "seduta_id": "sed-037",
+    "numero": 4,
+    "titolo": "Programmazione degli accessi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0368",
+    "seduta_id": "sed-037",
+    "numero": 5,
+    "titolo": "Regolamento delle aule studio",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0369",
+    "seduta_id": "sed-037",
+    "numero": 6,
+    "titolo": "Calendario delle lezioni e degli esami",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0370",
+    "seduta_id": "sed-037",
+    "numero": 7,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0371",
+    "seduta_id": "sed-037",
+    "numero": 8,
+    "titolo": "Regolamento delle aule studio",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0372",
+    "seduta_id": "sed-037",
+    "numero": 9,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0373",
+    "seduta_id": "sed-038",
+    "numero": 1,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0374",
+    "seduta_id": "sed-038",
+    "numero": 2,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0375",
+    "seduta_id": "sed-038",
+    "numero": 3,
+    "titolo": "Calendario delle lezioni e degli esami",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0376",
+    "seduta_id": "sed-038",
+    "numero": 4,
+    "titolo": "Programmazione degli accessi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0377",
+    "seduta_id": "sed-038",
+    "numero": 5,
+    "titolo": "Accordo di collaborazione scientifica",
+    "tema": "ricerca",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0378",
+    "seduta_id": "sed-038",
+    "numero": 6,
+    "titolo": "Borse di collaborazione part-time",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0379",
+    "seduta_id": "sed-038",
+    "numero": 7,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0380",
+    "seduta_id": "sed-038",
+    "numero": 8,
+    "titolo": "Tasse e contributi studenteschi",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0381",
+    "seduta_id": "sed-038",
+    "numero": 9,
+    "titolo": "Servizi agli studenti con disabilita'",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0382",
+    "seduta_id": "sed-038",
+    "numero": 10,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0383",
+    "seduta_id": "sed-038",
+    "numero": 11,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "rinviata"
+  },
+  {
+    "id": "pun-0384",
+    "seduta_id": "sed-039",
+    "numero": 1,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0385",
+    "seduta_id": "sed-039",
+    "numero": 2,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0386",
+    "seduta_id": "sed-039",
+    "numero": 3,
+    "titolo": "Assegni di ricerca: ripartizione",
+    "tema": "ricerca",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0387",
+    "seduta_id": "sed-039",
+    "numero": 4,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0388",
+    "seduta_id": "sed-039",
+    "numero": 5,
+    "titolo": "Convenzione con un ente del territorio",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0389",
+    "seduta_id": "sed-039",
+    "numero": 6,
+    "titolo": "Calendario delle lezioni e degli esami",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0390",
+    "seduta_id": "sed-039",
+    "numero": 7,
+    "titolo": "Bilancio di previsione",
+    "tema": "bilancio",
+    "esito": "non approvata"
+  },
+  {
+    "id": "pun-0391",
+    "seduta_id": "sed-039",
+    "numero": 8,
+    "titolo": "Chiamata di un professore",
+    "tema": "personale",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0392",
+    "seduta_id": "sed-039",
+    "numero": 9,
+    "titolo": "Progetti di ricerca di ateneo",
+    "tema": "ricerca",
+    "esito": "comunicazione"
+  },
+  {
+    "id": "pun-0393",
+    "seduta_id": "sed-039",
+    "numero": 10,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0394",
+    "seduta_id": "sed-039",
+    "numero": 11,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0395",
+    "seduta_id": "sed-039",
+    "numero": 12,
+    "titolo": "Calendario delle lezioni e degli esami",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0396",
+    "seduta_id": "sed-040",
+    "numero": 1,
+    "titolo": "Modifica del regolamento didattico",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0397",
+    "seduta_id": "sed-040",
+    "numero": 2,
+    "titolo": "Programmazione degli accessi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0398",
+    "seduta_id": "sed-040",
+    "numero": 3,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0399",
+    "seduta_id": "sed-040",
+    "numero": 4,
+    "titolo": "Borse di collaborazione part-time",
+    "tema": "studenti",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0400",
+    "seduta_id": "sed-040",
+    "numero": 5,
+    "titolo": "Bilancio di esercizio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0401",
+    "seduta_id": "sed-040",
+    "numero": 6,
+    "titolo": "Programmazione degli accessi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0402",
+    "seduta_id": "sed-040",
+    "numero": 7,
+    "titolo": "Offerta formativa 2027/2028: attivazione dei corsi",
+    "tema": "didattica",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0403",
+    "seduta_id": "sed-040",
+    "numero": 8,
+    "titolo": "Programmazione del personale",
+    "tema": "personale",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0404",
+    "seduta_id": "sed-040",
+    "numero": 9,
+    "titolo": "Variazioni di bilancio",
+    "tema": "bilancio",
+    "esito": "approvata"
+  },
+  {
+    "id": "pun-0405",
+    "seduta_id": "sed-040",
+    "numero": 10,
+    "titolo": "Rinnovo di un accordo quadro",
+    "tema": "convenzioni",
+    "esito": "approvata"
+  }
+]

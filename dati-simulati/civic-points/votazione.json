@@ -1,0 +1,3558 @@
+{
+  "anno": 2027,
+  "somma_euro": 150000,
+  "opere": [
+    {
+      "id": "ope-01",
+      "titolo": "Nuova illuminazione del parco",
+      "costo_euro": 38000,
+      "quartiere_id": "qua-2",
+      "cup": null
+    },
+    {
+      "id": "ope-02",
+      "titolo": "Pista ciclabile Borgo Nord - Centro",
+      "costo_euro": 120000,
+      "quartiere_id": "qua-5",
+      "cup": null
+    },
+    {
+      "id": "ope-03",
+      "titolo": "Rifacimento campo da basket",
+      "costo_euro": 45000,
+      "quartiere_id": "qua-4",
+      "cup": null
+    },
+    {
+      "id": "ope-04",
+      "titolo": "Arredo e giochi area bimbi Colline",
+      "costo_euro": 30000,
+      "quartiere_id": "qua-2",
+      "cup": null
+    },
+    {
+      "id": "ope-05",
+      "titolo": "Biblioteca: sala studio serale",
+      "costo_euro": 25000,
+      "quartiere_id": "qua-5",
+      "cup": null
+    },
+    {
+      "id": "ope-06",
+      "titolo": "Orti urbani San Rocco",
+      "costo_euro": 18000,
+      "quartiere_id": "qua-3",
+      "cup": null
+    },
+    {
+      "id": "ope-07",
+      "titolo": "Marciapiede via della Stazione",
+      "costo_euro": 64000,
+      "quartiere_id": "qua-1",
+      "cup": null
+    },
+    {
+      "id": "ope-08",
+      "titolo": "Panchine e fontanelle",
+      "costo_euro": 12000,
+      "quartiere_id": "qua-6",
+      "cup": null
+    },
+    {
+      "id": "ope-09",
+      "titolo": "Skate park",
+      "costo_euro": 70000,
+      "quartiere_id": "qua-6",
+      "cup": null
+    },
+    {
+      "id": "ope-10",
+      "titolo": "Riqualificazione piazzetta Villaggio",
+      "costo_euro": 55000,
+      "quartiere_id": "qua-5",
+      "cup": null
+    },
+    {
+      "id": "ope-11",
+      "titolo": "Rastrelliere e bike sharing",
+      "costo_euro": 22000,
+      "quartiere_id": "qua-2",
+      "cup": null
+    },
+    {
+      "id": "ope-12",
+      "titolo": "Spazio giovani nel centro civico",
+      "costo_euro": 40000,
+      "quartiere_id": "qua-4",
+      "cup": null
+    }
+  ],
+  "schede": [
+    {
+      "cittadino_id": "cit-0002",
+      "opere_scelte": [
+        "ope-02",
+        "ope-09",
+        "ope-10",
+        "ope-11"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0003",
+      "opere_scelte": [
+        "ope-07",
+        "ope-10",
+        "ope-11"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0004",
+      "opere_scelte": [
+        "ope-03",
+        "ope-04",
+        "ope-08"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0006",
+      "opere_scelte": [
+        "ope-09",
+        "ope-10"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0007",
+      "opere_scelte": [
+        "ope-09",
+        "ope-12"
+      ],
+      "peso": 495
+    },
+    {
+      "cittadino_id": "cit-0008",
+      "opere_scelte": [
+        "ope-04",
+        "ope-05"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0010",
+      "opere_scelte": [
+        "ope-02",
+        "ope-11",
+        "ope-12"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0016",
+      "opere_scelte": [
+        "ope-03",
+        "ope-11"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0018",
+      "opere_scelte": [
+        "ope-12"
+      ],
+      "peso": 105
+    },
+    {
+      "cittadino_id": "cit-0019",
+      "opere_scelte": [
+        "ope-02"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0020",
+      "opere_scelte": [
+        "ope-03",
+        "ope-04",
+        "ope-10"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0022",
+      "opere_scelte": [
+        "ope-02",
+        "ope-07",
+        "ope-08"
+      ],
+      "peso": 445
+    },
+    {
+      "cittadino_id": "cit-0030",
+      "opere_scelte": [
+        "ope-04",
+        "ope-11"
+      ],
+      "peso": 55
+    },
+    {
+      "cittadino_id": "cit-0032",
+      "opere_scelte": [
+        "ope-04",
+        "ope-05",
+        "ope-07",
+        "ope-09"
+      ],
+      "peso": 40
+    },
+    {
+      "cittadino_id": "cit-0033",
+      "opere_scelte": [
+        "ope-06"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0036",
+      "opere_scelte": [
+        "ope-06",
+        "ope-07",
+        "ope-09"
+      ],
+      "peso": 180
+    },
+    {
+      "cittadino_id": "cit-0037",
+      "opere_scelte": [
+        "ope-03"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0038",
+      "opere_scelte": [
+        "ope-11"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0039",
+      "opere_scelte": [
+        "ope-04"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0042",
+      "opere_scelte": [
+        "ope-02",
+        "ope-11"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0043",
+      "opere_scelte": [
+        "ope-03",
+        "ope-05",
+        "ope-06",
+        "ope-12"
+      ],
+      "peso": 35
+    },
+    {
+      "cittadino_id": "cit-0046",
+      "opere_scelte": [
+        "ope-01",
+        "ope-12"
+      ],
+      "peso": 305
+    },
+    {
+      "cittadino_id": "cit-0047",
+      "opere_scelte": [
+        "ope-01",
+        "ope-03",
+        "ope-11",
+        "ope-12"
+      ],
+      "peso": 200
+    },
+    {
+      "cittadino_id": "cit-0048",
+      "opere_scelte": [
+        "ope-04",
+        "ope-06",
+        "ope-12"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0050",
+      "opere_scelte": [
+        "ope-06",
+        "ope-09",
+        "ope-10"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0053",
+      "opere_scelte": [
+        "ope-03",
+        "ope-07",
+        "ope-08",
+        "ope-11"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0054",
+      "opere_scelte": [
+        "ope-11"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0055",
+      "opere_scelte": [
+        "ope-11"
+      ],
+      "peso": 95
+    },
+    {
+      "cittadino_id": "cit-0060",
+      "opere_scelte": [
+        "ope-07"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0064",
+      "opere_scelte": [
+        "ope-01",
+        "ope-04",
+        "ope-06"
+      ],
+      "peso": 380
+    },
+    {
+      "cittadino_id": "cit-0067",
+      "opere_scelte": [
+        "ope-01",
+        "ope-04",
+        "ope-08",
+        "ope-12"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0068",
+      "opere_scelte": [
+        "ope-04",
+        "ope-06",
+        "ope-08",
+        "ope-11"
+      ],
+      "peso": 285
+    },
+    {
+      "cittadino_id": "cit-0069",
+      "opere_scelte": [
+        "ope-04",
+        "ope-06",
+        "ope-07",
+        "ope-09"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0070",
+      "opere_scelte": [
+        "ope-03",
+        "ope-09",
+        "ope-11",
+        "ope-12"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0071",
+      "opere_scelte": [
+        "ope-06",
+        "ope-12"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0072",
+      "opere_scelte": [
+        "ope-12"
+      ],
+      "peso": 115
+    },
+    {
+      "cittadino_id": "cit-0073",
+      "opere_scelte": [
+        "ope-05",
+        "ope-08",
+        "ope-10"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0074",
+      "opere_scelte": [
+        "ope-01",
+        "ope-07"
+      ],
+      "peso": 185
+    },
+    {
+      "cittadino_id": "cit-0075",
+      "opere_scelte": [
+        "ope-05",
+        "ope-07",
+        "ope-08",
+        "ope-12"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0079",
+      "opere_scelte": [
+        "ope-02",
+        "ope-05",
+        "ope-10"
+      ],
+      "peso": 35
+    },
+    {
+      "cittadino_id": "cit-0080",
+      "opere_scelte": [
+        "ope-04",
+        "ope-05",
+        "ope-08",
+        "ope-09"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0081",
+      "opere_scelte": [
+        "ope-03",
+        "ope-06"
+      ],
+      "peso": 155
+    },
+    {
+      "cittadino_id": "cit-0082",
+      "opere_scelte": [
+        "ope-01",
+        "ope-08",
+        "ope-11"
+      ],
+      "peso": 450
+    },
+    {
+      "cittadino_id": "cit-0083",
+      "opere_scelte": [
+        "ope-04",
+        "ope-11"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0089",
+      "opere_scelte": [
+        "ope-02",
+        "ope-08",
+        "ope-09",
+        "ope-11"
+      ],
+      "peso": 35
+    },
+    {
+      "cittadino_id": "cit-0092",
+      "opere_scelte": [
+        "ope-02",
+        "ope-07",
+        "ope-09"
+      ],
+      "peso": 40
+    },
+    {
+      "cittadino_id": "cit-0094",
+      "opere_scelte": [
+        "ope-02",
+        "ope-06",
+        "ope-10",
+        "ope-11"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0095",
+      "opere_scelte": [
+        "ope-04",
+        "ope-06"
+      ],
+      "peso": 165
+    },
+    {
+      "cittadino_id": "cit-0097",
+      "opere_scelte": [
+        "ope-04",
+        "ope-05",
+        "ope-07",
+        "ope-10"
+      ],
+      "peso": 140
+    },
+    {
+      "cittadino_id": "cit-0101",
+      "opere_scelte": [
+        "ope-04"
+      ],
+      "peso": 215
+    },
+    {
+      "cittadino_id": "cit-0103",
+      "opere_scelte": [
+        "ope-03",
+        "ope-12"
+      ],
+      "peso": 230
+    },
+    {
+      "cittadino_id": "cit-0106",
+      "opere_scelte": [
+        "ope-08",
+        "ope-09",
+        "ope-10",
+        "ope-12"
+      ],
+      "peso": 145
+    },
+    {
+      "cittadino_id": "cit-0108",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-08",
+        "ope-09"
+      ],
+      "peso": 115
+    },
+    {
+      "cittadino_id": "cit-0109",
+      "opere_scelte": [
+        "ope-02",
+        "ope-05",
+        "ope-07",
+        "ope-10"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0111",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-05",
+        "ope-11"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0113",
+      "opere_scelte": [
+        "ope-02",
+        "ope-08"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0115",
+      "opere_scelte": [
+        "ope-01",
+        "ope-09"
+      ],
+      "peso": 55
+    },
+    {
+      "cittadino_id": "cit-0116",
+      "opere_scelte": [
+        "ope-07",
+        "ope-12"
+      ],
+      "peso": 145
+    },
+    {
+      "cittadino_id": "cit-0117",
+      "opere_scelte": [
+        "ope-02",
+        "ope-03",
+        "ope-05",
+        "ope-08"
+      ],
+      "peso": 305
+    },
+    {
+      "cittadino_id": "cit-0121",
+      "opere_scelte": [
+        "ope-06",
+        "ope-07",
+        "ope-09"
+      ],
+      "peso": 340
+    },
+    {
+      "cittadino_id": "cit-0124",
+      "opere_scelte": [
+        "ope-07",
+        "ope-09"
+      ],
+      "peso": 140
+    },
+    {
+      "cittadino_id": "cit-0126",
+      "opere_scelte": [
+        "ope-01",
+        "ope-09",
+        "ope-10",
+        "ope-12"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0127",
+      "opere_scelte": [
+        "ope-02",
+        "ope-04",
+        "ope-08",
+        "ope-11"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0135",
+      "opere_scelte": [
+        "ope-05"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0136",
+      "opere_scelte": [
+        "ope-02"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0139",
+      "opere_scelte": [
+        "ope-10"
+      ],
+      "peso": 35
+    },
+    {
+      "cittadino_id": "cit-0141",
+      "opere_scelte": [
+        "ope-02",
+        "ope-05"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0142",
+      "opere_scelte": [
+        "ope-05",
+        "ope-07",
+        "ope-08",
+        "ope-11"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0143",
+      "opere_scelte": [
+        "ope-09"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0144",
+      "opere_scelte": [
+        "ope-01",
+        "ope-03",
+        "ope-07"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0145",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-05",
+        "ope-10"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0146",
+      "opere_scelte": [
+        "ope-10"
+      ],
+      "peso": 210
+    },
+    {
+      "cittadino_id": "cit-0147",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0148",
+      "opere_scelte": [
+        "ope-07"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0150",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-04",
+        "ope-07"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0153",
+      "opere_scelte": [
+        "ope-01"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0155",
+      "opere_scelte": [
+        "ope-07",
+        "ope-11",
+        "ope-12"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0156",
+      "opere_scelte": [
+        "ope-03",
+        "ope-05",
+        "ope-06"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0157",
+      "opere_scelte": [
+        "ope-02",
+        "ope-05",
+        "ope-12"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0158",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-04",
+        "ope-10"
+      ],
+      "peso": 300
+    },
+    {
+      "cittadino_id": "cit-0159",
+      "opere_scelte": [
+        "ope-12"
+      ],
+      "peso": 240
+    },
+    {
+      "cittadino_id": "cit-0162",
+      "opere_scelte": [
+        "ope-01",
+        "ope-04",
+        "ope-07"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0166",
+      "opere_scelte": [
+        "ope-02",
+        "ope-05",
+        "ope-08",
+        "ope-10"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0167",
+      "opere_scelte": [
+        "ope-09",
+        "ope-12"
+      ],
+      "peso": 255
+    },
+    {
+      "cittadino_id": "cit-0169",
+      "opere_scelte": [
+        "ope-07",
+        "ope-10"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0173",
+      "opere_scelte": [
+        "ope-03",
+        "ope-08",
+        "ope-12"
+      ],
+      "peso": 210
+    },
+    {
+      "cittadino_id": "cit-0176",
+      "opere_scelte": [
+        "ope-01",
+        "ope-08"
+      ],
+      "peso": 190
+    },
+    {
+      "cittadino_id": "cit-0177",
+      "opere_scelte": [
+        "ope-01",
+        "ope-04",
+        "ope-06",
+        "ope-10"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0178",
+      "opere_scelte": [
+        "ope-01",
+        "ope-11"
+      ],
+      "peso": 140
+    },
+    {
+      "cittadino_id": "cit-0179",
+      "opere_scelte": [
+        "ope-09"
+      ],
+      "peso": 40
+    },
+    {
+      "cittadino_id": "cit-0181",
+      "opere_scelte": [
+        "ope-04",
+        "ope-06",
+        "ope-08"
+      ],
+      "peso": 315
+    },
+    {
+      "cittadino_id": "cit-0184",
+      "opere_scelte": [
+        "ope-02"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0185",
+      "opere_scelte": [
+        "ope-01",
+        "ope-04",
+        "ope-09",
+        "ope-10"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0186",
+      "opere_scelte": [
+        "ope-09"
+      ],
+      "peso": 155
+    },
+    {
+      "cittadino_id": "cit-0190",
+      "opere_scelte": [
+        "ope-02",
+        "ope-03"
+      ],
+      "peso": 210
+    },
+    {
+      "cittadino_id": "cit-0191",
+      "opere_scelte": [
+        "ope-03",
+        "ope-09"
+      ],
+      "peso": 45
+    },
+    {
+      "cittadino_id": "cit-0192",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-06",
+        "ope-11"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0193",
+      "opere_scelte": [
+        "ope-05"
+      ],
+      "peso": 160
+    },
+    {
+      "cittadino_id": "cit-0194",
+      "opere_scelte": [
+        "ope-04",
+        "ope-07",
+        "ope-11"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0195",
+      "opere_scelte": [
+        "ope-04",
+        "ope-08",
+        "ope-09"
+      ],
+      "peso": 135
+    },
+    {
+      "cittadino_id": "cit-0197",
+      "opere_scelte": [
+        "ope-05",
+        "ope-06"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0198",
+      "opere_scelte": [
+        "ope-06",
+        "ope-12"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0199",
+      "opere_scelte": [
+        "ope-03",
+        "ope-04",
+        "ope-11",
+        "ope-12"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0200",
+      "opere_scelte": [
+        "ope-06",
+        "ope-10"
+      ],
+      "peso": 145
+    },
+    {
+      "cittadino_id": "cit-0201",
+      "opere_scelte": [
+        "ope-02",
+        "ope-05",
+        "ope-06"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0202",
+      "opere_scelte": [
+        "ope-05",
+        "ope-06",
+        "ope-08",
+        "ope-12"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0205",
+      "opere_scelte": [
+        "ope-03",
+        "ope-10",
+        "ope-12"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0206",
+      "opere_scelte": [
+        "ope-06",
+        "ope-12"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0207",
+      "opere_scelte": [
+        "ope-01",
+        "ope-03",
+        "ope-07",
+        "ope-08"
+      ],
+      "peso": 90
+    },
+    {
+      "cittadino_id": "cit-0208",
+      "opere_scelte": [
+        "ope-06"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0209",
+      "opere_scelte": [
+        "ope-10",
+        "ope-11"
+      ],
+      "peso": 340
+    },
+    {
+      "cittadino_id": "cit-0211",
+      "opere_scelte": [
+        "ope-02",
+        "ope-05",
+        "ope-07",
+        "ope-12"
+      ],
+      "peso": 120
+    },
+    {
+      "cittadino_id": "cit-0212",
+      "opere_scelte": [
+        "ope-11"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0213",
+      "opere_scelte": [
+        "ope-03",
+        "ope-12"
+      ],
+      "peso": 70
+    },
+    {
+      "cittadino_id": "cit-0215",
+      "opere_scelte": [
+        "ope-04",
+        "ope-12"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0218",
+      "opere_scelte": [
+        "ope-04",
+        "ope-12"
+      ],
+      "peso": 45
+    },
+    {
+      "cittadino_id": "cit-0221",
+      "opere_scelte": [
+        "ope-01",
+        "ope-08",
+        "ope-09"
+      ],
+      "peso": 35
+    },
+    {
+      "cittadino_id": "cit-0224",
+      "opere_scelte": [
+        "ope-07",
+        "ope-08",
+        "ope-11",
+        "ope-12"
+      ],
+      "peso": 490
+    },
+    {
+      "cittadino_id": "cit-0225",
+      "opere_scelte": [
+        "ope-01"
+      ],
+      "peso": 160
+    },
+    {
+      "cittadino_id": "cit-0226",
+      "opere_scelte": [
+        "ope-04"
+      ],
+      "peso": 100
+    },
+    {
+      "cittadino_id": "cit-0229",
+      "opere_scelte": [
+        "ope-01",
+        "ope-08"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0230",
+      "opere_scelte": [
+        "ope-04",
+        "ope-11"
+      ],
+      "peso": 95
+    },
+    {
+      "cittadino_id": "cit-0231",
+      "opere_scelte": [
+        "ope-01",
+        "ope-05",
+        "ope-09"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0234",
+      "opere_scelte": [
+        "ope-02"
+      ],
+      "peso": 465
+    },
+    {
+      "cittadino_id": "cit-0240",
+      "opere_scelte": [
+        "ope-04",
+        "ope-06"
+      ],
+      "peso": 325
+    },
+    {
+      "cittadino_id": "cit-0241",
+      "opere_scelte": [
+        "ope-01",
+        "ope-12"
+      ],
+      "peso": 135
+    },
+    {
+      "cittadino_id": "cit-0242",
+      "opere_scelte": [
+        "ope-02",
+        "ope-09",
+        "ope-12"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0243",
+      "opere_scelte": [
+        "ope-03",
+        "ope-05",
+        "ope-09",
+        "ope-10"
+      ],
+      "peso": 170
+    },
+    {
+      "cittadino_id": "cit-0244",
+      "opere_scelte": [
+        "ope-05"
+      ],
+      "peso": 265
+    },
+    {
+      "cittadino_id": "cit-0245",
+      "opere_scelte": [
+        "ope-01",
+        "ope-05"
+      ],
+      "peso": 175
+    },
+    {
+      "cittadino_id": "cit-0246",
+      "opere_scelte": [
+        "ope-04",
+        "ope-05",
+        "ope-09"
+      ],
+      "peso": 220
+    },
+    {
+      "cittadino_id": "cit-0247",
+      "opere_scelte": [
+        "ope-04"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0249",
+      "opere_scelte": [
+        "ope-02",
+        "ope-08",
+        "ope-11"
+      ],
+      "peso": 325
+    },
+    {
+      "cittadino_id": "cit-0251",
+      "opere_scelte": [
+        "ope-04"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0252",
+      "opere_scelte": [
+        "ope-03",
+        "ope-07",
+        "ope-08",
+        "ope-12"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0254",
+      "opere_scelte": [
+        "ope-02",
+        "ope-07",
+        "ope-09"
+      ],
+      "peso": 235
+    },
+    {
+      "cittadino_id": "cit-0257",
+      "opere_scelte": [
+        "ope-07",
+        "ope-12"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0263",
+      "opere_scelte": [
+        "ope-05",
+        "ope-07"
+      ],
+      "peso": 65
+    },
+    {
+      "cittadino_id": "cit-0265",
+      "opere_scelte": [
+        "ope-02",
+        "ope-05",
+        "ope-06",
+        "ope-10"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0266",
+      "opere_scelte": [
+        "ope-06"
+      ],
+      "peso": 75
+    },
+    {
+      "cittadino_id": "cit-0268",
+      "opere_scelte": [
+        "ope-06"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0269",
+      "opere_scelte": [
+        "ope-10"
+      ],
+      "peso": 415
+    },
+    {
+      "cittadino_id": "cit-0272",
+      "opere_scelte": [
+        "ope-07",
+        "ope-08",
+        "ope-12"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0273",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-09",
+        "ope-12"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0274",
+      "opere_scelte": [
+        "ope-04",
+        "ope-07",
+        "ope-10"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0276",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-03",
+        "ope-04"
+      ],
+      "peso": 125
+    },
+    {
+      "cittadino_id": "cit-0277",
+      "opere_scelte": [
+        "ope-06",
+        "ope-07",
+        "ope-09"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0280",
+      "opere_scelte": [
+        "ope-04",
+        "ope-06",
+        "ope-12"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0284",
+      "opere_scelte": [
+        "ope-12"
+      ],
+      "peso": 160
+    },
+    {
+      "cittadino_id": "cit-0285",
+      "opere_scelte": [
+        "ope-07",
+        "ope-12"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0287",
+      "opere_scelte": [
+        "ope-01",
+        "ope-08"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0288",
+      "opere_scelte": [
+        "ope-03",
+        "ope-05",
+        "ope-09"
+      ],
+      "peso": 60
+    },
+    {
+      "cittadino_id": "cit-0289",
+      "opere_scelte": [
+        "ope-03",
+        "ope-04",
+        "ope-05",
+        "ope-06"
+      ],
+      "peso": 35
+    },
+    {
+      "cittadino_id": "cit-0290",
+      "opere_scelte": [
+        "ope-06",
+        "ope-09"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0291",
+      "opere_scelte": [
+        "ope-11"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0293",
+      "opere_scelte": [
+        "ope-02",
+        "ope-04",
+        "ope-05",
+        "ope-10"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0296",
+      "opere_scelte": [
+        "ope-01"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0299",
+      "opere_scelte": [
+        "ope-03"
+      ],
+      "peso": 485
+    },
+    {
+      "cittadino_id": "cit-0301",
+      "opere_scelte": [
+        "ope-02",
+        "ope-05",
+        "ope-09",
+        "ope-12"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0304",
+      "opere_scelte": [
+        "ope-04"
+      ],
+      "peso": 190
+    },
+    {
+      "cittadino_id": "cit-0308",
+      "opere_scelte": [
+        "ope-02"
+      ],
+      "peso": 100
+    },
+    {
+      "cittadino_id": "cit-0309",
+      "opere_scelte": [
+        "ope-10"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0310",
+      "opere_scelte": [
+        "ope-01",
+        "ope-03",
+        "ope-04",
+        "ope-07"
+      ],
+      "peso": 40
+    },
+    {
+      "cittadino_id": "cit-0311",
+      "opere_scelte": [
+        "ope-02",
+        "ope-03",
+        "ope-05",
+        "ope-12"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0313",
+      "opere_scelte": [
+        "ope-01",
+        "ope-11"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0315",
+      "opere_scelte": [
+        "ope-02"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0317",
+      "opere_scelte": [
+        "ope-12"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0319",
+      "opere_scelte": [
+        "ope-02",
+        "ope-03"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0322",
+      "opere_scelte": [
+        "ope-10"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0323",
+      "opere_scelte": [
+        "ope-09"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0326",
+      "opere_scelte": [
+        "ope-07"
+      ],
+      "peso": 385
+    },
+    {
+      "cittadino_id": "cit-0329",
+      "opere_scelte": [
+        "ope-03",
+        "ope-06",
+        "ope-08",
+        "ope-12"
+      ],
+      "peso": 350
+    },
+    {
+      "cittadino_id": "cit-0330",
+      "opere_scelte": [
+        "ope-07",
+        "ope-10",
+        "ope-12"
+      ],
+      "peso": 100
+    },
+    {
+      "cittadino_id": "cit-0331",
+      "opere_scelte": [
+        "ope-01",
+        "ope-05",
+        "ope-07",
+        "ope-10"
+      ],
+      "peso": 70
+    },
+    {
+      "cittadino_id": "cit-0336",
+      "opere_scelte": [
+        "ope-04",
+        "ope-05",
+        "ope-11",
+        "ope-12"
+      ],
+      "peso": 35
+    },
+    {
+      "cittadino_id": "cit-0338",
+      "opere_scelte": [
+        "ope-03",
+        "ope-06",
+        "ope-12"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0339",
+      "opere_scelte": [
+        "ope-03",
+        "ope-04",
+        "ope-09",
+        "ope-11"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0344",
+      "opere_scelte": [
+        "ope-04",
+        "ope-05",
+        "ope-07",
+        "ope-11"
+      ],
+      "peso": 130
+    },
+    {
+      "cittadino_id": "cit-0345",
+      "opere_scelte": [
+        "ope-05"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0346",
+      "opere_scelte": [
+        "ope-04",
+        "ope-05",
+        "ope-11"
+      ],
+      "peso": 165
+    },
+    {
+      "cittadino_id": "cit-0349",
+      "opere_scelte": [
+        "ope-11"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0350",
+      "opere_scelte": [
+        "ope-09",
+        "ope-10"
+      ],
+      "peso": 90
+    },
+    {
+      "cittadino_id": "cit-0358",
+      "opere_scelte": [
+        "ope-02",
+        "ope-10"
+      ],
+      "peso": 150
+    },
+    {
+      "cittadino_id": "cit-0361",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02"
+      ],
+      "peso": 50
+    },
+    {
+      "cittadino_id": "cit-0362",
+      "opere_scelte": [
+        "ope-04",
+        "ope-12"
+      ],
+      "peso": 90
+    },
+    {
+      "cittadino_id": "cit-0364",
+      "opere_scelte": [
+        "ope-04",
+        "ope-07",
+        "ope-10",
+        "ope-12"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0367",
+      "opere_scelte": [
+        "ope-10"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0372",
+      "opere_scelte": [
+        "ope-02",
+        "ope-06",
+        "ope-09"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0377",
+      "opere_scelte": [
+        "ope-06",
+        "ope-07",
+        "ope-08",
+        "ope-11"
+      ],
+      "peso": 395
+    },
+    {
+      "cittadino_id": "cit-0378",
+      "opere_scelte": [
+        "ope-01"
+      ],
+      "peso": 150
+    },
+    {
+      "cittadino_id": "cit-0379",
+      "opere_scelte": [
+        "ope-06",
+        "ope-10"
+      ],
+      "peso": 50
+    },
+    {
+      "cittadino_id": "cit-0380",
+      "opere_scelte": [
+        "ope-07"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0382",
+      "opere_scelte": [
+        "ope-07",
+        "ope-08"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0384",
+      "opere_scelte": [
+        "ope-08",
+        "ope-10"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0390",
+      "opere_scelte": [
+        "ope-06",
+        "ope-12"
+      ],
+      "peso": 40
+    },
+    {
+      "cittadino_id": "cit-0391",
+      "opere_scelte": [
+        "ope-07",
+        "ope-09",
+        "ope-10",
+        "ope-12"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0392",
+      "opere_scelte": [
+        "ope-01",
+        "ope-03",
+        "ope-07",
+        "ope-09"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0393",
+      "opere_scelte": [
+        "ope-02",
+        "ope-03",
+        "ope-09"
+      ],
+      "peso": 165
+    },
+    {
+      "cittadino_id": "cit-0396",
+      "opere_scelte": [
+        "ope-01",
+        "ope-08",
+        "ope-10",
+        "ope-11"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0397",
+      "opere_scelte": [
+        "ope-01",
+        "ope-05",
+        "ope-06",
+        "ope-08"
+      ],
+      "peso": 455
+    },
+    {
+      "cittadino_id": "cit-0398",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-08"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0402",
+      "opere_scelte": [
+        "ope-01",
+        "ope-07"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0407",
+      "opere_scelte": [
+        "ope-04",
+        "ope-07",
+        "ope-11"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0408",
+      "opere_scelte": [
+        "ope-10"
+      ],
+      "peso": 290
+    },
+    {
+      "cittadino_id": "cit-0411",
+      "opere_scelte": [
+        "ope-04",
+        "ope-09"
+      ],
+      "peso": 455
+    },
+    {
+      "cittadino_id": "cit-0412",
+      "opere_scelte": [
+        "ope-09"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0414",
+      "opere_scelte": [
+        "ope-02",
+        "ope-06",
+        "ope-08",
+        "ope-11"
+      ],
+      "peso": 85
+    },
+    {
+      "cittadino_id": "cit-0416",
+      "opere_scelte": [
+        "ope-02",
+        "ope-03",
+        "ope-05",
+        "ope-11"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0417",
+      "opere_scelte": [
+        "ope-04",
+        "ope-06",
+        "ope-07",
+        "ope-11"
+      ],
+      "peso": 55
+    },
+    {
+      "cittadino_id": "cit-0418",
+      "opere_scelte": [
+        "ope-04"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0420",
+      "opere_scelte": [
+        "ope-07",
+        "ope-10"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0421",
+      "opere_scelte": [
+        "ope-06",
+        "ope-09",
+        "ope-11"
+      ],
+      "peso": 55
+    },
+    {
+      "cittadino_id": "cit-0423",
+      "opere_scelte": [
+        "ope-02",
+        "ope-03",
+        "ope-07",
+        "ope-10"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0424",
+      "opere_scelte": [
+        "ope-03",
+        "ope-07",
+        "ope-12"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0426",
+      "opere_scelte": [
+        "ope-03",
+        "ope-07",
+        "ope-10"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0429",
+      "opere_scelte": [
+        "ope-07",
+        "ope-08",
+        "ope-10",
+        "ope-11"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0430",
+      "opere_scelte": [
+        "ope-07",
+        "ope-10"
+      ],
+      "peso": 320
+    },
+    {
+      "cittadino_id": "cit-0432",
+      "opere_scelte": [
+        "ope-03",
+        "ope-07",
+        "ope-09",
+        "ope-10"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0433",
+      "opere_scelte": [
+        "ope-06",
+        "ope-09"
+      ],
+      "peso": 230
+    },
+    {
+      "cittadino_id": "cit-0435",
+      "opere_scelte": [
+        "ope-01",
+        "ope-03",
+        "ope-08"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0438",
+      "opere_scelte": [
+        "ope-04"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0439",
+      "opere_scelte": [
+        "ope-03",
+        "ope-05",
+        "ope-06",
+        "ope-09"
+      ],
+      "peso": 145
+    },
+    {
+      "cittadino_id": "cit-0446",
+      "opere_scelte": [
+        "ope-02"
+      ],
+      "peso": 495
+    },
+    {
+      "cittadino_id": "cit-0447",
+      "opere_scelte": [
+        "ope-05",
+        "ope-07",
+        "ope-10"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0451",
+      "opere_scelte": [
+        "ope-04",
+        "ope-06",
+        "ope-12"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0453",
+      "opere_scelte": [
+        "ope-01",
+        "ope-09",
+        "ope-10"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0454",
+      "opere_scelte": [
+        "ope-03",
+        "ope-05",
+        "ope-08"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0455",
+      "opere_scelte": [
+        "ope-01",
+        "ope-05",
+        "ope-11",
+        "ope-12"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0456",
+      "opere_scelte": [
+        "ope-04",
+        "ope-05",
+        "ope-07"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0458",
+      "opere_scelte": [
+        "ope-10"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0460",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-10",
+        "ope-11"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0464",
+      "opere_scelte": [
+        "ope-02"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0467",
+      "opere_scelte": [
+        "ope-03"
+      ],
+      "peso": 40
+    },
+    {
+      "cittadino_id": "cit-0469",
+      "opere_scelte": [
+        "ope-11"
+      ],
+      "peso": 160
+    },
+    {
+      "cittadino_id": "cit-0471",
+      "opere_scelte": [
+        "ope-03",
+        "ope-06"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0473",
+      "opere_scelte": [
+        "ope-02"
+      ],
+      "peso": 325
+    },
+    {
+      "cittadino_id": "cit-0479",
+      "opere_scelte": [
+        "ope-04",
+        "ope-09"
+      ],
+      "peso": 345
+    },
+    {
+      "cittadino_id": "cit-0483",
+      "opere_scelte": [
+        "ope-05",
+        "ope-07",
+        "ope-10",
+        "ope-12"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0486",
+      "opere_scelte": [
+        "ope-02",
+        "ope-10"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0489",
+      "opere_scelte": [
+        "ope-04",
+        "ope-07",
+        "ope-10"
+      ],
+      "peso": 35
+    },
+    {
+      "cittadino_id": "cit-0494",
+      "opere_scelte": [
+        "ope-04",
+        "ope-11",
+        "ope-12"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0495",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-08",
+        "ope-10"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0497",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-08",
+        "ope-11"
+      ],
+      "peso": 55
+    },
+    {
+      "cittadino_id": "cit-0498",
+      "opere_scelte": [
+        "ope-07",
+        "ope-09",
+        "ope-12"
+      ],
+      "peso": 310
+    },
+    {
+      "cittadino_id": "cit-0500",
+      "opere_scelte": [
+        "ope-04"
+      ],
+      "peso": 355
+    },
+    {
+      "cittadino_id": "cit-0501",
+      "opere_scelte": [
+        "ope-08",
+        "ope-11"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0505",
+      "opere_scelte": [
+        "ope-06"
+      ],
+      "peso": 325
+    },
+    {
+      "cittadino_id": "cit-0510",
+      "opere_scelte": [
+        "ope-05",
+        "ope-08",
+        "ope-09",
+        "ope-11"
+      ],
+      "peso": 490
+    },
+    {
+      "cittadino_id": "cit-0511",
+      "opere_scelte": [
+        "ope-05",
+        "ope-09"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0513",
+      "opere_scelte": [
+        "ope-02",
+        "ope-06",
+        "ope-08",
+        "ope-11"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0518",
+      "opere_scelte": [
+        "ope-12"
+      ],
+      "peso": 195
+    },
+    {
+      "cittadino_id": "cit-0519",
+      "opere_scelte": [
+        "ope-02",
+        "ope-03",
+        "ope-11"
+      ],
+      "peso": 85
+    },
+    {
+      "cittadino_id": "cit-0520",
+      "opere_scelte": [
+        "ope-04"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0521",
+      "opere_scelte": [
+        "ope-08",
+        "ope-09",
+        "ope-11"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0522",
+      "opere_scelte": [
+        "ope-06",
+        "ope-10",
+        "ope-11",
+        "ope-12"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0524",
+      "opere_scelte": [
+        "ope-03",
+        "ope-05",
+        "ope-07",
+        "ope-08"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0525",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-08"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0526",
+      "opere_scelte": [
+        "ope-01",
+        "ope-09"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0529",
+      "opere_scelte": [
+        "ope-10",
+        "ope-12"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0530",
+      "opere_scelte": [
+        "ope-01",
+        "ope-04",
+        "ope-06",
+        "ope-10"
+      ],
+      "peso": 85
+    },
+    {
+      "cittadino_id": "cit-0532",
+      "opere_scelte": [
+        "ope-01",
+        "ope-04"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0533",
+      "opere_scelte": [
+        "ope-07",
+        "ope-10"
+      ],
+      "peso": 35
+    },
+    {
+      "cittadino_id": "cit-0534",
+      "opere_scelte": [
+        "ope-04",
+        "ope-07",
+        "ope-11"
+      ],
+      "peso": 330
+    },
+    {
+      "cittadino_id": "cit-0537",
+      "opere_scelte": [
+        "ope-06",
+        "ope-10"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0539",
+      "opere_scelte": [
+        "ope-04",
+        "ope-06",
+        "ope-07",
+        "ope-11"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0540",
+      "opere_scelte": [
+        "ope-01",
+        "ope-03",
+        "ope-07",
+        "ope-12"
+      ],
+      "peso": 195
+    },
+    {
+      "cittadino_id": "cit-0541",
+      "opere_scelte": [
+        "ope-01",
+        "ope-03",
+        "ope-12"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0546",
+      "opere_scelte": [
+        "ope-02",
+        "ope-05"
+      ],
+      "peso": 230
+    },
+    {
+      "cittadino_id": "cit-0548",
+      "opere_scelte": [
+        "ope-03",
+        "ope-04",
+        "ope-08",
+        "ope-12"
+      ],
+      "peso": 50
+    },
+    {
+      "cittadino_id": "cit-0549",
+      "opere_scelte": [
+        "ope-02",
+        "ope-09",
+        "ope-11"
+      ],
+      "peso": 195
+    },
+    {
+      "cittadino_id": "cit-0555",
+      "opere_scelte": [
+        "ope-04",
+        "ope-09",
+        "ope-11"
+      ],
+      "peso": 150
+    },
+    {
+      "cittadino_id": "cit-0556",
+      "opere_scelte": [
+        "ope-06",
+        "ope-07",
+        "ope-09"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0558",
+      "opere_scelte": [
+        "ope-04",
+        "ope-09",
+        "ope-12"
+      ],
+      "peso": 235
+    },
+    {
+      "cittadino_id": "cit-0560",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-05",
+        "ope-10"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0562",
+      "opere_scelte": [
+        "ope-02",
+        "ope-06",
+        "ope-07",
+        "ope-09"
+      ],
+      "peso": 175
+    },
+    {
+      "cittadino_id": "cit-0563",
+      "opere_scelte": [
+        "ope-02",
+        "ope-06",
+        "ope-10"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0565",
+      "opere_scelte": [
+        "ope-06",
+        "ope-08",
+        "ope-09",
+        "ope-11"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0566",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-05"
+      ],
+      "peso": 290
+    },
+    {
+      "cittadino_id": "cit-0569",
+      "opere_scelte": [
+        "ope-02",
+        "ope-03",
+        "ope-06",
+        "ope-07"
+      ],
+      "peso": 235
+    },
+    {
+      "cittadino_id": "cit-0572",
+      "opere_scelte": [
+        "ope-01",
+        "ope-07",
+        "ope-09",
+        "ope-10"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0573",
+      "opere_scelte": [
+        "ope-08",
+        "ope-09"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0574",
+      "opere_scelte": [
+        "ope-08"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0575",
+      "opere_scelte": [
+        "ope-10"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0579",
+      "opere_scelte": [
+        "ope-10",
+        "ope-12"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0580",
+      "opere_scelte": [
+        "ope-01",
+        "ope-05",
+        "ope-08",
+        "ope-09"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0581",
+      "opere_scelte": [
+        "ope-02"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0582",
+      "opere_scelte": [
+        "ope-12"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0583",
+      "opere_scelte": [
+        "ope-06",
+        "ope-12"
+      ],
+      "peso": 200
+    },
+    {
+      "cittadino_id": "cit-0586",
+      "opere_scelte": [
+        "ope-01",
+        "ope-04",
+        "ope-11"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0588",
+      "opere_scelte": [
+        "ope-03",
+        "ope-08"
+      ],
+      "peso": 440
+    },
+    {
+      "cittadino_id": "cit-0589",
+      "opere_scelte": [
+        "ope-07",
+        "ope-08",
+        "ope-09",
+        "ope-10"
+      ],
+      "peso": 105
+    },
+    {
+      "cittadino_id": "cit-0594",
+      "opere_scelte": [
+        "ope-01",
+        "ope-10",
+        "ope-11",
+        "ope-12"
+      ],
+      "peso": 355
+    },
+    {
+      "cittadino_id": "cit-0595",
+      "opere_scelte": [
+        "ope-01",
+        "ope-04",
+        "ope-07"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0597",
+      "opere_scelte": [
+        "ope-01",
+        "ope-06"
+      ],
+      "peso": 450
+    },
+    {
+      "cittadino_id": "cit-0599",
+      "opere_scelte": [
+        "ope-03",
+        "ope-07",
+        "ope-10"
+      ],
+      "peso": 70
+    },
+    {
+      "cittadino_id": "cit-0601",
+      "opere_scelte": [
+        "ope-02",
+        "ope-04",
+        "ope-08"
+      ],
+      "peso": 200
+    },
+    {
+      "cittadino_id": "cit-0602",
+      "opere_scelte": [
+        "ope-05"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0603",
+      "opere_scelte": [
+        "ope-04",
+        "ope-09"
+      ],
+      "peso": 370
+    },
+    {
+      "cittadino_id": "cit-0608",
+      "opere_scelte": [
+        "ope-10",
+        "ope-11"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0609",
+      "opere_scelte": [
+        "ope-08",
+        "ope-09",
+        "ope-12"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0610",
+      "opere_scelte": [
+        "ope-02",
+        "ope-10"
+      ],
+      "peso": 230
+    },
+    {
+      "cittadino_id": "cit-0611",
+      "opere_scelte": [
+        "ope-03",
+        "ope-05",
+        "ope-08"
+      ],
+      "peso": 230
+    },
+    {
+      "cittadino_id": "cit-0612",
+      "opere_scelte": [
+        "ope-05",
+        "ope-06",
+        "ope-11"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0613",
+      "opere_scelte": [
+        "ope-09"
+      ],
+      "peso": 70
+    },
+    {
+      "cittadino_id": "cit-0615",
+      "opere_scelte": [
+        "ope-01",
+        "ope-11"
+      ],
+      "peso": 215
+    },
+    {
+      "cittadino_id": "cit-0617",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-06"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0619",
+      "opere_scelte": [
+        "ope-01",
+        "ope-03",
+        "ope-06",
+        "ope-09"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0622",
+      "opere_scelte": [
+        "ope-08"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0625",
+      "opere_scelte": [
+        "ope-02",
+        "ope-06",
+        "ope-11"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0627",
+      "opere_scelte": [
+        "ope-02",
+        "ope-03",
+        "ope-04",
+        "ope-11"
+      ],
+      "peso": 135
+    },
+    {
+      "cittadino_id": "cit-0631",
+      "opere_scelte": [
+        "ope-02"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0633",
+      "opere_scelte": [
+        "ope-12"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0634",
+      "opere_scelte": [
+        "ope-06"
+      ],
+      "peso": 275
+    },
+    {
+      "cittadino_id": "cit-0635",
+      "opere_scelte": [
+        "ope-02"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0636",
+      "opere_scelte": [
+        "ope-02",
+        "ope-07",
+        "ope-11"
+      ],
+      "peso": 40
+    },
+    {
+      "cittadino_id": "cit-0638",
+      "opere_scelte": [
+        "ope-01",
+        "ope-07"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0639",
+      "opere_scelte": [
+        "ope-03"
+      ],
+      "peso": 220
+    },
+    {
+      "cittadino_id": "cit-0640",
+      "opere_scelte": [
+        "ope-11"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0642",
+      "opere_scelte": [
+        "ope-11"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0643",
+      "opere_scelte": [
+        "ope-01",
+        "ope-07",
+        "ope-11"
+      ],
+      "peso": 150
+    },
+    {
+      "cittadino_id": "cit-0645",
+      "opere_scelte": [
+        "ope-05",
+        "ope-09"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0646",
+      "opere_scelte": [
+        "ope-05",
+        "ope-06",
+        "ope-08",
+        "ope-10"
+      ],
+      "peso": 120
+    },
+    {
+      "cittadino_id": "cit-0647",
+      "opere_scelte": [
+        "ope-01",
+        "ope-04",
+        "ope-11"
+      ],
+      "peso": 50
+    },
+    {
+      "cittadino_id": "cit-0648",
+      "opere_scelte": [
+        "ope-04",
+        "ope-06",
+        "ope-09"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0649",
+      "opere_scelte": [
+        "ope-08"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0650",
+      "opere_scelte": [
+        "ope-04"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0652",
+      "opere_scelte": [
+        "ope-01",
+        "ope-08",
+        "ope-09",
+        "ope-12"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0653",
+      "opere_scelte": [
+        "ope-02"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0655",
+      "opere_scelte": [
+        "ope-05",
+        "ope-06",
+        "ope-07",
+        "ope-11"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0657",
+      "opere_scelte": [
+        "ope-06",
+        "ope-07"
+      ],
+      "peso": 500
+    },
+    {
+      "cittadino_id": "cit-0658",
+      "opere_scelte": [
+        "ope-08"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0659",
+      "opere_scelte": [
+        "ope-07",
+        "ope-11",
+        "ope-12"
+      ],
+      "peso": 35
+    },
+    {
+      "cittadino_id": "cit-0661",
+      "opere_scelte": [
+        "ope-09",
+        "ope-11",
+        "ope-12"
+      ],
+      "peso": 455
+    },
+    {
+      "cittadino_id": "cit-0662",
+      "opere_scelte": [
+        "ope-01",
+        "ope-08",
+        "ope-12"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0665",
+      "opere_scelte": [
+        "ope-04"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0668",
+      "opere_scelte": [
+        "ope-10"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0669",
+      "opere_scelte": [
+        "ope-05",
+        "ope-06"
+      ],
+      "peso": 135
+    },
+    {
+      "cittadino_id": "cit-0670",
+      "opere_scelte": [
+        "ope-01"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0672",
+      "opere_scelte": [
+        "ope-04",
+        "ope-11"
+      ],
+      "peso": 130
+    },
+    {
+      "cittadino_id": "cit-0676",
+      "opere_scelte": [
+        "ope-03",
+        "ope-05",
+        "ope-07",
+        "ope-11"
+      ],
+      "peso": 210
+    },
+    {
+      "cittadino_id": "cit-0677",
+      "opere_scelte": [
+        "ope-01",
+        "ope-04",
+        "ope-06",
+        "ope-08"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0678",
+      "opere_scelte": [
+        "ope-01",
+        "ope-06"
+      ],
+      "peso": 35
+    },
+    {
+      "cittadino_id": "cit-0679",
+      "opere_scelte": [
+        "ope-06",
+        "ope-10",
+        "ope-11"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0680",
+      "opere_scelte": [
+        "ope-08"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0681",
+      "opere_scelte": [
+        "ope-06",
+        "ope-09",
+        "ope-11"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0682",
+      "opere_scelte": [
+        "ope-01",
+        "ope-08",
+        "ope-11",
+        "ope-12"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0683",
+      "opere_scelte": [
+        "ope-09"
+      ],
+      "peso": 5
+    },
+    {
+      "cittadino_id": "cit-0684",
+      "opere_scelte": [
+        "ope-03",
+        "ope-09"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0685",
+      "opere_scelte": [
+        "ope-06"
+      ],
+      "peso": 380
+    },
+    {
+      "cittadino_id": "cit-0688",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-07",
+        "ope-11"
+      ],
+      "peso": 75
+    },
+    {
+      "cittadino_id": "cit-0690",
+      "opere_scelte": [
+        "ope-01"
+      ],
+      "peso": 500
+    },
+    {
+      "cittadino_id": "cit-0694",
+      "opere_scelte": [
+        "ope-01",
+        "ope-08"
+      ],
+      "peso": 80
+    },
+    {
+      "cittadino_id": "cit-0696",
+      "opere_scelte": [
+        "ope-06",
+        "ope-07",
+        "ope-08",
+        "ope-12"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0698",
+      "opere_scelte": [
+        "ope-04",
+        "ope-11"
+      ],
+      "peso": 245
+    },
+    {
+      "cittadino_id": "cit-0700",
+      "opere_scelte": [
+        "ope-03",
+        "ope-12"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0701",
+      "opere_scelte": [
+        "ope-01",
+        "ope-08",
+        "ope-09",
+        "ope-12"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0703",
+      "opere_scelte": [
+        "ope-07",
+        "ope-11"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0704",
+      "opere_scelte": [
+        "ope-01",
+        "ope-03",
+        "ope-05",
+        "ope-12"
+      ],
+      "peso": 55
+    },
+    {
+      "cittadino_id": "cit-0707",
+      "opere_scelte": [
+        "ope-01",
+        "ope-04",
+        "ope-11"
+      ],
+      "peso": 180
+    },
+    {
+      "cittadino_id": "cit-0710",
+      "opere_scelte": [
+        "ope-09"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0711",
+      "opere_scelte": [
+        "ope-03",
+        "ope-12"
+      ],
+      "peso": 150
+    },
+    {
+      "cittadino_id": "cit-0713",
+      "opere_scelte": [
+        "ope-02",
+        "ope-08"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0716",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-03"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0717",
+      "opere_scelte": [
+        "ope-03",
+        "ope-04",
+        "ope-06",
+        "ope-11"
+      ],
+      "peso": 110
+    },
+    {
+      "cittadino_id": "cit-0719",
+      "opere_scelte": [
+        "ope-01",
+        "ope-03",
+        "ope-04",
+        "ope-08"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0720",
+      "opere_scelte": [
+        "ope-02",
+        "ope-03",
+        "ope-11"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0721",
+      "opere_scelte": [
+        "ope-04",
+        "ope-05"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0724",
+      "opere_scelte": [
+        "ope-04"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0727",
+      "opere_scelte": [
+        "ope-08",
+        "ope-09",
+        "ope-10",
+        "ope-12"
+      ],
+      "peso": 210
+    },
+    {
+      "cittadino_id": "cit-0730",
+      "opere_scelte": [
+        "ope-07",
+        "ope-11"
+      ],
+      "peso": 240
+    },
+    {
+      "cittadino_id": "cit-0731",
+      "opere_scelte": [
+        "ope-06"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0736",
+      "opere_scelte": [
+        "ope-01",
+        "ope-04",
+        "ope-11",
+        "ope-12"
+      ],
+      "peso": 110
+    },
+    {
+      "cittadino_id": "cit-0737",
+      "opere_scelte": [
+        "ope-02",
+        "ope-10"
+      ],
+      "peso": 145
+    },
+    {
+      "cittadino_id": "cit-0738",
+      "opere_scelte": [
+        "ope-01",
+        "ope-05"
+      ],
+      "peso": 265
+    },
+    {
+      "cittadino_id": "cit-0740",
+      "opere_scelte": [
+        "ope-03",
+        "ope-07",
+        "ope-12"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0742",
+      "opere_scelte": [
+        "ope-04"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0745",
+      "opere_scelte": [
+        "ope-08",
+        "ope-09"
+      ],
+      "peso": 145
+    },
+    {
+      "cittadino_id": "cit-0746",
+      "opere_scelte": [
+        "ope-07",
+        "ope-08",
+        "ope-10",
+        "ope-11"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0747",
+      "opere_scelte": [
+        "ope-02",
+        "ope-05",
+        "ope-06",
+        "ope-10"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0748",
+      "opere_scelte": [
+        "ope-12"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0749",
+      "opere_scelte": [
+        "ope-04",
+        "ope-10"
+      ],
+      "peso": 365
+    },
+    {
+      "cittadino_id": "cit-0750",
+      "opere_scelte": [
+        "ope-11"
+      ],
+      "peso": 35
+    },
+    {
+      "cittadino_id": "cit-0752",
+      "opere_scelte": [
+        "ope-01",
+        "ope-04",
+        "ope-05",
+        "ope-12"
+      ],
+      "peso": 215
+    },
+    {
+      "cittadino_id": "cit-0755",
+      "opere_scelte": [
+        "ope-03"
+      ],
+      "peso": 325
+    },
+    {
+      "cittadino_id": "cit-0756",
+      "opere_scelte": [
+        "ope-05",
+        "ope-12"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0757",
+      "opere_scelte": [
+        "ope-01"
+      ],
+      "peso": 30
+    },
+    {
+      "cittadino_id": "cit-0758",
+      "opere_scelte": [
+        "ope-02",
+        "ope-06"
+      ],
+      "peso": 100
+    },
+    {
+      "cittadino_id": "cit-0759",
+      "opere_scelte": [
+        "ope-06"
+      ],
+      "peso": 25
+    },
+    {
+      "cittadino_id": "cit-0760",
+      "opere_scelte": [
+        "ope-07"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0768",
+      "opere_scelte": [
+        "ope-06",
+        "ope-11"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0770",
+      "opere_scelte": [
+        "ope-03",
+        "ope-09",
+        "ope-10",
+        "ope-11"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0772",
+      "opere_scelte": [
+        "ope-03"
+      ],
+      "peso": 120
+    },
+    {
+      "cittadino_id": "cit-0774",
+      "opere_scelte": [
+        "ope-03",
+        "ope-05",
+        "ope-09"
+      ],
+      "peso": 205
+    },
+    {
+      "cittadino_id": "cit-0776",
+      "opere_scelte": [
+        "ope-08"
+      ],
+      "peso": 330
+    },
+    {
+      "cittadino_id": "cit-0782",
+      "opere_scelte": [
+        "ope-05"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0783",
+      "opere_scelte": [
+        "ope-12"
+      ],
+      "peso": 95
+    },
+    {
+      "cittadino_id": "cit-0784",
+      "opere_scelte": [
+        "ope-07"
+      ],
+      "peso": 365
+    },
+    {
+      "cittadino_id": "cit-0786",
+      "opere_scelte": [
+        "ope-02",
+        "ope-03",
+        "ope-04"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0787",
+      "opere_scelte": [
+        "ope-03"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0788",
+      "opere_scelte": [
+        "ope-06",
+        "ope-10"
+      ],
+      "peso": 15
+    },
+    {
+      "cittadino_id": "cit-0789",
+      "opere_scelte": [
+        "ope-03",
+        "ope-05",
+        "ope-07",
+        "ope-08"
+      ],
+      "peso": 100
+    },
+    {
+      "cittadino_id": "cit-0790",
+      "opere_scelte": [
+        "ope-02"
+      ],
+      "peso": 440
+    },
+    {
+      "cittadino_id": "cit-0792",
+      "opere_scelte": [
+        "ope-01",
+        "ope-11"
+      ],
+      "peso": 140
+    },
+    {
+      "cittadino_id": "cit-0793",
+      "opere_scelte": [
+        "ope-01",
+        "ope-02",
+        "ope-05",
+        "ope-06"
+      ],
+      "peso": 265
+    },
+    {
+      "cittadino_id": "cit-0795",
+      "opere_scelte": [
+        "ope-05",
+        "ope-09"
+      ],
+      "peso": 10
+    },
+    {
+      "cittadino_id": "cit-0797",
+      "opere_scelte": [
+        "ope-09",
+        "ope-11"
+      ],
+      "peso": 60
+    },
+    {
+      "cittadino_id": "cit-0798",
+      "opere_scelte": [
+        "ope-05"
+      ],
+      "peso": 20
+    },
+    {
+      "cittadino_id": "cit-0799",
+      "opere_scelte": [
+        "ope-03",
+        "ope-10"
+      ],
+      "peso": 40
+    },
+    {
+      "cittadino_id": "cit-0800",
+      "opere_scelte": [
+        "ope-02",
+        "ope-05",
+        "ope-07",
+        "ope-08"
+      ],
+      "peso": 160
+    }
+  ]
+}

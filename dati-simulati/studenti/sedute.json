@@ -1,0 +1,282 @@
+[
+  {
+    "id": "sed-001",
+    "organo_id": "org-sa",
+    "data": "2026-01-05",
+    "convocata_il": "2025-12-26",
+    "documenti_inviati_il": "2025-12-30"
+  },
+  {
+    "id": "sed-002",
+    "organo_id": "org-sa",
+    "data": "2026-01-07",
+    "convocata_il": "2025-12-31",
+    "documenti_inviati_il": "2026-01-01"
+  },
+  {
+    "id": "sed-003",
+    "organo_id": "org-sa",
+    "data": "2026-03-02",
+    "convocata_il": "2026-02-23",
+    "documenti_inviati_il": "2026-02-25"
+  },
+  {
+    "id": "sed-004",
+    "organo_id": "org-sa",
+    "data": "2026-06-17",
+    "convocata_il": "2026-06-08",
+    "documenti_inviati_il": "2026-06-13"
+  },
+  {
+    "id": "sed-005",
+    "organo_id": "org-sa",
+    "data": "2026-07-06",
+    "convocata_il": "2026-06-28",
+    "documenti_inviati_il": "2026-07-01"
+  },
+  {
+    "id": "sed-006",
+    "organo_id": "org-sa",
+    "data": "2026-10-02",
+    "convocata_il": "2026-09-24",
+    "documenti_inviati_il": "2026-09-24"
+  },
+  {
+    "id": "sed-007",
+    "organo_id": "org-sa",
+    "data": "2026-11-02",
+    "convocata_il": "2026-10-23",
+    "documenti_inviati_il": "2026-11-02"
+  },
+  {
+    "id": "sed-008",
+    "organo_id": "org-sa",
+    "data": "2026-11-06",
+    "convocata_il": "2026-10-30",
+    "documenti_inviati_il": "2026-11-06"
+  },
+  {
+    "id": "sed-009",
+    "organo_id": "org-sa",
+    "data": "2027-01-04",
+    "convocata_il": "2026-12-27",
+    "documenti_inviati_il": "2027-01-01"
+  },
+  {
+    "id": "sed-010",
+    "organo_id": "org-sa",
+    "data": "2027-02-08",
+    "convocata_il": "2027-02-01",
+    "documenti_inviati_il": "2027-02-03"
+  },
+  {
+    "id": "sed-011",
+    "organo_id": "org-sa",
+    "data": "2027-03-24",
+    "convocata_il": "2027-03-17",
+    "documenti_inviati_il": "2027-03-16"
+  },
+  {
+    "id": "sed-012",
+    "organo_id": "org-sa",
+    "data": "2027-04-27",
+    "convocata_il": "2027-04-18",
+    "documenti_inviati_il": "2027-04-21"
+  },
+  {
+    "id": "sed-013",
+    "organo_id": "org-sa",
+    "data": "2027-06-17",
+    "convocata_il": "2027-06-10",
+    "documenti_inviati_il": "2027-06-16"
+  },
+  {
+    "id": "sed-014",
+    "organo_id": "org-sa",
+    "data": "2027-06-22",
+    "convocata_il": "2027-06-12",
+    "documenti_inviati_il": "2027-06-15"
+  },
+  {
+    "id": "sed-015",
+    "organo_id": "org-sa",
+    "data": "2027-07-06",
+    "convocata_il": "2027-06-26",
+    "documenti_inviati_il": "2027-07-02"
+  },
+  {
+    "id": "sed-016",
+    "organo_id": "org-sa",
+    "data": "2027-07-14",
+    "convocata_il": "2027-07-05",
+    "documenti_inviati_il": "2027-07-14"
+  },
+  {
+    "id": "sed-017",
+    "organo_id": "org-cda",
+    "data": "2025-12-11",
+    "convocata_il": "2025-12-01",
+    "documenti_inviati_il": "2025-12-06"
+  },
+  {
+    "id": "sed-018",
+    "organo_id": "org-cda",
+    "data": "2026-02-03",
+    "convocata_il": "2026-01-27",
+    "documenti_inviati_il": "2026-01-29"
+  },
+  {
+    "id": "sed-019",
+    "organo_id": "org-cda",
+    "data": "2026-02-11",
+    "convocata_il": "2026-02-02",
+    "documenti_inviati_il": "2026-02-08"
+  },
+  {
+    "id": "sed-020",
+    "organo_id": "org-cda",
+    "data": "2026-03-09",
+    "convocata_il": "2026-02-27",
+    "documenti_inviati_il": "2026-03-01"
+  },
+  {
+    "id": "sed-021",
+    "organo_id": "org-cda",
+    "data": "2026-03-19",
+    "convocata_il": "2026-03-12",
+    "documenti_inviati_il": "2026-03-12"
+  },
+  {
+    "id": "sed-022",
+    "organo_id": "org-cda",
+    "data": "2026-03-30",
+    "convocata_il": "2026-03-23",
+    "documenti_inviati_il": "2026-03-23"
+  },
+  {
+    "id": "sed-023",
+    "organo_id": "org-cda",
+    "data": "2026-08-10",
+    "convocata_il": "2026-08-01",
+    "documenti_inviati_il": "2026-08-04"
+  },
+  {
+    "id": "sed-024",
+    "organo_id": "org-cda",
+    "data": "2026-08-10",
+    "convocata_il": "2026-08-03",
+    "documenti_inviati_il": "2026-08-05"
+  },
+  {
+    "id": "sed-025",
+    "organo_id": "org-cda",
+    "data": "2027-02-03",
+    "convocata_il": "2027-01-27",
+    "documenti_inviati_il": "2027-01-28"
+  },
+  {
+    "id": "sed-026",
+    "organo_id": "org-cda",
+    "data": "2027-02-08",
+    "convocata_il": "2027-01-29",
+    "documenti_inviati_il": "2027-02-02"
+  },
+  {
+    "id": "sed-027",
+    "organo_id": "org-cda",
+    "data": "2027-03-01",
+    "convocata_il": "2027-02-22",
+    "documenti_inviati_il": "2027-03-01"
+  },
+  {
+    "id": "sed-028",
+    "organo_id": "org-cda",
+    "data": "2027-03-17",
+    "convocata_il": "2027-03-10",
+    "documenti_inviati_il": "2027-03-12"
+  },
+  {
+    "id": "sed-029",
+    "organo_id": "org-cda",
+    "data": "2027-04-06",
+    "convocata_il": "2027-03-27",
+    "documenti_inviati_il": "2027-04-06"
+  },
+  {
+    "id": "sed-030",
+    "organo_id": "org-cda",
+    "data": "2027-05-11",
+    "convocata_il": "2027-05-01",
+    "documenti_inviati_il": "2027-05-06"
+  },
+  {
+    "id": "sed-031",
+    "organo_id": "org-dip",
+    "data": "2025-12-03",
+    "convocata_il": "2025-11-25",
+    "documenti_inviati_il": "2025-12-01"
+  },
+  {
+    "id": "sed-032",
+    "organo_id": "org-dip",
+    "data": "2026-07-22",
+    "convocata_il": "2026-07-16",
+    "documenti_inviati_il": "2026-07-19"
+  },
+  {
+    "id": "sed-033",
+    "organo_id": "org-dip",
+    "data": "2026-10-19",
+    "convocata_il": "2026-10-11",
+    "documenti_inviati_il": "2026-10-19"
+  },
+  {
+    "id": "sed-034",
+    "organo_id": "org-dip",
+    "data": "2026-10-20",
+    "convocata_il": "2026-10-14",
+    "documenti_inviati_il": "2026-10-14"
+  },
+  {
+    "id": "sed-035",
+    "organo_id": "org-dip",
+    "data": "2026-12-08",
+    "convocata_il": "2026-12-01",
+    "documenti_inviati_il": "2026-12-04"
+  },
+  {
+    "id": "sed-036",
+    "organo_id": "org-dip",
+    "data": "2027-02-15",
+    "convocata_il": "2027-02-08",
+    "documenti_inviati_il": "2027-02-15"
+  },
+  {
+    "id": "sed-037",
+    "organo_id": "org-dip",
+    "data": "2027-02-15",
+    "convocata_il": "2027-02-10",
+    "documenti_inviati_il": "2027-02-11"
+  },
+  {
+    "id": "sed-038",
+    "organo_id": "org-dip",
+    "data": "2027-02-22",
+    "convocata_il": "2027-02-17",
+    "documenti_inviati_il": "2027-02-17"
+  },
+  {
+    "id": "sed-039",
+    "organo_id": "org-dip",
+    "data": "2027-05-05",
+    "convocata_il": "2027-04-29",
+    "documenti_inviati_il": "2027-04-29"
+  },
+  {
+    "id": "sed-040",
+    "organo_id": "org-dip",
+    "data": "2027-05-07",
+    "convocata_il": "2027-04-29",
+    "documenti_inviati_il": "2027-05-03"
+  }
+]
