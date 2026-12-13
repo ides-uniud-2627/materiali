@@ -24,3 +24,17 @@ Fonte: OpenCUP, Dipartimento per la programmazione e il coordinamento della poli
 `estrai_fvg.py` legge il CSV completo (12 GB, separatore `;`) dallo standard input e tiene le righe con regione Friuli Venezia Giulia e natura «LP». Esempio:
 
     unzip -p OpendataCsvNordEst.zip OpendataNordEst0.csv | python3 estrai_fvg.py
+
+# Gare collegate alle opere (estratto ANAC)
+
+`anac_cig_cup_fvg.csv.gz`: le coppie CIG-CUP del dataset ANAC «cup» (aggiornato al 3 dicembre 2026) i cui CUP sono nell'estratto OpenCUP qui sopra.
+
+- 102.806 coppie; 31.501 CUP su 56.077 (56%) hanno almeno una gara. Un CUP ha in mediana 2 gare, al massimo 1078.
+- La quota di opere con gara scende per le opere recenti (27% per quelle decise nel 2026: la gara non c'è ancora) ed è quasi nulla per i progetti chiusi d'ufficio.
+- Il file contiene solo i due codici (colonne `CIG`, `CUP`). Importi, date e aggiudicatari delle gare stanno in altri dataset ANAC, da collegare tramite il CIG.
+
+Come scaricare i file ANAC: il portale dati.anticorruzione.it rifiuta le richieste dei programmi (risponde «Request Rejected»); i file vanno scaricati a mano dal browser. Il CSV compresso pesa 84 MB, 202 MB una volta estratto, 7,3 milioni di righe.
+
+Prodotto con `estrai_anac.py` (istruzioni nel file).
+
+Fonte: ANAC, Autorità Nazionale Anticorruzione, portale dei dati aperti, dataset «cup», https://dati.anticorruzione.it/opendata/dataset/cup, licenza CC BY-SA 4.0. Questo estratto è un'opera derivata ed è distribuito con la stessa licenza CC BY-SA 4.0.
