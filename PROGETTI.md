@@ -61,8 +61,8 @@ Punto di partenza: il calendario delle sedute e gli ordini del giorno del Senato
 **12. Studenti: le segnalazioni.** Progettare una webapp in cui gli studenti di un corso di studio segnalano un problema, sostengono le segnalazioni degli altri e le seguono fino a una risposta. Il corso vede quante segnalazioni restano senza risposta e in quanto tempo la risposta arriva.
 Punto di partenza: le segnalazioni simulate.
 
-**13. Studenti: il peso del voto.** La webapp applica ai risultati veri delle elezioni studentesche la regola con cui i voti diventano seggi, e fa vedere quanti voti sarebbero bastati per cambiare un eletto. Lo studente che la usa può spostare voti e affluenza e vedere che cosa succede.
-Punto di partenza: i risultati 2025 e il regolamento elettorale di ateneo.
+**13. Studenti: chi vota, e dove.** Gli studenti eleggono rappresentanti in circa 50 organi: ateneo, dipartimenti, corsi di studio, scuole di specializzazione. Per ognuno la webapp ricava dai documenti pubblici quanti avevano diritto al voto, quanti hanno votato e con quanti voti si è stati eletti. Mostra dove la partecipazione è alta e dove è quasi nulla. A ogni studente fa vedere i numeri degli organi che lo riguardano: in quanti hanno deciso anche per lui, e quanti voti sarebbero bastati per cambiare un eletto.
+Punto di partenza: i risultati delle elezioni 2025, che l'ateneo pubblica in PDF, e il regolamento elettorale.
 
 **14. Studenti: il canale tra rappresentanti e rappresentati.** Oggi questo canale è spesso una chat privata: la amministra una persona e non l'istituzione, non tutti gli studenti ci sono, nessuno controlla chi entra, e resta a chi l'ha creata anche quando non è più rappresentante. Realizzare una webapp che faccia lo stesso lavoro senza questi difetti: l'accesso è legato al ruolo e passa di mano quando cambia il rappresentante, ogni studente ha un'identità verificata, partecipare resta una scelta.
 Punto di partenza: gli organi e i rappresentanti simulati in [`dati-simulati/`](dati-simulati/).
