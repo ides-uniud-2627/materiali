@@ -25,7 +25,7 @@ Ogni progetto deve rispettare quattro condizioni.
 - Dove serve un modello linguistico, lo studente sceglie se usarne uno in locale (per esempio con ollama) o uno online con una propria chiave API, e indica nel README quale modello ha usato e con quali istruzioni. La chiave API non va mai messa nel repository. Se il modello è in locale, o i calcoli sono troppo lunghi per un server, la versione online può mostrare risultati già calcolati. Il calcolo completo si fa vedere nel video e sul portatile all'esame.
 ## Elenco dei progetti
 
-I progetti sono 15, ciascuno da una settimana: 6 autonomi e due famiglie di moduli, Civic Points (quattro moduli) e Partecipazione studentesca all'università (quattro moduli). I moduli di una famiglia sono progetti separati, ma usano un formato comune dei dati, descritto alla fine, così si possono montare insieme.
+I progetti sono 14, ciascuno da una settimana: 5 autonomi e due famiglie di moduli, Civic Points (quattro moduli) e Partecipazione studentesca all'università (quattro moduli). I moduli di una famiglia sono progetti separati, ma usano un formato comune dei dati, descritto alla fine, così si possono montare insieme.
 
 | Progetto | Filone | Dati |
 | --- | --- | --- |
@@ -34,7 +34,6 @@ I progetti sono 15, ciascuno da una settimana: 6 autonomi e due famiglie di modu
 | 3. Opere pubbliche dei comuni | eGovernment | OpenCUP, ANAC, OpenCoesione |
 | 4. Norma regionale come codice | eLegislation, eGovernment | testo di un beneficio, OpenFisca |
 | 5. Diritti di partecipazione nel comune | eParticipation, eLegislation | statuti comunali |
-| 6. Quanto pesa il mio voto | eLegislation | risultati elettorali ufficiali |
 | Civic Points 1. Identità digitale e presenze | eGovernment | ambiente di prova SPID |
 | Civic Points 2. Patrocinio digitale | eGovernment | regolamento comunale reale |
 | Civic Points 3. Cittadini attivi | eGovernment, eParticipation | dati simulati |
@@ -397,38 +396,6 @@ Il sistema è diviso in quattro moduli, ognuno un progetto da una settimana. Ogn
 - **Modello linguistico:** serve, per trasformare il titolo sulla partecipazione (di solito poche pagine) in valori fissi. In locale un modello da 7–8 miliardi di parametri impiega, a stima, uno o due minuti a statuto: per i comuni di una provincia qualche ora, da lasciar girare. Con un servizio a pagamento pochi euro in tutto, e risultati di solito migliori. L’affidabilità la misura la verifica a mano.
 - **Parte difficile:** non il codice, ma sapere se lo statuto scaricato è quello vigente. Molti testi della raccolta sono del 2003–2004 e vanno confrontati con il sito del comune o della Regione, uno per uno. È questo il lavoro che cresce con il numero dei comuni.
 - **Dove concentrare il tempo:** nel controllo della versione e nella verifica a mano. Il programma gira su 30 o su 130 comuni allo stesso modo; conviene controllare la versione vigente solo per i dieci comuni della verifica a mano, e per gli altri dichiarare la data del testo usato.
-
-## Progetto 6. Quanto pesa il mio voto
-
-**Filone:** eLegislation (la legge elettorale come codice), con uno scopo di partecipazione: avvicinare i giovani al voto.
-
-**Obiettivo.** Uno strumento interattivo che fa vedere a un giovane, su risultati elettorali veri, cosa fa il suo voto: quanti voti sono mancati per cambiare un seggio, cosa succede alla ripartizione se la partecipazione cambia, quanto pesano le soglie di sbarramento.
-
-**Dati.** I risultati elettorali ufficiali nei dati aperti del Ministero dell'Interno (Eligendo e Archivio storico delle elezioni), i testi delle leggi elettorali su Normattiva, le popolazioni per età dell'ISTAT.
-
-**Cosa fa lo strumento**
-
-1. Scrive come codice la formula di ripartizione dei seggi di una legge elettorale, ogni passo collegato all'articolo da cui viene.
-2. La applica ai voti ufficiali e verifica di ottenere esattamente i seggi assegnati davvero.
-3. Una pagina interattiva: si spostano voti tra liste o si aggiungono votanti e si vede come cambiano i seggi; si misura quanti voti sarebbero bastati per cambiare un seggio in ogni circoscrizione.
-4. Uno scenario sulla partecipazione giovanile: se i giovani di un territorio votassero quanto la media, quanti voti in più ci sarebbero? Come votano lo sceglie l'utente: lo strumento non lo indovina.
-
-**Verifica a mano.** Il riparto viene rifatto a mano su una circoscrizione piccola, passo per passo, e confrontato con il codice e con i seggi ufficiali.
-
-**Domanda giuridica.** Come la legge elettorale traduce i voti in seggi, e cosa questo significa per l'uguaglianza del voto (art. 48 Cost.) e per la rappresentanza. Quando il codice e la proclamazione ufficiale non coincidono, dove sta l'errore?
-
-**Limiti per stare in una settimana.** Si parte da un'elezione con una formula trattabile, per esempio le europee 2024 (riparto nazionale con soglia del 4%, poi distribuzione fra le circoscrizioni). Le politiche, con collegi uninominali e parte proporzionale, sono un'estensione.
-
-**Come si realizza.**
-
-- **Server:** nessuno. I calcoli sono pochi e veloci e si fanno direttamente nella pagina, in JavaScript: pagina statica.
-- **Dati:** nessuno scraping. I file per comune di Eligendo si scaricano; le popolazioni per età da ISTAT. Attenzione: i file per comune non contengono i voti degli italiani residenti negli altri paesi UE, e senza quelli i seggi non tornano. Le cifre nazionali vanno prese dal verbale dell’Ufficio elettorale nazionale.
-- **Modello linguistico:** non serve.
-- **Parte difficile:** la distribuzione dei seggi fra le circoscrizioni, dopo il riparto nazionale. Con le cifre nazionali ufficiali il riparto nazionale deve dare esattamente i 76 seggi; la distribuzione fra le circoscrizioni è il passo con le regole più intricate, e il programma deve arrivare agli eletti per circoscrizione e confrontarli con i proclamati.
-- **Lo scenario sui giovani:** l’affluenza per età non è pubblicata per comune; lo scenario si costruisce con ipotesi dichiarate (per esempio i giovani che votano quanto la media), non con dati.
-- **Dove concentrare il tempo:** nel riparto scritto come codice e verificato sui seggi veri. La pagina interattiva è codice semplice.
-
-**Neutralità.** Lo strumento deve restare neutrale: nessun suggerimento su chi votare.
 
 ## Partecipazione studentesca all'università: quadro comune
 
