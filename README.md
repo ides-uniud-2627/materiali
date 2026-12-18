@@ -8,7 +8,7 @@ Questo repository raccoglie quello che serve per i progetti d'esame. I progetti 
 
 | Percorso | Cosa contiene |
 | --- | --- |
-| [`PROGETTI.md`](PROGETTI.md) | Le tracce di progetto: le regole comuni e, per ogni settore (eLegislation, eGovernment, eDemocracy), i 15 progetti possibili. |
+| [`PROGETTI.md`](PROGETTI.md) | Le tracce di progetto: le regole comuni e, per ogni settore (eLegislation, eGovernment, eDemocracy), i 14 progetti possibili. |
 | [`fonti/Coppola-Civic-Points-iCities2019.pdf`](fonti/Coppola-Civic-Points-iCities2019.pdf) | Il paper che descrive Civic Points, riferimento per le tracce su Civic Points. |
 | [`dati-simulati/`](dati-simulati/) | I dati simulati per le tracce su Civic Points e sulla partecipazione studentesca, la descrizione del loro formato e lo script che li genera. |
 | [`dati-opere/`](dati-opere/) | Gli estratti OpenCUP e ANAC delle opere pubbliche del FVG per la traccia sulle opere pubbliche, con gli script che li producono. |
