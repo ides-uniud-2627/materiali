@@ -37,7 +37,7 @@ I progetti sono 16, ciascuno da una settimana: 6 autonomi e due famiglie di modu
 | 6. Quanto pesa il mio voto | eLegislation | risultati elettorali ufficiali |
 | Civic Points 1. Identità digitale e presenze | eGovernment | ambiente di prova SPID |
 | Civic Points 2. Patrocinio digitale | eGovernment | regolamento comunale reale |
-| Civic Points 3. Cittadini attivi | eGovernment | dati simulati |
+| Civic Points 3. Cittadini attivi | eGovernment, eParticipation | dati simulati |
 | Civic Points 4. Bilancio partecipativo pesato | eParticipation | Pabulib |
 | Civic Points 5. Regolamento come codice | eLegislation | regolamenti comunali reali |
 | Civic Points per i giovani (variante) | eParticipation, eGovernment | come il modulo scelto |
@@ -224,7 +224,7 @@ Il sistema è diviso in cinque moduli, ognuno un progetto da una settimana. Ogni
 | --- | --- | --- |
 | 1. Accesso con identità digitale | eGovernment | identificazione del cittadino e registrazione delle presenze |
 | 2. Il patrocinio digitale | eGovernment | procedimento di concessione del patrocinio e dei punti |
-| 3. Cittadini attivi | eGovernment | individuazione e invito dei cittadini attivi, statistiche aperte |
+| 3. Cittadini attivi | eGovernment, eParticipation | individuazione e invito dei cittadini attivi, statistiche aperte |
 | 4. Bilancio partecipativo pesato | eParticipation | votazione e conteggio con i punti come pesi |
 | 5. Il regolamento comunale come codice | eLegislation | regolamento in articoli e regole eseguibili lette dagli altri moduli |
 
