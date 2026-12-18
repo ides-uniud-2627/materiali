@@ -4,7 +4,7 @@ Informatica, Diritto e Società · Prof. Paolo Coppola
 
 ## Regole comuni a tutti i progetti
 
-Ogni progetto vale circa una settimana di lavoro (30–40 ore) di uno studente medio della laurea magistrale che scrive il codice con l'IA. La responsabilità del risultato finale è comunque solo dello studente.
+Ogni progetto vale circa una settimana di lavoro (30–40 ore) di uno studente medio della laurea magistrale che scrive il codice con l'IA. La responsabilità del risultato finale è comunque solo dello studente. Ogni progetto è aperto a migliorie: lo studente può aggiungere funzionalità che la scheda non chiede, spiegando nella relazione perché.
 
 Ogni progetto deve rispettare quattro condizioni.
 
