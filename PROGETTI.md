@@ -15,7 +15,7 @@ I progetti possibili sono 14, numerati. Ognuno dice che cosa deve fare la webapp
 - I dati sono veri e pubblici. Dove non possono esistere si usano dati simulati, e lo si dichiara.
 - In una brevissima relazione che accompagna il progetto, lo studente spiega le scelte fatte e come funziona lo strumento, e risponde alla domanda principale: che cosa fa l'informatica per migliorare questo caso specifico? La relazione contiene anche il link al video e si carica su Teams, nell'attività aperta per ciascun appello.
 - Se serve un modello linguistico, può essere in locale oppure online con una propria chiave, che non va mai messa nel repository.
-- Una settimana prima dell'esame lo studente carica la relazione su Teams, con il link a un video breve che mostra la webapp in funzione. All'esame porta il portatile con lo strumento funzionante.
+- Tre giorni prima dell'esame lo studente carica la relazione su Teams, con il link a un video breve che mostra la webapp in funzione. All'esame porta il portatile con lo strumento funzionante.
 
 ## eLegislation
 
