@@ -225,7 +225,7 @@ Il sistema è diviso in cinque moduli, ognuno un progetto da una settimana. Ogni
 | 1. Accesso con identità digitale | eGovernment | identificazione del cittadino e registrazione delle presenze |
 | 2. Il patrocinio digitale | eGovernment | procedimento di concessione del patrocinio e dei punti |
 | 3. Cittadini attivi | eGovernment, eParticipation | individuazione e invito dei cittadini attivi, statistiche aperte |
-| 4. Bilancio partecipativo pesato | eParticipation | votazione e conteggio con i punti come pesi |
+| 4. Bilancio partecipativo pesato | eParticipation | tutto il processo: proposte, valutazione tecnica, voto pesato dai punti, conteggio, realizzazione |
 | 5. Il regolamento comunale come codice | eLegislation | regolamento in articoli e regole eseguibili lette dagli altri moduli |
 
 **Formato comune dei dati.** I moduli si scambiano i dati nel formato descritto alla fine di questo documento; nel repository materiali c'è un insieme di dati simulati realistici (eventi piccoli e grandi, cittadini molto e poco attivi, associazioni con e senza patrocinio). Le entità minime sono:
@@ -337,35 +337,35 @@ Il sistema è diviso in cinque moduli, ognuno un progetto da una settimana. Ogni
 
 **Filone:** eParticipation. È il modulo più vicino al nucleo del paper.
 
-**Obiettivo.** Costruire la votazione finale di Civic Points, in cui i cittadini distribuiscono una somma fra opere candidate e il voto è pesato dai punti raccolti, e misurare come le regole di conteggio e i pesi cambiano chi vince.
+**Obiettivo.** Costruire l’intero bilancio partecipativo di Civic Points, dalle proposte dei cittadini alla realizzazione delle opere, con il voto pesato dai punti raccolti; e misurare come le regole di conteggio e i pesi cambiano chi vince.
 
 **Dati**
 
-- [Pabulib](http://pabulib.org), una raccolta pubblica di oltre 2000 votazioni reali di bilancio partecipativo, soprattutto polacche: in Polonia la legge obbliga le grandi città a spendere almeno lo 0,5% del bilancio annuale con il bilancio partecipativo.
-- Le opere candidate possono venire dal progetto 3 (opere pubbliche) o dal programma triennale dei lavori pubblici di un comune vero.
+- Pabulib, una raccolta pubblica di oltre 2000 votazioni reali di bilancio partecipativo, soprattutto polacche: in Polonia la legge obbliga le grandi città a spendere almeno lo 0,5% del bilancio annuale con il bilancio partecipativo. Servono per provare le regole di conteggio su dati veri.
+- Proposte, valutazioni, voti e stato delle opere simulati nel formato comune. Le opere possono venire anche dal progetto 3 (opere pubbliche) o dal programma triennale dei lavori pubblici di un comune vero.
 
-**Cosa fa lo strumento**
+**Cosa fa lo strumento.** Un'applicazione web che accompagna tutte le fasi, ognuna con le sue date e con lo stato visibile a tutti.
 
-1. Un'applicazione web di voto: il cittadino vede le opere con il loro costo e sceglie quelle che vuole finanziare.
-2. Due regole di conteggio scritte dallo studente:
-   - **le più votate finché ci sono soldi**, la regola più usata;
-   - **il metodo delle quote uguali**: ogni votante riceve la stessa parte della somma e si finanziano le opere che riescono a raccogliere abbastanza quote da chi le ha votate. Così anche le minoranze ottengono qualcosa. Il metodo è stato usato davvero ad Aarau (Svizzera) e a Wieliczka e Świecie (Polonia).
-3. Entrambe le regole con e senza pesi: con i pesi, la quota di ogni votante è proporzionale ai suoi punti.
-4. Applica le regole alle votazioni vere di Pabulib, con pesi simulati secondo distribuzioni diverse (pochi molto attivi e molti poco attivi, oppure tutti simili), e misura quanto cambiano i vincitori e chi ci guadagna.
+1. **Proposte.** I cittadini presentano proposte (descrizione, luogo, costo stimato) e le possono sostenere o commentare.
+2. **Valutazione tecnica.** Gli uffici del comune esaminano ogni proposta (competenza del comune, fattibilità, costo) e la ammettono o la escludono con una motivazione pubblica; il proponente può rispondere.
+3. **Voto.** I cittadini scelgono le proposte ammesse che vogliono finanziare; il voto è pesato dai punti.
+4. **Conteggio.** Due regole scritte dallo studente: le più votate finché ci sono soldi, la regola più usata; e il metodo delle quote uguali, in cui ogni votante riceve la stessa parte della somma e si finanziano le opere che raccolgono abbastanza quote da chi le ha votate, così anche le minoranze ottengono qualcosa (usato davvero ad Aarau, in Svizzera, e a Wieliczka e Świecie, in Polonia). Entrambe con e senza pesi: con i pesi, la quota di ogni votante è proporzionale ai suoi punti.
+5. **Realizzazione.** Per ogni opera vincitrice, lo stato di avanzamento fino alla fine dei lavori, che i cittadini possono seguire; se l’opera ha un CUP, si collega ai dati del progetto 3.
+6. **Analisi.** Le regole di conteggio applicate alle votazioni vere di Pabulib, con pesi simulati secondo distribuzioni diverse (pochi molto attivi e molti poco attivi, oppure tutti simili): quanto cambiano i vincitori e chi ci guadagna.
 
-**Verifica a mano.** Le regole scritte dallo studente vanno confrontate con l'implementazione di riferimento (la libreria Python pabutools) su almeno dieci votazioni. Su una votazione piccola lo studente rifà il conteggio a mano, passo per passo.
+**Verifica a mano.** Le regole di conteggio scritte dallo studente vanno confrontate con l'implementazione di riferimento (la libreria Python pabutools) su almeno dieci votazioni; su una votazione piccola lo studente rifà il conteggio a mano, passo per passo. Il flusso delle fasi va confrontato con il regolamento di un bilancio partecipativo comunale vero.
 
-**Domanda giuridica.** Pesare i voti con i punti crea cittadini che contano più di altri. Chi lavora a turni, assiste un familiare o ha una disabilità va a meno eventi e quindi pesa meno. Come si concilia con il principio di uguaglianza? Il voto non è vincolante per la giunta: chi decide davvero? Lo studente deve proporre e motivare una mitigazione, per esempio un tetto ai punti o attività che si possono svolgere da casa.
+**Domanda giuridica.** Pesare i voti con i punti crea cittadini che contano più di altri: chi lavora a turni, assiste un familiare o ha una disabilità va a meno eventi e quindi pesa meno. Come si concilia con il principio di uguaglianza? L’esclusione di una proposta dopo la valutazione tecnica è un atto che va motivato e si può contestare? Il voto non è vincolante per la giunta: chi decide davvero, e che cosa deve fare il comune se non realizza un’opera vincitrice? Lo studente deve proporre e motivare una mitigazione per i pesi, per esempio un tetto ai punti o attività che si possono svolgere da casa.
 
-**Limiti per stare in una settimana.** Solo voto per approvazione (sì o no a ogni opera); nessuna autenticazione reale, che è il modulo 1.
+**Limiti per stare in una settimana.** Solo voto per approvazione (sì o no a ogni proposta); nessuna autenticazione reale, che è il modulo 1; le fasi si simulano facendo avanzare le date, senza aspettare.
 
 **Come si realizza.**
 
-- **Server:** solo se si vogliono raccogliere voti veri; per l’esame basta una pagina di voto statica in modalità dimostrativa, con i voti simulati e i conteggi già calcolati.
-- **Dati:** nessuno scraping. I file di Pabulib si scaricano dal loro archivio su GitHub (oltre 2000 votazioni, file di testo semplici).
-- **Modello linguistico:** non serve.
-- **Parte difficile:** scrivere a mano il metodo delle quote uguali, con e senza pesi. È un algoritmo di poche decine di righe ma sottile, e il controllo con pabutools dice subito se è giusto. pabutools non parte con la versione più recente di PuLP: si installa con `pip install "pulp<3"`. Per riprodurre i vincitori ufficiali di una votazione va usata la variante del metodo dichiarata nel file (riga `rule`): le varianti danno risultati diversi.
-- **Dove concentrare il tempo:** nel metodo delle quote uguali e nell’analisi di come i pesi cambiano i vincitori. Il numero di votazioni analizzate non conta: il codice gira su tutte allo stesso modo.
+- **Server:** piccolo, perché proposte, valutazioni, voti e stato delle opere vanno salvati: un hosting gratuito per piccole app Python con SQLite.
+- **Dati:** nessuno scraping. I file di Pabulib si scaricano dal loro archivio su GitHub (file di testo semplici); il resto è simulato.
+- **Modello linguistico:** non serve. Può aiutare, facoltativo, a raggruppare le proposte simili.
+- **Parte difficile:** scrivere a mano il metodo delle quote uguali, con e senza pesi. È un algoritmo di poche decine di righe ma sottile, e il controllo con pabutools dice subito se è giusto. pabutools non parte con la versione più recente di PuLP: si installa con `pip install "pulp<3"`. Per riprodurre i vincitori ufficiali di una votazione va usata la variante del metodo dichiarata nel file (riga `rule`). Le fasi sono un'applicazione web di tipo comune (stati, scadenze, permessi), codice semplice ma lungo.
+- **Dove concentrare il tempo:** sul conteggio e sulla valutazione tecnica con le sue motivazioni. Con tutto il processo il modulo è pieno: l’analisi su Pabulib può limitarsi a poche votazioni.
 
 ## Civic Points, modulo 5. Il regolamento comunale scritto anche come codice
 
