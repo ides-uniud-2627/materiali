@@ -285,8 +285,10 @@ Il sistema è diviso in cinque moduli, ognuno un progetto da una settimana. Ogni
 3. Il provvedimento concede o nega il patrocinio e il pacchetto di punti, con motivazione.
 4. Concessioni e punti vengono pubblicati.
 5. Il registro dei punti è a sola aggiunta: nessuno, nemmeno l'ente, può cambiare un movimento già scritto senza lasciare traccia. Il cittadino può controllare i propri punti e da dove vengono.
+6. Ogni domanda ha il suo fascicolo informatico (art. 41 CAD): l'associazione lo consulta online e vede lo stato del procedimento, il responsabile con il suo recapito, i documenti, e da lì esercita i diritti di partecipazione della l. 241/1990 (art. 10). Il fascicolo può avere parti riservate all'ufficio.
+7. Alla fine del procedimento l'associazione valuta il servizio: qualità, fruibilità, accessibilità, tempestività (art. 7, c. 3, CAD). Il comune pubblica i risultati e le statistiche di utilizzo.
 
-**Verifica a mano.** Lo studente confronta ogni passo del flusso con il regolamento reale da cui è partito e con la l. 241/1990, e segnala ogni punto in cui il sistema impone una regola che il regolamento non prevede, o ne trascura una.
+**Verifica a mano.** Lo studente confronta ogni passo del flusso con il regolamento reale da cui è partito, con la l. 241/1990 e con gli artt. 7 e 41 del CAD, e segnala ogni punto in cui il sistema impone una regola che il regolamento non prevede, o ne trascura una.
 
 **Domanda giuridica.** Che atto amministrativo è la concessione di punti a un'associazione? Chi è il responsabile del procedimento, quali termini valgono, cosa va pubblicato in amministrazione trasparente? Un'associazione esclusa come può contestare il diniego?
 
