@@ -424,16 +424,16 @@ Gli studenti hanno strumenti di partecipazione diretta e rappresentativa: rappre
 
 **Obiettivo.** Estrarre dalle norme dell'ateneo tutti gli strumenti di partecipazione degli studenti e renderli comprensibili: quali organi hanno rappresentanti degli studenti, chi elegge chi, quanti seggi, per quanto tempo, con quali poteri, quali diritti di iniziativa, con quanto anticipo vanno convocate le sedute e inviati i documenti.
 
-**Dati.** Statuto dell'Università di Udine, regolamento generale, regolamento elettorale, regolamenti degli organi e del consiglio degli studenti, regolamenti di dipartimento. Per il confronto, gli stessi documenti di altri due o tre atenei. È la stessa tecnica del progetto 5, applicata all'università.
+**Dati.** Statuto dell'Università di Udine, regolamento generale, regolamento elettorale, regolamenti degli organi e del consiglio degli studenti, regolamenti di dipartimento. Per il confronto, gli stessi documenti di altri due o tre atenei.
 
 **Cosa fa lo strumento**
 
-1. Estrae dai documenti, con un modello linguistico, le regole in un formato fisso, ognuna collegata all'articolo da cui viene.
+1. Parte da un file con le regole in un formato fisso, ognuna collegata all'articolo da cui viene. Il file si prepara una volta sola, prima, anche con l'aiuto dell'IA, e sta nel repository.
 2. Costruisce un diagramma navigabile dell'ateneo: organi, rappresentanti, chi elegge chi, chi decide su cosa.
 3. Per uno studente di un corso di studio, mostra i suoi rappresentanti a ogni livello e cosa può fare lui direttamente.
 4. Confronta Udine con gli altri atenei: numero di rappresentanti in proporzione agli studenti, poteri, termini.
 
-**Verifica a mano.** Lo studente estrae a mano le regole dallo Statuto di Udine e da un regolamento, e le confronta con quelle del modello.
+**Verifica a mano.** Lo studente estrae a mano le regole dallo Statuto di Udine e da un regolamento, e le confronta con quelle del file.
 
 **Domanda giuridica.** Autonomia universitaria (art. 33 Cost.) e rappresentanza: quanto contano davvero gli studenti negli organi che decidono, e quanto cambia da un ateneo all'altro? I termini di convocazione permettono ai rappresentanti di consultare chi rappresentano?
 
@@ -443,7 +443,7 @@ Gli studenti hanno strumenti di partecipazione diretta e rappresentativa: rappre
 
 - **Server:** nessuno. Estrazione sul portatile, pagina statica con il diagramma.
 - **Dati:** nessuno scraping; Statuto e regolamenti sono PDF con testo estraibile. Trappola: sul sito ci sono due Statuti, quello in vigore dal 2026 (tre studenti in Senato) e quello precedente (quattro); va usato il primo.
-- **Modello linguistico:** serve, come nel progetto 5, per portare gli articoli in un formato fisso. I documenti sono pochi: in locale è sufficiente, con un servizio a pagamento costa centesimi.
+- **Modello linguistico:** non serve nello strumento. I documenti sono pochi e cambiano di rado: le regole si estraggono una volta sola, prima, e l'IA può aiutare a farlo.
 - **Parte difficile:** le regole sparse fra Statuto, regolamento generale, regolamento elettorale e regolamenti degli organi, che rimandano l’uno all’altro. Il diagramma navigabile è codice semplice (per esempio Cytoscape.js o Mermaid).
 - **Dove concentrare il tempo:** nella lettura dei regolamenti e nella verifica a mano. Il confronto con altri atenei costa soprattutto trovare i loro documenti.
 
