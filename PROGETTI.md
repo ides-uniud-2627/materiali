@@ -37,7 +37,7 @@ I progetti sono 16, ciascuno da una settimana: 6 autonomi e due famiglie di modu
 | 6. Quanto pesa il mio voto | eLegislation | risultati elettorali ufficiali |
 | Civic Points 1. Identità digitale e presenze | eGovernment | ambiente di prova SPID |
 | Civic Points 2. Patrocinio digitale | eGovernment | regolamento comunale reale |
-| Civic Points 3. Dati aperti della partecipazione | eGovernment | dati simulati |
+| Civic Points 3. Cittadini attivi | eGovernment | dati simulati |
 | Civic Points 4. Bilancio partecipativo pesato | eParticipation | Pabulib |
 | Civic Points 5. Regolamento come codice | eLegislation | regolamenti comunali reali |
 | Civic Points per i giovani (variante) | eParticipation, eGovernment | come il modulo scelto |
@@ -224,7 +224,7 @@ Il sistema è diviso in cinque moduli, ognuno un progetto da una settimana. Ogni
 | --- | --- | --- |
 | 1. Accesso con identità digitale | eGovernment | identificazione del cittadino e registrazione delle presenze |
 | 2. Il patrocinio digitale | eGovernment | procedimento di concessione del patrocinio e dei punti |
-| 3. Dati aperti della partecipazione | eGovernment | statistiche aggregate pubblicate come dati aperti |
+| 3. Cittadini attivi | eGovernment | individuazione e invito dei cittadini attivi, statistiche aperte |
 | 4. Bilancio partecipativo pesato | eParticipation | votazione e conteggio con i punti come pesi |
 | 5. Il regolamento comunale come codice | eLegislation | regolamento in articoli e regole eseguibili lette dagli altri moduli |
 
@@ -302,34 +302,36 @@ Il sistema è diviso in cinque moduli, ognuno un progetto da una settimana. Ogni
 - **Parte difficile:** i termini del procedimento (scadenze, sospensioni, integrazioni) scritti come stati e regole, e il registro dei punti a sola aggiunta: ogni movimento contiene l’impronta (hash) del precedente, così una modifica si vede. Codice di media difficoltà, di tipo molto comune.
 - **Dove concentrare il tempo:** nel confronto passo per passo con il regolamento e con la l. 241/1990, che è il risultato vero.
 
-## Civic Points, modulo 3. Dati aperti della partecipazione
+## Civic Points, modulo 3. I cittadini attivi: trovarli e coinvolgerli
 
-**Filone:** eGovernment (dati aperti).
+**Filone:** eGovernment ed eParticipation.
 
-**Obiettivo.** Il paper prevede che l'ente possa estrarre statistiche e individuare gruppi di cittadini attivi. Il modulo rovescia la prospettiva: invece di dare all'ente i dati sui singoli, il comune pubblica come dati aperti statistiche aggregate sulla partecipazione, che chiunque può consultare, senza che nessuna persona sia riconoscibile.
+**Obiettivo.** Il comune vuole sapere chi sono i cittadini attivi per coinvolgerli in altre attività, come prevede il paper. Il modulo costruisce questo strumento: il comune individua i gruppi di cittadini attivi e li invita, rispettando la protezione dei dati.
 
 **Dati.** Presenze e movimenti di punti simulati nel formato comune, con una distribuzione realistica (quartieri piccoli e grandi, categorie frequentate da pochissime persone).
 
 **Cosa fa lo strumento**
 
-1. Calcola statistiche aggregate: partecipazione per quartiere, per categoria di attività, per fascia d'età, per mese.
-2. Applica soglie minime: un gruppo troppo piccolo non viene pubblicato o viene accorpato.
-3. Prova ad attaccare i propri dati: incrociando due tabelle pubblicate, si riesce a risalire a una persona? Se sì, corregge le soglie.
-4. Pubblica i dati in formato aperto con i metadati secondo il profilo nazionale DCAT-AP\_IT, e una pagina che li visualizza.
+1. Individua i cittadini attivi con criteri dichiarati: categoria delle attività frequentate, quartiere, fascia d'età, frequenza recente.
+2. L’ufficio prepara un invito a una nuova attività e sceglie il gruppo a cui mandarlo. Lo strumento lo recapita ai cittadini del gruppo che hanno accettato di essere contattati. Che cosa vede l’ufficio dei singoli (nomi, recapiti, solo il numero dei destinatari) è una scelta che lo studente motiva.
+3. Il cittadino vede perché è stato invitato, quali suoi dati sono stati usati, e può rifiutare gli inviti futuri, tutti o per categoria.
+4. Il comune pubblica come dati aperti statistiche aggregate sulla partecipazione, con soglie minime perché nessuna persona sia riconoscibile.
 
-**Verifica a mano.** Lo studente sceglie cinque persone simulate con comportamenti insoliti e prova a ritrovarle nei dati pubblicati, documentando i tentativi.
+**Verifica a mano.** Lo studente sceglie cinque cittadini simulati con comportamenti insoliti e controlla a mano se sono stati inclusi o esclusi a ragione dai gruppi, e che cosa l’ufficio ha potuto vedere di loro.
 
-**Domanda giuridica.** La partecipazione ad alcune attività (un incontro di una comunità religiosa, un'iniziativa di un partito) può rivelare convinzioni religiose o opinioni politiche, cioè dati particolari dell'art. 9 GDPR. Cosa può vedere chiunque, e cosa può vedere l'ente? Il modulo comprende una valutazione d'impatto sulla protezione dei dati (DPIA, art. 35 GDPR) del sistema.
+**Domanda giuridica.** Individuare i cittadini attivi è una profilazione (art. 4, n. 4, GDPR)? Su quale base giuridica: consenso o compito di interesse pubblico (art. 6)? Chi si è iscritto per raccogliere punti può essere contattato per altro (limitazione della finalità, art. 5)? La partecipazione ad alcune attività (un incontro di una comunità religiosa, un'iniziativa di un partito) rivela dati particolari (art. 9): possono servire a scegliere chi invitare? Il modulo comprende una valutazione d'impatto sulla protezione dei dati (DPIA, art. 35).
 
-**Limiti per stare in una settimana.** Solo statistiche predefinite, niente interrogazioni libere; privacy differenziale facoltativa.
+**Limiti per stare in una settimana.** Inviti solo dentro l’applicazione, niente email o SMS; criteri di selezione predefiniti.
+
+**Estensione facoltativa.** Misurare l’effetto degli inviti, simulando le risposte: quanti invitati partecipano rispetto a chi non era stato invitato.
 
 **Come si realizza.**
 
-- **Server:** nessuno. Le statistiche si calcolano sul portatile e si pubblicano come file con una pagina statica.
+- **Server:** piccolo, perché inviti e preferenze dei cittadini vanno salvati: un hosting gratuito per piccole app Python con SQLite. Le statistiche aperte sono file statici.
 - **Dati:** simulati nel formato comune, nel repository.
 - **Modello linguistico:** non serve.
-- **Parte difficile:** l’attacco ai propri dati, cioè incrociare due tabelle pubblicate per risalire a una persona, e scegliere le soglie che lo impediscono. I conteggi sono codice facile (pandas); i metadati DCAT-AP\_IT sono un file da compilare seguendo il profilo nazionale.
-- **Dove concentrare il tempo:** nell’attacco e nella valutazione d’impatto (DPIA), non nel codice.
+- **Parte difficile:** tradurre in permessi le scelte su cosa vede l’ufficio, e tenere fuori dai criteri le attività che rivelano dati particolari. La selezione dei gruppi e i conteggi sono codice facile (pandas).
+- **Dove concentrare il tempo:** nelle regole di visibilità e nella DPIA, non nel codice.
 
 ## Civic Points, modulo 4. Bilancio partecipativo pesato
 
@@ -407,10 +409,10 @@ La versione eseguibile diventa il formato comune delle regole: gli altri moduli 
 **Come si usa.** Non è un sesto modulo: è una versione dei moduli 1, 3 e 4 in cui gli utenti sono ragazzi. Lo studente che prende uno di quei moduli può scegliere la variante giovani, con queste differenze.
 
 - **Modulo 1.** Molti utenti non hanno SPID o sono minorenni. Come si identificano? Tramite la scuola, la CIE, un genitore?
-- **Modulo 3.** I dati riguardano minori e passano dalla scuola: soglie più alte, meno dettagli pubblicati.
+- **Modulo 3.** Si invitano minorenni e i dati passano dalla scuola: chi acconsente a essere contattato, il ragazzo o il genitore? Soglie più alte per le statistiche aperte.
 - **Modulo 4.** I pesi confrontano ragazzi con tempo libero molto diverso: chi fa sport agonistico o lavora d'estate partecipa meno. La mitigazione proposta deve tenerne conto.
 
-**Dati.** Gli stessi del modulo scelto. Per il modulo 4, le votazioni di Pabulib riservate a giovani o scuole.
+**Dati.** Gli stessi del modulo scelto. Per il modulo 4, le votazioni di Pabulib che riguardano progetti per giovani o scuole, se presenti, oppure votazioni simulate.
 
 **Domanda giuridica.** Utenti minorenni: in Italia, per i servizi della società dell'informazione, sotto i 14 anni serve il consenso dei genitori (art. 2-quinquies del Codice privacy). Che ruolo ha la scuola nel trattamento dei dati? Un voto pesato fra ragazzi, in un'età in cui si impara cosa vuol dire votare, insegna la democrazia o il contrario?
 
