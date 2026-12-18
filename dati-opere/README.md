@@ -1,6 +1,6 @@
 # Opere pubbliche dei comuni del FVG (estratto OpenCUP)
 
-Estratto per il progetto 3 del catalogo («Le opere pubbliche di un comune, dai dati aperti»).
+Estratto per la traccia «Le opere pubbliche di un comune» (vedi [`PROGETTI.md`](../PROGETTI.md)).
 
 ## Cosa contiene
 
