@@ -25,7 +25,7 @@ Ogni progetto deve rispettare quattro condizioni.
 - Dove serve un modello linguistico, lo studente sceglie se usarne uno in locale (per esempio con ollama) o uno online con una propria chiave API, e indica nel README quale modello ha usato e con quali istruzioni. La chiave API non va mai messa nel repository. Se il modello è in locale, o i calcoli sono troppo lunghi per un server, la versione online può mostrare risultati già calcolati. Il calcolo completo si fa vedere nel video e sul portatile all'esame.
 ## Elenco dei progetti
 
-I progetti sono 15, ciascuno da una settimana: 6 autonomi e due famiglie di moduli, Civic Points (quattro moduli più una variante per i giovani) e Partecipazione studentesca all'università (quattro moduli). I moduli di una famiglia sono progetti separati, ma usano un formato comune dei dati, descritto alla fine, così si possono montare insieme.
+I progetti sono 15, ciascuno da una settimana: 6 autonomi e due famiglie di moduli, Civic Points (quattro moduli) e Partecipazione studentesca all'università (quattro moduli). I moduli di una famiglia sono progetti separati, ma usano un formato comune dei dati, descritto alla fine, così si possono montare insieme.
 
 | Progetto | Filone | Dati |
 | --- | --- | --- |
@@ -39,7 +39,6 @@ I progetti sono 15, ciascuno da una settimana: 6 autonomi e due famiglie di modu
 | Civic Points 2. Patrocinio digitale | eGovernment | regolamento comunale reale |
 | Civic Points 3. Cittadini attivi | eGovernment, eParticipation | dati simulati |
 | Civic Points 4. Bilancio partecipativo pesato | eParticipation | Pabulib |
-| Civic Points per i giovani (variante) | eParticipation, eGovernment | come il modulo scelto |
 | Studenti 1. Mappa degli strumenti | eLegislation | Statuto e regolamenti di ateneo |
 | Studenti 2. Agenda del rappresentante | eParticipation | ordini del giorno ed esiti del Senato, dati simulati |
 | Studenti 3. Segnalazioni | eParticipation | dati simulati |
@@ -364,24 +363,6 @@ Il sistema è diviso in quattro moduli, ognuno un progetto da una settimana. Ogn
 - **Modello linguistico:** non serve. Può aiutare, facoltativo, a raggruppare le proposte simili.
 - **Parte difficile:** scrivere a mano il metodo delle quote uguali, con e senza pesi. È un algoritmo di poche decine di righe ma sottile, e il controllo con pabutools dice subito se è giusto. pabutools non parte con la versione più recente di PuLP: si installa con `pip install "pulp<3"`. Per riprodurre i vincitori ufficiali di una votazione va usata la variante del metodo dichiarata nel file (riga `rule`). Le fasi sono un'applicazione web di tipo comune (stati, scadenze, permessi), codice semplice ma lungo.
 - **Dove concentrare il tempo:** sul conteggio e sulla valutazione tecnica con le sue motivazioni. Con tutto il processo il modulo è pieno: l’analisi su Pabulib può limitarsi a poche votazioni.
-
-## Civic Points per i giovani: variante
-
-**Filone:** eParticipation ed eGovernment.
-
-**Obiettivo.** Specializzare Civic Points per avvicinare i giovani alla democrazia: punti per attività scolastiche, volontariato ed eventi del comune, e alla fine un bilancio partecipativo riservato agli under 25, con una somma del bilancio comunale destinata ai giovani.
-
-**Come si usa.** Non è un sesto modulo: è una versione dei moduli 1, 3 e 4 in cui gli utenti sono ragazzi. Lo studente che prende uno di quei moduli può scegliere la variante giovani, con queste differenze.
-
-- **Modulo 1.** Molti utenti non hanno SPID o sono minorenni. Come si identificano? Tramite la scuola, la CIE, un genitore?
-- **Modulo 3.** Si invitano minorenni e i dati passano dalla scuola: chi acconsente a essere contattato, il ragazzo o il genitore? Soglie più alte per le statistiche aperte.
-- **Modulo 4.** I pesi confrontano ragazzi con tempo libero molto diverso: chi fa sport agonistico o lavora d'estate partecipa meno. La mitigazione proposta deve tenerne conto.
-
-**Dati.** Gli stessi del modulo scelto. Per il modulo 4, le votazioni di Pabulib che riguardano progetti per giovani o scuole, se presenti, oppure votazioni simulate.
-
-**Domanda giuridica.** Utenti minorenni: in Italia, per i servizi della società dell'informazione, sotto i 14 anni serve il consenso dei genitori (art. 2-quinquies del Codice privacy). Che ruolo ha la scuola nel trattamento dei dati? Un voto pesato fra ragazzi, in un'età in cui si impara cosa vuol dire votare, insegna la democrazia o il contrario?
-
-**Come si realizza.** Come il modulo scelto. Per il modulo 4 in Pabulib ci sono votazioni vere riservate ai giovani o alle scuole (Chicago 47th Ward Youth, Long Beach Youth Power, Central Falls High School, Białystok 2027 progetti scolastici), nessuna italiana. Per il modulo 1 la variante aggiunge una domanda senza soluzione tecnica pronta (come si identifica un minorenne senza SPID): la risposta può restare progettuale, senza implementarla.
 
 ## Progetto 5. I diritti di partecipazione nel tuo comune
 
