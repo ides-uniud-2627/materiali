@@ -9,8 +9,8 @@ I progetti possibili sono 14, numerati. Ognuno dice che cosa deve fare la webapp
 ## Regole comuni
 
 - Il progetto vale circa una settimana di lavoro. Il codice si può scrivere con l'aiuto dell'IA, ma del risultato risponde lo studente.
-- Lo studente sceglie il progetto con un messaggio nel canale Teams dedicato, in cui indica anche il proprio nome utente GitHub. Ogni progetto può essere scelto al massimo da due studenti per appello.
-- Partire dal lavoro di un altro studente è ammesso, se lo si dichiara nella relazione: si valuta quello che si è aggiunto.
+- Lo studente sceglie il progetto con un messaggio nel canale Teams dedicato, in cui indica anche il proprio nome utente GitHub. Ogni progetto può essere scelto da un solo studente per appello.
+- Ogni studente realizza il progetto da capo: non si parte dal lavoro di un altro studente.
 - Si consegna una webapp che funziona online, con il codice nel proprio repository dell'organizzazione GitHub [ides-uniud-2627](https://github.com/ides-uniud-2627), creato dal modello [progetto-modello](https://github.com/ides-uniud-2627/progetto-modello). Per crearlo bisogna far parte dell'organizzazione: il docente aggiunge lo studente dopo il messaggio di scelta del progetto.
 - I dati sono veri e pubblici. Dove non possono esistere si usano dati simulati, e lo si dichiara.
 - In una brevissima relazione che accompagna il progetto, lo studente spiega le scelte fatte e come funziona lo strumento, e risponde alla domanda principale: che cosa fa l'informatica per migliorare questo caso specifico? La relazione contiene anche il link al video e si carica su Teams, nell'attività aperta per ciascun appello.
