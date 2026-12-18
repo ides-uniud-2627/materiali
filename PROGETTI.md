@@ -25,7 +25,7 @@ Ogni progetto deve rispettare quattro condizioni.
 - Dove serve un modello linguistico, lo studente sceglie se usarne uno in locale (per esempio con ollama) o uno online con una propria chiave API, e indica nel README quale modello ha usato e con quali istruzioni. La chiave API non va mai messa nel repository. Se il modello è in locale, o i calcoli sono troppo lunghi per un server, la versione online può mostrare risultati già calcolati. Il calcolo completo si fa vedere nel video e sul portatile all'esame.
 ## Elenco dei progetti
 
-I progetti sono 16, ciascuno da una settimana: 6 autonomi e due famiglie di moduli, Civic Points (cinque moduli più una variante per i giovani) e Partecipazione studentesca all'università (quattro moduli). I moduli di una famiglia sono progetti separati, ma usano un formato comune dei dati, descritto alla fine, così si possono montare insieme.
+I progetti sono 15, ciascuno da una settimana: 6 autonomi e due famiglie di moduli, Civic Points (quattro moduli più una variante per i giovani) e Partecipazione studentesca all'università (quattro moduli). I moduli di una famiglia sono progetti separati, ma usano un formato comune dei dati, descritto alla fine, così si possono montare insieme.
 
 | Progetto | Filone | Dati |
 | --- | --- | --- |
@@ -39,7 +39,6 @@ I progetti sono 16, ciascuno da una settimana: 6 autonomi e due famiglie di modu
 | Civic Points 2. Patrocinio digitale | eGovernment | regolamento comunale reale |
 | Civic Points 3. Cittadini attivi | eGovernment, eParticipation | dati simulati |
 | Civic Points 4. Bilancio partecipativo pesato | eParticipation | Pabulib |
-| Civic Points 5. Regolamento come codice | eLegislation | regolamenti comunali reali |
 | Civic Points per i giovani (variante) | eParticipation, eGovernment | come il modulo scelto |
 | Studenti 1. Mappa degli strumenti | eLegislation | Statuto e regolamenti di ateneo |
 | Studenti 2. Agenda del rappresentante | eParticipation | ordini del giorno ed esiti del Senato, dati simulati |
@@ -218,7 +217,7 @@ Le formule di modifica sono ripetitive e si trattano con regole. Un modello ling
 
 Civic Points è un sistema per incoraggiare la partecipazione civica, descritto in P. Coppola, *Civic Points* (iCities 2019). I cittadini ricevono punti per attività di valore civico svolte nel loro territorio (camminate organizzate dal comune, conferenze, mostre, volontariato). Gli enti stabiliscono il valore civico delle attività e possono concedere a soggetti terzi, come le associazioni patrocinate, la possibilità di assegnare punti. A fine anno i punti si trasformano in una somma del bilancio comunale, che i cittadini destinano con un bilancio partecipativo in cui il voto è pesato dai punti raccolti. Il premio non è privato ma collettivo: è potere di decidere per la comunità.
 
-Il sistema è diviso in cinque moduli, ognuno un progetto da una settimana. Ogni modulo funziona da solo con dati simulati e, a fine corso, i moduli si possono montare insieme.
+Il sistema è diviso in quattro moduli, ognuno un progetto da una settimana. Ogni modulo funziona da solo con dati simulati e, a fine corso, i moduli si possono montare insieme.
 
 | Modulo | Filone | Cosa produce |
 | --- | --- | --- |
@@ -226,7 +225,6 @@ Il sistema è diviso in cinque moduli, ognuno un progetto da una settimana. Ogni
 | 2. Il patrocinio digitale | eGovernment | procedimento di concessione del patrocinio e dei punti |
 | 3. Cittadini attivi | eGovernment, eParticipation | individuazione e invito dei cittadini attivi, statistiche aperte |
 | 4. Bilancio partecipativo pesato | eParticipation | tutto il processo: proposte, valutazione tecnica, voto pesato dai punti, conteggio, realizzazione |
-| 5. Il regolamento comunale come codice | eLegislation | regolamento in articoli e regole eseguibili lette dagli altri moduli |
 
 **Formato comune dei dati.** I moduli si scambiano i dati nel formato descritto alla fine di questo documento; nel repository materiali c'è un insieme di dati simulati realistici (eventi piccoli e grandi, cittadini molto e poco attivi, associazioni con e senza patrocinio). Le entità minime sono:
 
@@ -366,39 +364,6 @@ Il sistema è diviso in cinque moduli, ognuno un progetto da una settimana. Ogni
 - **Modello linguistico:** non serve. Può aiutare, facoltativo, a raggruppare le proposte simili.
 - **Parte difficile:** scrivere a mano il metodo delle quote uguali, con e senza pesi. È un algoritmo di poche decine di righe ma sottile, e il controllo con pabutools dice subito se è giusto. pabutools non parte con la versione più recente di PuLP: si installa con `pip install "pulp<3"`. Per riprodurre i vincitori ufficiali di una votazione va usata la variante del metodo dichiarata nel file (riga `rule`). Le fasi sono un'applicazione web di tipo comune (stati, scadenze, permessi), codice semplice ma lungo.
 - **Dove concentrare il tempo:** sul conteggio e sulla valutazione tecnica con le sue motivazioni. Con tutto il processo il modulo è pieno: l’analisi su Pabulib può limitarsi a poche votazioni.
-
-## Civic Points, modulo 5. Il regolamento comunale scritto anche come codice
-
-**Filone:** eLegislation.
-
-**Obiettivo.** Civic Points non può esistere senza un regolamento comunale che fissi chi assegna punti, quanti, con quali tetti, come si ripartisce la somma del bilancio e come si vota. Il modulo scrive quel regolamento due volte: in articoli e commi, come lo approverebbe il consiglio comunale, e come regole eseguibili che gli altri moduli leggono.
-
-**Dati.** Regolamenti comunali reali su materie vicine (patrocinio, bilancio partecipativo, consulte) come modello di scrittura, e lo statuto del comune scelto. Per la forma eseguibile si può usare [Catala](https://github.com/CatalaLang/catala) (il linguaggio di Inria per scrivere leggi in forma eseguibile), OpenFisca, oppure un formato dichiarativo semplice (YAML o JSON con uno schema).
-
-**Cosa fa lo strumento**
-
-1. Il testo del regolamento, con ogni regola numerata per articolo e comma.
-2. La versione eseguibile, in cui ogni regola rimanda al comma da cui viene.
-3. Un verificatore che controlla la coerenza tra le due: ogni comma con un contenuto prescrittivo ha la sua regola, ogni regola ha il suo comma.
-4. Una serie di casi di prova eseguiti sulle regole: per esempio un cittadino che supera il tetto di punti, un'associazione che assegna più punti di quelli concessi.
-
-La versione eseguibile diventa il formato comune delle regole: gli altri moduli leggono da lì tetti, valori e scadenze invece di scriverli nel proprio codice.
-
-**Verifica a mano.** Un compagno di corso legge solo il testo in articoli e prevede l'esito di dieci casi di prova; lo studente confronta le sue previsioni con l'esito del codice e analizza ogni differenza.
-
-**Domanda giuridica.** Quando testo e codice dicono cose diverse, quale vale? Il codice può essere allegato al regolamento e approvato dal consiglio insieme al testo? Chi risponde di un errore del codice che il testo non contiene?
-
-**Limiti per stare in una settimana.** Un solo regolamento, di al massimo 15 articoli.
-
-**Come si realizza.**
-
-- **Server:** nessuno. Testo, regole e verificatore stanno nel repository; online basta una pagina statica che mostra il regolamento con ogni comma accanto alla sua regola.
-- **Dati:** regolamenti comunali reali come modello di scrittura; nessuno scraping.
-- **Modello linguistico:** può aiutare a scrivere la prima stesura del testo in articoli, che lo studente poi corregge; non serve nel programma.
-- **Strumento:** un formato semplice (YAML con uno schema) è la scelta realistica in una settimana. Catala non si installa con pip né con npm (serve opam, il gestore dei pacchetti OCaml): sconsigliato. OpenFisca va bene se lo studente lo conosce già.
-- **Parte difficile:** scrivere bene il regolamento, cioè il lavoro giuridico. Il verificatore di coerenza tra commi e regole è codice facile.
-- **Dove concentrare il tempo:** nel testo e nei casi di prova; quindici articoli sono un limite giusto, perché è il testo che costa.
-
 
 ## Civic Points per i giovani: variante
 
@@ -637,7 +602,7 @@ I moduli di una famiglia si scambiano i dati con file JSON, uno per entità, tut
 | `attivita.json` | `id`, `organizzatore_id`, `titolo`, `categoria`, `inizio`, `durata_minuti`, `quartiere_id`, `punti`, `da_remoto` (sì/no) | Categorie: `ambiente`, `cultura`, `salute`, `sociale`, `sport`, `partecipazione`, `religione`, `politica`. |
 | `presenze.json` | `id`, `cittadino_id`, `attivita_id`, `registrata_il`, `metodo` (`qr` o `manuale`) | Scritte dal modulo 1. |
 | `movimenti.json` | `n` (progressivo), `quando`, `da`, `a`, `punti`, `causale` (`presenza`, `pacchetto`, `correzione`), `riferimento`, `hash_precedente` | Registro a sola aggiunta del modulo 2: ogni riga contiene l'impronta della precedente, così una modifica si vede. |
-| `regole.json` | `versione`, `valide_dal`, `tetto_punti_annui`, `punti_max_attivita`, `somma_bilancio_euro`, `eta_minima_voto`, `regola_conteggio`, `fonti` (per ogni regola, articolo e comma) | Prodotto dal modulo 5; finché non c'è, lo fornisce il docente. |
+| `regole.json` | `versione`, `valide_dal`, `tetto_punti_annui`, `punti_max_attivita`, `somma_bilancio_euro`, `eta_minima_voto`, `regola_conteggio`, `fonti` (per ogni regola, articolo e comma) | Fornito nel repository materiali; gli altri moduli leggono da qui tetti, valori e scadenze. |
 | `votazione.json` | `anno`, `somma_euro`, `opere` (`id`, `titolo`, `costo_euro`, `quartiere_id`, `cup`), `schede` (`cittadino_id`, `opere_scelte`, `peso`) | Il modulo 4 la converte da e verso il formato di Pabulib. |
 
 **Dati simulati per Civic Points.** Un comune di circa 10.000 abitanti con 6 quartieri. 800 cittadini iscritti, di cui 40 minorenni e 30 non residenti. 25 organizzatori: 3 uffici del comune, 18 associazioni con patrocinio, 4 senza. 300 attività in un anno. Circa 6.000 presenze, distribuite come nella realtà: il 60% dei cittadini partecipa una o due volte, il 10% più di 20 volte. Le categorie `religione` e `politica` hanno pochissime attività e pochi partecipanti, per mettere alla prova le soglie del modulo 3. Il file contiene apposta alcuni casi difettosi: una presenza registrata due volte, una presenza dopo la fine dell'attività, un'associazione che supera il suo pacchetto di punti, un cittadino oltre il tetto annuo.
